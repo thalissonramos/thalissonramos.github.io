@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-11-27T13:48-04:00",
+ "atualizado": "2026-11-28T12:33-04:00",
  "fontes": {
   "stf": {
    "nome": "STF",
@@ -28,6 +28,111 @@
   }
  },
  "itens": [
+  {
+   "id": "2c0f4f5dd134",
+   "titulo": "STF marca para 11 de dezembro análise de súmula sobre pautas-bomba",
+   "resumo": "O presidente do Supremo Tribunal Federal (STF), ministro Edson Fachin, pautou para o dia 11 de dezembro o início do julgamento sobre a proposta do ministro Gilmar Mendes para barrar a aprovação de pautas-bomba pelo Congresso. Em junho, Mendes propôs que o STF…",
+   "link": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-11/stf-marca-para-11-de-dezembro-analise-de-sumula-sobre-pautas-bomba",
+   "fonte": "Agência Brasil",
+   "fonte_id": "agbrasil",
+   "data": "2026-11-28T11:33-04:00",
+   "imagem": null,
+   "editorias": [
+    "pratica"
+   ]
+  },
+  {
+   "id": "1e49761836a1",
+   "titulo": "Poder Judiciário funciona em regime de plantão neste final de semana (28 e 29 de novembro)",
+   "resumo": "Neste final de semana (28 e 29 de novembro), o Poder Judiciário atua em regime de plantão para o recebimento dos feitos cíveis de urgência, como manda...",
+   "link": "https://www.tjmt.jus.br/noticias/2026/11/poder-judiciario-funciona-em-regime-plantao-neste-final-semana-28-e-29-novembro",
+   "fonte": "TJMT",
+   "fonte_id": "tjmt",
+   "data": "2026-11-27T18:04-04:00",
+   "imagem": null,
+   "editorias": [
+    "pratica"
+   ]
+  },
+  {
+   "id": "2ceeb07bcc5e",
+   "titulo": "Levantamento busca mapear pessoas com deficiência e demandas de acessibilidade no Judiciário",
+   "resumo": "O Poder Judiciário de Mato Grosso (PJMT) realiza, a partir desta terça-feira (17 de novembro), um levantamento para atualizar informações instituciona...",
+   "link": "https://www.tjmt.jus.br/noticias/2026/11/levantamento-busca-mapear-pessoas-deficiencia-e-demandas-acessibilidade-no-judiciario",
+   "fonte": "TJMT",
+   "fonte_id": "tjmt",
+   "data": "2026-11-27T17:31-04:00",
+   "imagem": null,
+   "editorias": []
+  },
+  {
+   "id": "b002eb99744a",
+   "titulo": "TJMT recebe Selo Linguagem Simples em cerimônia no CNJ",
+   "resumo": "O Selo Linguagem Simples 2026 foi entregue ao Tribunal de Justiça de Mato Grosso em cerimônia realizada no auditório do Conselho Nacional de Justiça, ...",
+   "link": "https://www.tjmt.jus.br/noticias/2026/11/tjmt-recebe-selo-linguagem-simples-em-cerimonia-no-cnj",
+   "fonte": "TJMT",
+   "fonte_id": "tjmt",
+   "data": "2026-11-27T17:21-04:00",
+   "imagem": null,
+   "editorias": []
+  },
+  {
+   "id": "be41da812c7c",
+   "titulo": "Reforma e ampliação do Fórum de Campo Verde melhoram estrutura para atender à população",
+   "resumo": "Um espaço mais amplo, moderno e preparado para atender a população com maior celeridade e eficiência. Foi com essa proposta que o Tribunal de Justiça ...",
+   "link": "https://www.tjmt.jus.br/noticias/2026/11/reforma-e-ampliacao-forum-campo-verde-melhoram-estrutura-para-atender-a-populacao",
+   "fonte": "TJMT",
+   "fonte_id": "tjmt",
+   "data": "2026-11-27T17:18-04:00",
+   "imagem": null,
+   "editorias": []
+  },
+  {
+   "id": "35ed8ac1b7af",
+   "titulo": "Desembargador Rodrigo Curvo é reeleito 1º vice-presidente do Colégio Nacional de Ouvidores Judiciais",
+   "resumo": "O Tribunal de Justiça de Mato Grosso (TJMT) continuará representado na direção do Colégio Nacional de Ouvidores Judiciais (Cojud). O desembargador Rod...",
+   "link": "https://www.tjmt.jus.br/noticias/2026/11/desembargador-rodrigo-curvo-e-reeleito-1-vice-presidente-colegio-nacional-ouvidores-judiciais",
+   "fonte": "TJMT",
+   "fonte_id": "tjmt",
+   "data": "2026-11-27T17:00-04:00",
+   "imagem": null,
+   "editorias": []
+  },
+  {
+   "id": "6c7e1d91b7d6",
+   "titulo": "Especialistas apresentam caminhos para fortalecer a cultura de paz nas escolas",
+   "resumo": "Experiências bem-sucedidas na prevenção de conflitos escolares, estratégias de enfrentamento à violência digital e os resultados da aplicação das ferr...",
+   "link": "https://www.tjmt.jus.br/noticias/2026/11/especialistas-apresentam-caminhos-para-fortalecer-a-cultura-paz-nas-escolas",
+   "fonte": "TJMT",
+   "fonte_id": "tjmt",
+   "data": "2026-11-27T16:23-04:00",
+   "imagem": null,
+   "editorias": []
+  },
+  {
+   "id": "6b5674ce1a5f",
+   "titulo": "Projeto Hannah é apresentado como boa prática do TJMT no 7º Encontro Nacional de Vice-Presidentes",
+   "resumo": "O Projeto de Inteligência Artificial Hannah, desenvolvido pela Vice-Presidência do Tribunal de Justiça de Mato Grosso, foi apresentado durante o 7º En...",
+   "link": "https://www.tjmt.jus.br/noticias/2026/11/projeto-hannah-e-apresentado-como-boa-pratica-tjmt-no-7-encontro-nacional-vice-presidentes",
+   "fonte": "TJMT",
+   "fonte_id": "tjmt",
+   "data": "2026-11-27T16:17-04:00",
+   "imagem": null,
+   "editorias": []
+  },
+  {
+   "id": "872e86f9d6b6",
+   "titulo": "Diálogo e prevenção de conflitos escolares pautam seminário no TJMT",
+   "resumo": "Antes que um conflito escolar se transforme em violência ou chegue à Justiça, o diálogo pode ser um importante instrumento de transformação. Com essa ...",
+   "link": "https://www.tjmt.jus.br/noticias/2026/11/dialogo-e-prevencao-conflitos-escolares-pautam-seminario-no-tjmt",
+   "fonte": "TJMT",
+   "fonte_id": "tjmt",
+   "data": "2026-11-27T15:18-04:00",
+   "imagem": null,
+   "editorias": [
+    "pratica"
+   ]
+  },
   {
    "id": "eb7ec35b32fe",
    "titulo": "Fachin mantém prisão de Paulo Henrique Costa, ex-presidente do BRB",
@@ -4599,166 +4704,6 @@
    "imagem": null,
    "editorias": [
     "penal"
-   ]
-  },
-  {
-   "id": "11c5c83b843b",
-   "titulo": "Condenado por lesão corporal contra mulher fica inelegível, decide TSE",
-   "resumo": "O plenário do Tribunal Superior Eleitoral (TSE) decidiu, nesta quinta-feira (29), que a condenação colegiada por lesão corporal contra a mulher é razão para inelegibilidade. Por unanimidade, os ministros confirmaram a rejeição do registro de candidatura ao…",
-   "link": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-10/condenado-por-lesao-corporal-contra-mulher-fica-inelegivel-decide-tse",
-   "fonte": "Agência Brasil",
-   "fonte_id": "agbrasil",
-   "data": "2026-10-29T12:13-04:00",
-   "imagem": null,
-   "editorias": [
-    "penal"
-   ]
-  },
-  {
-   "id": "6f41cc98d16a",
-   "titulo": "STJ realiza Encontro Nacional do Poder Judiciário sobre a Relevância da Questão de Direito Federal",
-   "resumo": "",
-   "link": "https://www.stj.jus.br/sites/portalp/Paginas/Comunicacao/Noticias/2026/29102026-STJ-realiza-Encontro-Nacional-do-Poder-Judiciario-sobre-a-Relevancia-da-Questao-de-Direito-Federal.aspx",
-   "fonte": "STJ",
-   "fonte_id": "stj",
-   "data": "2026-10-29T07:30-04:00",
-   "imagem": "https://www.stj.jus.br/sites/portalp/PublishingImages/Paginas/Comunicacao/Noticias/2026/29102026-STJ-realiza-Encontro-Nacional-do-Poder-Judiciario-sobre-a-Relevancia-da-Questao-de-Direito-Federal/77717_portal_interna_700x467.jpg",
-   "editorias": []
-  },
-  {
-   "id": "c50f41a21d38",
-   "titulo": "Rádio Decidendi debate direitos de militares transgênero nas Forças Armadas",
-   "resumo": "",
-   "link": "https://www.stj.jus.br/sites/portalp/Paginas/Comunicacao/Noticias/2026/29102026-Radio-Decidendi-debate-direitos-de-militares-transgenero-nas-Forcas-Armadas.aspx",
-   "fonte": "STJ",
-   "fonte_id": "stj",
-   "data": "2026-10-29T07:05-04:00",
-   "imagem": null,
-   "editorias": [
-    "jurisprudencia"
-   ]
-  },
-  {
-   "id": "61a79378e253",
-   "titulo": "Novo auxílio pago para atingidos por desastre de Brumadinho ficará suspenso até julgamento de recurso da Vale no STJ",
-   "resumo": "",
-   "link": "https://www.stj.jus.br/sites/portalp/Paginas/Comunicacao/Noticias/2026/29102026-Novo-auxilio-pago-para-atingidos-por-desastre-de-Brumadinho-ficara-suspenso-ate-julgamento-de-recurso-da-Vale.aspx",
-   "fonte": "STJ",
-   "fonte_id": "stj",
-   "data": "2026-10-29T06:50-04:00",
-   "imagem": "https://www.stj.jus.br/sites/portalp/SiteAssets/imagens/internas_noticias/isabel_Gallotti_PORTAL_INTERNA_MAX_5064.jpg",
-   "editorias": [
-    "jurisprudencia"
-   ]
-  },
-  {
-   "id": "56621f8a7878",
-   "titulo": "Audiência pública MP 1.394/2026",
-   "resumo": "Banner na cor azul com o texto \"Audiência pública - Impactos da MP 1.394/2026\".",
-   "link": "https://noticias.stf.jus.br/audiencia-publica-mp-1-394-2026/",
-   "fonte": "STF",
-   "fonte_id": "stf",
-   "data": "2026-10-28T20:18-04:00",
-   "imagem": null,
-   "editorias": [
-    "pratica"
-   ]
-  },
-  {
-   "id": "b80ea1dc0239",
-   "titulo": "STJ debate proteção à infância com supremos tribunais de países de língua portuguesa",
-   "resumo": "Presidente da corte, ministro Luis Felipe Salomão, falou sobre as mudanças no regime jurídico brasileiro e as medidas para proteção de crianças e adolescentes no ambiente digital.",
-   "link": "https://www.stj.jus.br/sites/portalp/Paginas/Comunicacao/Noticias/2026/28102026-STJ-debate-protecao-a-infancia-com-supremos-tribunais-de-paises-de-lingua-portuguesa.aspx",
-   "fonte": "STJ",
-   "fonte_id": "stj",
-   "data": "2026-10-28T18:29-04:00",
-   "imagem": "https://www.stj.jus.br/sites/portalp/SiteAssets/imagens/destaques/CAPA_PORTAL_Conferencia_Mocambique-2026-10-28.jpg",
-   "editorias": []
-  },
-  {
-   "id": "f36791507bda",
-   "titulo": "Juíza do TJMT é aprovada com louvor em doutorado sobre sustentabilidade empresarial",
-   "resumo": "A juíza Henriqueta Fernanda Chaves Alencar Ferreira Lima, do Tribunal de Justiça de Mato Grosso, foi aprovada com louvor no doutorado do Programa de P...",
-   "link": "https://www.tjmt.jus.br/noticias/2026/10/juiza-tjmt-e-aprovada-louvor-em-doutorado-sobre-sustentabilidade-empresarial",
-   "fonte": "TJMT",
-   "fonte_id": "tjmt",
-   "data": "2026-10-28T18:29-04:00",
-   "imagem": null,
-   "editorias": []
-  },
-  {
-   "id": "6709a767acbd",
-   "titulo": "Justiça bloqueia R$ 327 mi do CV por venda ilegal de gás de cozinha",
-   "resumo": "O Grupo de Atuação Especial de Combate ao Crime Organizado do Ministério Público do Estado do Rio de Janeiro (Gaeco) denunciou nesta quarta-feira (28), 12 integrantes da facção criminosa Comando Vermelho (CV) acusados de controlar a comercialização de…",
-   "link": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-10/justica-bloqueia-r-327-mi-do-cv-por-venda-ilegal-de-gas-de-cozinha",
-   "fonte": "Agência Brasil",
-   "fonte_id": "agbrasil",
-   "data": "2026-10-28T16:41-04:00",
-   "imagem": null,
-   "editorias": [
-    "penal"
-   ]
-  },
-  {
-   "id": "43057cfd7bf5",
-   "titulo": "Comarca de Sorriso irá credenciar profissional de Fisioterapia",
-   "resumo": "A Comarca de Sorriso torna pública a abertura de processo seletivo para credenciar pessoa física na área de fisioterapia, para atendimento de magistra...",
-   "link": "https://www.tjmt.jus.br/noticias/2026/10/comarca-sorriso-ira-credenciar-profissional-fisioterapia",
-   "fonte": "TJMT",
-   "fonte_id": "tjmt",
-   "data": "2026-10-28T16:37-04:00",
-   "imagem": null,
-   "editorias": []
-  },
-  {
-   "id": "74df837a34ef",
-   "titulo": "Dia do Servidor: presidente do TJMT agradece dedicação de profissionais que fortalecem a Justiça",
-   "resumo": "Neste 28 de outubro, Dia do Servidor Público, o Poder Judiciário de Mato Grosso homenageia os servidores e servidoras que, com dedicação, responsabili...",
-   "link": "https://www.tjmt.jus.br/noticias/2026/10/dia-servidor-presidente-tjmt-agradece-dedicacao-profissionais-que-fortalecem-a-justica",
-   "fonte": "TJMT",
-   "fonte_id": "tjmt",
-   "data": "2026-10-28T16:25-04:00",
-   "imagem": null,
-   "editorias": []
-  },
-  {
-   "id": "98cd807536f4",
-   "titulo": "Justiça de Mato Grosso está entre as primeiras em tempo de tramitação",
-   "resumo": "O Poder Judiciário de Mato Grosso ocupa a quarta posição nacional no tempo de tramitação de processos de feminicídio, a quinta em ações relacionadas à...",
-   "link": "https://www.tjmt.jus.br/noticias/2026/10/justica-mato-grosso-esta-entre-as-primeiras-em-tempo-tramitacao",
-   "fonte": "TJMT",
-   "fonte_id": "tjmt",
-   "data": "2026-10-28T15:45-04:00",
-   "imagem": null,
-   "editorias": [
-    "penal"
-   ]
-  },
-  {
-   "id": "6b2c9f5808ff",
-   "titulo": "Kassio pede à PGR parecer sobre revisão da pena de Bolsonaro",
-   "resumo": "O ministro Kassio Nunes Marques, do Supremo Tribunal Federal (STF), concedeu nesta quarta-feira (28) prazo de dez dias para Procuradoria-Geral da República (PGR) se manifestar sobre o pedido de revisão criminal protocolado pela defesa do ex-presidente Jair…",
-   "link": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-10/kassio-pede-pgr-parecer-sobre-revisao-da-pena-de-bolsonaro",
-   "fonte": "Agência Brasil",
-   "fonte_id": "agbrasil",
-   "data": "2026-10-28T14:46-04:00",
-   "imagem": null,
-   "editorias": [
-    "penal",
-    "pratica"
-   ]
-  },
-  {
-   "id": "a5b302113584",
-   "titulo": "Inscrições abertas: curso promoverá análise de recurso especial e precedentes qualificados",
-   "resumo": "Estão abertas as inscrições para o curso “Admissibilidade do Recurso Especial, Relevância da Questão Federal e o Sistema Brasileiro de Precedentes”, o...",
-   "link": "https://www.tjmt.jus.br/noticias/2026/10/inscricoes-abertas-curso-promovera-analise-recurso-especial-e-precedentes-qualificados",
-   "fonte": "TJMT",
-   "fonte_id": "tjmt",
-   "data": "2026-10-28T14:19-04:00",
-   "imagem": null,
-   "editorias": [
-    "pratica"
    ]
   }
  ]
