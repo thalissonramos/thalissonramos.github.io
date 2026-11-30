@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-11-29T12:41-04:00",
+ "atualizado": "2026-11-30T16:43-04:00",
  "fontes": {
   "stf": {
    "nome": "STF",
@@ -23,11 +23,170 @@
   },
   "agbrasil": {
    "nome": "Agência Brasil",
-   "itens": 9,
+   "itens": 6,
    "ok": true
   }
  },
  "itens": [
+  {
+   "id": "5c57006c19ee",
+   "titulo": "Poder Judiciário realiza Mutirão de Cidadania no Quilombo Mata Cavalo nesta terça-feira (1º)",
+   "resumo": "O Poder Judiciário de Mato Grosso realiza um Mutirão de Cidadania na comunidade quilombola de Mata Cavalo, em Nossa Senhora do Livramento (40 km de Cu...",
+   "link": "https://www.tjmt.jus.br/noticias/2026/11/poder-judiciario-realiza-mutirao-cidadania-no-quilombo-mata-cavalo-nesta-terca-feira-1",
+   "fonte": "TJMT",
+   "fonte_id": "tjmt",
+   "data": "2026-11-30T15:41-04:00",
+   "imagem": null,
+   "editorias": []
+  },
+  {
+   "id": "d7b40a41d516",
+   "titulo": "Ministério Público abre investigação sobre decoração de Natal em SP",
+   "resumo": "O Ministério Público de São Paulo abriu nesta segunda-feira (30) um inquérito civil para investigar contratos da Prefeitura de São Paulo destinados à decoração de Natal deste ano na cidade. O órgão busca determinar irregularidades no planejamento, na escolha…",
+   "link": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-11/ministerio-publico-abre-investigacao-sobre-decoracao-de-natal-em-sp",
+   "fonte": "Agência Brasil",
+   "fonte_id": "agbrasil",
+   "data": "2026-11-30T15:28-04:00",
+   "imagem": null,
+   "editorias": [
+    "penal",
+    "civel"
+   ]
+  },
+  {
+   "id": "58db222eeb0f",
+   "titulo": "Interessados ainda podem se inscrever para palestras sobre proteção às mulheres nos cartórios",
+   "resumo": "Magistrados, servidores, diretores dos foros, notários e registradores de Mato Grosso ainda podem se inscrever para as palestras sobre prevenção à vio...",
+   "link": "https://www.tjmt.jus.br/noticias/2026/11/interessados-ainda-podem-se-inscrever-para-palestras-sobre-protecao-as-mulheres-nos-cartorios",
+   "fonte": "TJMT",
+   "fonte_id": "tjmt",
+   "data": "2026-11-30T15:20-04:00",
+   "imagem": null,
+   "editorias": [
+    "civel"
+   ]
+  },
+  {
+   "id": "726348fc748c",
+   "titulo": "Especialista debate nova sistemática de recursos no STJ e os reflexos nos tribunais de Justiça",
+   "resumo": "Como evitar que uma mesma questão jurídica seja discutida milhares de vezes no Poder Judiciário, mesmo quando já existe um entendimento consolidado? E...",
+   "link": "https://www.tjmt.jus.br/noticias/2026/11/especialista-debate-nova-sistematica-recursos-no-stj-e-os-reflexos-nos-tribunais-justica",
+   "fonte": "TJMT",
+   "fonte_id": "tjmt",
+   "data": "2026-11-30T15:10-04:00",
+   "imagem": null,
+   "editorias": [
+    "jurisprudencia"
+   ]
+  },
+  {
+   "id": "93b97afe5f37",
+   "titulo": "Descarte de processos judiciais ganha destinação sustentável com reciclagem de papel",
+   "resumo": "Papéis que já cumpriram sua finalidade no Judiciário ganham um novo destino ao serem encaminhados para a reciclagem, beneficiando diretamente cerca de...",
+   "link": "https://www.tjmt.jus.br/noticias/2026/11/descarte-processos-judiciais-ganha-destinacao-sustentavel-reciclagem-papel",
+   "fonte": "TJMT",
+   "fonte_id": "tjmt",
+   "data": "2026-11-30T14:38-04:00",
+   "imagem": null,
+   "editorias": []
+  },
+  {
+   "id": "98f4f1920d92",
+   "titulo": "TJMT Inclusivo: Vivência do Judiciário no Parque Tia Nair",
+   "resumo": "O Poder Judiciário de Mato Grosso realiza, no dia 5 de dezembro, das 6h às 12h, em Cuiabá, a 1ª edição do TJMT Inclusivo: Vivência do Judiciário no Pa...",
+   "link": "https://www.tjmt.jus.br/noticias/2026/11/tjmt-inclusivo-vivencia-judiciario-no-parque-tia-nair",
+   "fonte": "TJMT",
+   "fonte_id": "tjmt",
+   "data": "2026-11-30T13:55-04:00",
+   "imagem": null,
+   "editorias": []
+  },
+  {
+   "id": "a85d032de836",
+   "titulo": "Grupos reflexivos buscam reconstruir ideal de masculinidade, aponta professor da UFMT",
+   "resumo": "Quando um homem é encaminhado pela Justiça para participar de um Grupo Reflexivo e Responsabilizante para Homens Autores de Violência Doméstica e Fami...",
+   "link": "https://www.tjmt.jus.br/noticias/2026/11/grupos-reflexivos-buscam-reconstruir-ideal-masculinidade-aponta-professor-ufmt",
+   "fonte": "TJMT",
+   "fonte_id": "tjmt",
+   "data": "2026-11-30T13:29-04:00",
+   "imagem": null,
+   "editorias": [
+    "penal"
+   ]
+  },
+  {
+   "id": "99a16cb1661b",
+   "titulo": "Webinário para apresentação da ferramenta Atalaia é antecipado para o dia 10",
+   "resumo": "O webinário de apresentação da ferramenta Atalaia foi antecipado e será realizado no dia 10 de dezembro, às 10h30, pela plataforma Microsoft Teams. In...",
+   "link": "https://www.tjmt.jus.br/noticias/2026/11/webinario-para-apresentacao-ferramenta-atalaia-e-antecipado-para-o-dia-10",
+   "fonte": "TJMT",
+   "fonte_id": "tjmt",
+   "data": "2026-11-30T13:29-04:00",
+   "imagem": null,
+   "editorias": []
+  },
+  {
+   "id": "1dca761eade9",
+   "titulo": "Medidas protetivas devem ser mantidas enquanto houver risco à integridade da mulher, define TJMT",
+   "resumo": "A proteção à integridade física e psicológica da mulher em situação de violência doméstica deve prevalecer enquanto persistirem os motivos que levaram...",
+   "link": "https://www.tjmt.jus.br/noticias/2026/11/medidas-protetivas-devem-ser-mantidas-enquanto-houver-risco-a-integridade-mulher-define-tjmt",
+   "fonte": "TJMT",
+   "fonte_id": "tjmt",
+   "data": "2026-11-30T13:05-04:00",
+   "imagem": null,
+   "editorias": [
+    "jurisprudencia",
+    "penal"
+   ]
+  },
+  {
+   "id": "fb6ba9fb5097",
+   "titulo": "Dino dá cinco dias para governo reforçar combate a queimadas no Pará",
+   "resumo": "O ministro Flávio Dino, do Supremo Tribunal Federal (STF), deu prazo de cinco dias para que o governo federal reforce sua atuação direta contra as queimadas nos estados do Pará e Maranhão, incluindo a mobilização de efetivos da Força Nacional e das Forças…",
+   "link": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-11/dino-da-cinco-dias-para-governo-reforcar-combate-queimadas-no-para",
+   "fonte": "Agência Brasil",
+   "fonte_id": "agbrasil",
+   "data": "2026-11-30T12:27-04:00",
+   "imagem": null,
+   "editorias": [
+    "pratica"
+   ]
+  },
+  {
+   "id": "c06180583ed5",
+   "titulo": "TJMT celebra 10 anos de criação de Núcleo com seminário sobre gerenciamento de precedentes",
+   "resumo": "O Código Civil de 2015 introduziu no ordenamento jurídico brasileiro o sistema de precedentes, o que representou um enorme desafio aos tribunais quant...",
+   "link": "https://www.tjmt.jus.br/noticias/2026/11/tjmt-celebra-10-anos-criacao-nucleo-seminario-sobre-gerenciamento-precedentes",
+   "fonte": "TJMT",
+   "fonte_id": "tjmt",
+   "data": "2026-11-30T12:18-04:00",
+   "imagem": null,
+   "editorias": []
+  },
+  {
+   "id": "c65dbe8dc989",
+   "titulo": "Tribunal de Justiça certifica facilitadores para fortalecer a cultura de paz em Mato Grosso",
+   "resumo": "O Tribunal de Justiça de Mato Grosso (TJMT) entregou 73 certificados de formação em Justiça Restaurativa nesta sexta-feira (27). O ato aconteceu duran...",
+   "link": "https://www.tjmt.jus.br/noticias/2026/11/tribunal-justica-certifica-facilitadores-para-fortalecer-a-cultura-paz-em-mato-grosso",
+   "fonte": "TJMT",
+   "fonte_id": "tjmt",
+   "data": "2026-11-30T11:56-04:00",
+   "imagem": null,
+   "editorias": []
+  },
+  {
+   "id": "85f0be2523bb",
+   "titulo": "Ministério da Segurança é chance de fazer direito, diz especialista",
+   "resumo": "A criação do Ministério da Segurança Pública é uma oportunidade de enfrentar o crime organizado no país e os estados devem aderir às novas políticas públicas. A avaliação é da diretora e fundadora do Instituto Fogo Cruzado, Cecília Olliveira. A organização…",
+   "link": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-11/ministerio-da-seguranca-e-chance-de-fazer-direito-diz-especialista",
+   "fonte": "Agência Brasil",
+   "fonte_id": "agbrasil",
+   "data": "2026-11-29T15:00-04:00",
+   "imagem": null,
+   "editorias": [
+    "penal"
+   ]
+  },
   {
    "id": "b5954ba35567",
    "titulo": "Justiça mantém prisão preventiva do atacante David Corrêa, do Vasco",
@@ -4485,57 +4644,6 @@
    "imagem": null,
    "editorias": [
     "pratica"
-   ]
-  },
-  {
-   "id": "9a18b7f944ad",
-   "titulo": "STF determina soltura de desembargador preso na Operação Unha e Carne",
-   "resumo": "O ministro do Supremo Tribunal Federal (STF) Alexandre de Moraes autorizou a soltura do desembargador federal Macário Júdice. Ele havia sido preso durante a Operação Unha e Carne, da Polícia Federal (PF), em dezembro do ano passado. >> Clique aqui e leia mais…",
-   "link": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-10/stf-determina-soltura-de-desembargador-preso-na-operacao-unha-e-carne",
-   "fonte": "Agência Brasil",
-   "fonte_id": "agbrasil",
-   "data": "2026-10-31T14:30-04:00",
-   "imagem": null,
-   "editorias": [
-    "penal"
-   ]
-  },
-  {
-   "id": "466d1f4a2f9c",
-   "titulo": "Justiça intima Jairinho a justificar apelação por morte de Henry Borel",
-   "resumo": "O desembargador Joaquim Domingos de Almeida Neto, da 7ª Câmara Criminal do Tribunal de Justiça do Rio de Janeiro (TJRJ), determinou a intimação da defesa do ex-vereador Jairo Souza Santos Júnior, conhecido como Dr. Jairinho, a apresentar as razões que embasam…",
-   "link": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-10/justica-intima-jairinho-justificar-apelacao-por-morte-de-henry-borel",
-   "fonte": "Agência Brasil",
-   "fonte_id": "agbrasil",
-   "data": "2026-10-31T09:04-04:00",
-   "imagem": null,
-   "editorias": [
-    "penal",
-    "pratica"
-   ]
-  },
-  {
-   "id": "0f2ad64eceea",
-   "titulo": "Presidente do STJ encerra agenda institucional a Moçambique neste fim de semana",
-   "resumo": "",
-   "link": "https://www.stj.jus.br/sites/portalp/Paginas/Comunicacao/Noticias/2026/30102026-Presidente-do-STJ-encerra-agenda-institucional-a-Mocambique-neste-fim-de-semana.aspx",
-   "fonte": "STJ",
-   "fonte_id": "stj",
-   "data": "2026-10-30T16:51-04:00",
-   "imagem": "https://www.stj.jus.br/sites/portalp/PublishingImages/Paginas/Comunicacao/Noticias/2026/30102026-Presidente-do-STJ-encerra-agenda-institucional-a-Mocambique-neste-fim-de-semana/Mo%c3%a7ambique.jpeg",
-   "editorias": []
-  },
-  {
-   "id": "339ddb66dc2d",
-   "titulo": "Caseiro explorado e usado como laranja no DF receberá pensão mensal",
-   "resumo": "A Justiça do Trabalho determinou o pagamento de uma pensão mensal de um salário mínimo a um caseiro de 56 anos que passou 28 anos trabalhando para uma família no Distrito Federal em condições análogas à escravidão. O homem também foi usado como laranja em…",
-   "link": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-10/caseiro-explorado-eusado-como-laranja-no-df-recebera-pensao-mensal",
-   "fonte": "Agência Brasil",
-   "fonte_id": "agbrasil",
-   "data": "2026-10-30T15:49-04:00",
-   "imagem": null,
-   "editorias": [
-    "familia"
    ]
   }
  ]
