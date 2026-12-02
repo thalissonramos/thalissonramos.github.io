@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-11-30T16:43-04:00",
+ "atualizado": "2026-12-02T01:18-04:00",
  "fontes": {
   "stf": {
    "nome": "STF",
@@ -23,11 +23,141 @@
   },
   "agbrasil": {
    "nome": "Agência Brasil",
-   "itens": 6,
+   "itens": 3,
    "ok": true
   }
  },
  "itens": [
+  {
+   "id": "d88fef9a5a96",
+   "titulo": "Servidores do TJMT comemoram bicampeonato do Selo Diamante em clima de emoção e reconhecimento",
+   "resumo": "O anúncio de uma conquista que leva o nome de todo o Judiciário mato-grossense transformou a tarde desta terça-feira (1º) em um momento de festa, orgu...",
+   "link": "https://www.tjmt.jus.br/noticias/2026/12/servidores-tjmt-comemoram-bicampeonato-selo-diamante-em-clima-emocao-e-reconhecimento",
+   "fonte": "TJMT",
+   "fonte_id": "tjmt",
+   "data": "2026-12-01T18:44-04:00",
+   "imagem": null,
+   "editorias": []
+  },
+  {
+   "id": "c26130b5cc21",
+   "titulo": "Torneio Novembro Azul do TJMT une futebol, integração e conscientização sobre saúde masculina",
+   "resumo": "A manhã do último sábado (28) foi de futebol e integração na Associação dos Magistrados Mato-grossenses (AMAM), em Cuiabá. Seis equipes participaram d...",
+   "link": "https://www.tjmt.jus.br/noticias/2026/12/torneio-novembro-azul-tjmt-une-futebol-integracao-e-conscientizacao-sobre-saude-masculina",
+   "fonte": "TJMT",
+   "fonte_id": "tjmt",
+   "data": "2026-12-01T18:00-04:00",
+   "imagem": null,
+   "editorias": []
+  },
+  {
+   "id": "c160fa6dad93",
+   "titulo": "Mutirão de Cidadania garante direitos à população do quilombo Mata Cavalo",
+   "resumo": "A união do sistema de Justiça garantiu direitos a dezenas de famílias da comunidade quilombola de Mata Cavalo, em Nossa Senhora do Livramento (40 km d...",
+   "link": "https://www.tjmt.jus.br/noticias/2026/12/mutirao-cidadania-garante-direitos-a-populacao-quilombo-mata-cavalo",
+   "fonte": "TJMT",
+   "fonte_id": "tjmt",
+   "data": "2026-12-01T17:17-04:00",
+   "imagem": null,
+   "editorias": [
+    "familia"
+   ]
+  },
+  {
+   "id": "f1a0e7a24ac1",
+   "titulo": "TJMT conquista Selo Diamante do CNJ pelo segundo ano consecutivo",
+   "resumo": "O Tribunal de Justiça de Mato Grosso (TJMT) conquistou, pelo segundo ano consecutivo, o Selo Diamante no Prêmio CNJ de Qualidade. O resultado da ediçã...",
+   "link": "https://www.tjmt.jus.br/noticias/2026/12/tjmt-conquista-selo-diamante-cnj-pelo-segundo-ano-consecutivo",
+   "fonte": "TJMT",
+   "fonte_id": "tjmt",
+   "data": "2026-12-01T16:48-04:00",
+   "imagem": null,
+   "editorias": []
+  },
+  {
+   "id": "e49abacea690",
+   "titulo": "Confira o valor da UPF atualizado em dezembro de 2026",
+   "resumo": "O Departamento de Controle e Arrecadação (DCA) do Tribunal de Justiça de Mato Grosso (TJMT) informa que o valor da Unidade Padrão Fiscal (UPF/MT) para...",
+   "link": "https://www.tjmt.jus.br/noticias/2026/12/confira-o-valor-upf-atualizado-em-dezembro-2026",
+   "fonte": "TJMT",
+   "fonte_id": "tjmt",
+   "data": "2026-12-01T15:15-04:00",
+   "imagem": null,
+   "editorias": []
+  },
+  {
+   "id": "c072c58b38e7",
+   "titulo": "Nova diretoria da Associação Mato-grossense de Pesquisa e Apoio à Adoção toma posse no TJMT",
+   "resumo": "A Associação Mato-grossense de Pesquisa e Apoio à Adoção (AMPARA) empossou sua nova diretoria para o triênio 2026-2029, em cerimônia realizada na sext...",
+   "link": "https://www.tjmt.jus.br/noticias/2026/12/nova-diretoria-associacao-mato-grossense-pesquisa-e-apoio-a-adocao-toma-posse-no-tjmt",
+   "fonte": "TJMT",
+   "fonte_id": "tjmt",
+   "data": "2026-12-01T13:59-04:00",
+   "imagem": null,
+   "editorias": [
+    "familia",
+    "civel"
+   ]
+  },
+  {
+   "id": "c030b9642b64",
+   "titulo": "Tribunal de Justiça do Rio tem novo presidente para os próximos 2 anos",
+   "resumo": "O desembargador Elton Martinez Carvalho Leme foi eleito presidente do Tribunal de Justiça do Rio de Janeiro (TJRJ) no biênio 2027/2028, em sessão realizada nessa segunda-feira (30). Ele substituirá o atual presidente, desembargador Ricardo Couto de Castro…",
+   "link": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/tribunal-de-justica-do-rio-tem-novo-presidente-para-os-proximos-2-anos",
+   "fonte": "Agência Brasil",
+   "fonte_id": "agbrasil",
+   "data": "2026-12-01T07:28-04:00",
+   "imagem": null,
+   "editorias": [
+    "pratica"
+   ]
+  },
+  {
+   "id": "d2d9b0581566",
+   "titulo": "Especialistas discutem os rumos do sistema de precedentes após dez anos do Código de Processo Civil",
+   "resumo": "Como garantir que casos semelhantes recebam decisões semelhantes sem deixar de considerar as particularidades de cada situação? E até que ponto a tecn...",
+   "link": "https://www.tjmt.jus.br/noticias/2026/11/especialistas-discutem-os-rumos-sistema-precedentes-apos-dez-anos-codigo-processo-civil",
+   "fonte": "TJMT",
+   "fonte_id": "tjmt",
+   "data": "2026-11-30T19:10-04:00",
+   "imagem": null,
+   "editorias": [
+    "pratica"
+   ]
+  },
+  {
+   "id": "dc0ca826b3b2",
+   "titulo": "Marcos Machado e Lídio Modesto passam a atuar como preceptores em estágio probatório",
+   "resumo": "Os desembargadores Marcos Machado e Lídio Modesto da Silva Filho passam a atuar como preceptores de juízes(as) substitutos(as) do Poder Judiciário de ...",
+   "link": "https://www.tjmt.jus.br/noticias/2026/11/marcos-machado-e-lidio-modesto-passam-a-atuar-como-preceptores-em-estagio-probatorio",
+   "fonte": "TJMT",
+   "fonte_id": "tjmt",
+   "data": "2026-11-30T17:24-04:00",
+   "imagem": null,
+   "editorias": []
+  },
+  {
+   "id": "770acdbc0a02",
+   "titulo": "Círculos de paz ajudam a identificar situações de sofrimento emocional entre estudantes",
+   "resumo": "Sete círculos de construção de paz foram necessários para que uma estudante se sentisse segura para compartilhar situações de sofrimento emocional que...",
+   "link": "https://www.tjmt.jus.br/noticias/2026/11/circulos-paz-ajudam-a-identificar-situacoes-sofrimento-emocional-entre-estudantes",
+   "fonte": "TJMT",
+   "fonte_id": "tjmt",
+   "data": "2026-11-30T17:23-04:00",
+   "imagem": null,
+   "editorias": []
+  },
+  {
+   "id": "e6fffdab4722",
+   "titulo": "Projeto “A Escola Ensina, a Mulher Agradece” tem votação aberta até terça-feira (1º)",
+   "resumo": "Talento, criatividade e uma mensagem de respeito às mulheres. Esses são os ingredientes dos trabalhos classificados no II Concurso Escolar de Expressã...",
+   "link": "https://www.tjmt.jus.br/noticias/2026/11/projeto-a-escola-ensina-a-mulher-agradece-tem-votacao-aberta-ate-terca-feira-1",
+   "fonte": "TJMT",
+   "fonte_id": "tjmt",
+   "data": "2026-11-30T16:56-04:00",
+   "imagem": null,
+   "editorias": []
+  },
   {
    "id": "5c57006c19ee",
    "titulo": "Poder Judiciário realiza Mutirão de Cidadania no Quilombo Mata Cavalo nesta terça-feira (1º)",
@@ -4631,19 +4761,6 @@
    "editorias": [
     "jurisprudencia",
     "penal"
-   ]
-  },
-  {
-   "id": "362172f86be3",
-   "titulo": "Fux atende AGU e inclui ministérios e Abras em debate sobre bets",
-   "resumo": "A pedido da Advocacia-Geral da União (AGU), o ministro Luiz Fux, do Supremo Tribunal Federal (STF), decidiu neste domingo (1°) convocar representantes dos ministérios da Saúde e da Justiça e Segurança Pública para a audiência em que vão ser discutidos os…",
-   "link": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-11/fux-atende-agu-e-inclui-ministerios-e-abras-em-debate-sobre-bets",
-   "fonte": "Agência Brasil",
-   "fonte_id": "agbrasil",
-   "data": "2026-11-01T16:55-04:00",
-   "imagem": null,
-   "editorias": [
-    "pratica"
    ]
   }
  ]
