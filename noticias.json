@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-02T01:18-04:00",
+ "atualizado": "2026-12-03T05:43-04:00",
  "fontes": {
   "stf": {
    "nome": "STF",
@@ -23,11 +23,129 @@
   },
   "agbrasil": {
    "nome": "Agência Brasil",
-   "itens": 3,
+   "itens": 2,
    "ok": true
   }
  },
  "itens": [
+  {
+   "id": "79bbdfe1d74f",
+   "titulo": "TJMT realiza inventário florestal do Projeto CompensaJUD em Chapada dos Guimarães",
+   "resumo": "O Núcleo de Sustentabilidade do Tribunal de Justiça de Mato Grosso (TJMT), em parceria com o Programa Verde Novo, realizou, nesta segunda-feira (30), ...",
+   "link": "https://www.tjmt.jus.br/noticias/2026/12/tjmt-realiza-inventario-florestal-projeto-compensajud-em-chapada-guimaraes",
+   "fonte": "TJMT",
+   "fonte_id": "tjmt",
+   "data": "2026-12-02T19:04-04:00",
+   "imagem": null,
+   "editorias": [
+    "sucessoes"
+   ]
+  },
+  {
+   "id": "779038a91f78",
+   "titulo": "Prêmio CNJ de Qualidade: Justiça de Mato Grosso lidera produtividade no país",
+   "resumo": "O Tribunal de Justiça de Mato Grosso (TJMT) ficou em primeiro lugar no eixo de produtividade do Prêmio CNJ de Qualidade 2026 entre os tribunais da Jus...",
+   "link": "https://www.tjmt.jus.br/noticias/2026/12/premio-cnj-qualidade-justica-mato-grosso-lidera-produtividade-no-pais",
+   "fonte": "TJMT",
+   "fonte_id": "tjmt",
+   "data": "2026-12-02T18:27-04:00",
+   "imagem": null,
+   "editorias": []
+  },
+  {
+   "id": "6875fe7a7c30",
+   "titulo": "Selo Diamante: TJMT fica entre os cinco melhores tribunais estaduais do país",
+   "resumo": "O Tribunal de Justiça de Mato Grosso (TJMT) está entre os cinco tribunais estaduais mais bem avaliados do Brasil no Prêmio CNJ de Qualidade 2026. Com ...",
+   "link": "https://www.tjmt.jus.br/noticias/2026/12/selo-diamante-tjmt-fica-entre-os-cinco-melhores-tribunais-estaduais-pais",
+   "fonte": "TJMT",
+   "fonte_id": "tjmt",
+   "data": "2026-12-02T17:09-04:00",
+   "imagem": null,
+   "editorias": []
+  },
+  {
+   "id": "fad933f85e2e",
+   "titulo": "Paranatinga suspende expediente nesta quinta-feira em comemoração ao dia do padroeiro municipal",
+   "resumo": "A Comarca de Paranatinga (distante 373 km a leste de Cuiabá) terá o expediente suspendo nesta quinta-feira (03/12), em razão do feriado municipal em c...",
+   "link": "https://www.tjmt.jus.br/noticias/2026/12/paranatinga-suspende-expediente-nesta-quinta-feira-em-comemoracao-ao-dia-padroeiro-municipal",
+   "fonte": "TJMT",
+   "fonte_id": "tjmt",
+   "data": "2026-12-02T16:33-04:00",
+   "imagem": null,
+   "editorias": [
+    "pratica"
+   ]
+  },
+  {
+   "id": "d6ba3d767731",
+   "titulo": "Comarca de Alto Taquari abre seleção para assessor de gabinete com atuação presencial",
+   "resumo": "A Comarca de Alto Taquari torna pública a abertura de inscrições para contratação, em cargo comissionado, de assessor de gabinete II PDA-CNE-VIII, reg...",
+   "link": "https://www.tjmt.jus.br/noticias/2026/12/comarca-alto-taquari-abre-selecao-para-assessor-gabinete-atuacao-presencial",
+   "fonte": "TJMT",
+   "fonte_id": "tjmt",
+   "data": "2026-12-02T16:33-04:00",
+   "imagem": null,
+   "editorias": []
+  },
+  {
+   "id": "05d320c7c636",
+   "titulo": "Esmagis-MT lança nesta quinta-feira a 4ª edição da Revista Interface Direito e Sociedade",
+   "resumo": "Escola Superior da Magistratura de Mato Grosso (Esmagis-MT) lança nesta quinta-feira (3 de dezembro) a quarta edição da Revista Interface Direito e So...",
+   "link": "https://www.tjmt.jus.br/noticias/2026/12/esmagis-mt-lanca-nesta-quinta-feira-a-4-edicao-revista-interface-direito-e-sociedade",
+   "fonte": "TJMT",
+   "fonte_id": "tjmt",
+   "data": "2026-12-02T16:08-04:00",
+   "imagem": null,
+   "editorias": []
+  },
+  {
+   "id": "83c9433b0f4f",
+   "titulo": "Proteção às mulheres nos cartórios é tema de webinário da Corregedoria",
+   "resumo": "Procuração que dá ao companheiro amplos poderes para vender um imóvel, renúncia de bens sem que a mulher compreenda seus direitos e efeitos ou partilh...",
+   "link": "https://www.tjmt.jus.br/noticias/2026/12/protecao-as-mulheres-nos-cartorios-e-tema-webinario-corregedoria",
+   "fonte": "TJMT",
+   "fonte_id": "tjmt",
+   "data": "2026-12-02T15:37-04:00",
+   "imagem": null,
+   "editorias": [
+    "civel"
+   ]
+  },
+  {
+   "id": "66557b79f64d",
+   "titulo": "Sarau da Esmagis-MT reúne cultura, memória e produção jurídica nesta quinta-feira (3)",
+   "resumo": "A Escola Superior da Magistratura de Mato Grosso (Esmagis-MT) realiza nesta quinta-feira (3 de dezembro), a partir das 16h, a IX edição do Sarau Prosa...",
+   "link": "https://www.tjmt.jus.br/noticias/2026/12/sarau-esmagis-mt-reune-cultura-memoria-e-producao-juridica-nesta-quinta-feira-3",
+   "fonte": "TJMT",
+   "fonte_id": "tjmt",
+   "data": "2026-12-02T15:15-04:00",
+   "imagem": null,
+   "editorias": []
+  },
+  {
+   "id": "cbd61baa05f8",
+   "titulo": "TJMT reafirma igualdade de direitos entre filhos biológicos e socioafetivos",
+   "resumo": "Os laços de afeto, cuidado e convivência familiar podem garantir o reconhecimento da paternidade mesmo após a morte de quem exerceu o papel de pai. Co...",
+   "link": "https://www.tjmt.jus.br/noticias/2026/12/tjmt-reafirma-igualdade-direitos-entre-filhos-biologicos-e-socioafetivos",
+   "fonte": "TJMT",
+   "fonte_id": "tjmt",
+   "data": "2026-12-02T15:09-04:00",
+   "imagem": null,
+   "editorias": [
+    "familia"
+   ]
+  },
+  {
+   "id": "edafe3e20854",
+   "titulo": "Membros do Comitê de Equidade Racial do TJ participam de encerramento do projeto Vozes Ancestrais",
+   "resumo": "O projeto Vozes Ancestrais 2026 - Riqueza Cultural dos Povos Quilombolas, realizado pela Escola Estadual de Desenvolvimento Integral de Educação Básic...",
+   "link": "https://www.tjmt.jus.br/noticias/2026/12/membros-comite-equidade-racial-tj-participam-encerramento-projeto-vozes-ancestrais",
+   "fonte": "TJMT",
+   "fonte_id": "tjmt",
+   "data": "2026-12-02T14:25-04:00",
+   "imagem": null,
+   "editorias": []
+  },
   {
    "id": "d88fef9a5a96",
    "titulo": "Servidores do TJMT comemoram bicampeonato do Selo Diamante em clima de emoção e reconhecimento",
