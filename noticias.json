@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-04T12:36-04:00",
+ "atualizado": "2026-12-05T12:46-04:00",
  "fontes": {
   "stf": {
    "nome": "STF",
@@ -13,8 +13,8 @@
   },
   "tjmt": {
    "nome": "TJMT",
-   "itens": 10,
-   "ok": true
+   "itens": 0,
+   "ok": false
   },
   "cnj": {
    "nome": "CNJ",
@@ -28,6 +28,19 @@
   }
  },
  "itens": [
+  {
+   "id": "30499301dbfc",
+   "titulo": "Moraes vota a favor da Lei da Dosimetria e placar está 4 a 0 no STF",
+   "resumo": "O ministro do Supremo Tribunal Federal (STF) Alexandre de Moraes votou, nesta sexta-feira (4), a favor da Lei da Dosimetria. Ele julgou “improcedentes” as quatros ações diretas de inconstitucionalidade (ADIs) que questionam a norma que reduz a pena para…",
+   "link": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/moraes-vota-favor-da-lei-da-dosimetria-e-placar-esta-4-0-no-stf",
+   "fonte": "Agência Brasil",
+   "fonte_id": "agbrasil",
+   "data": "2026-12-04T15:14-04:00",
+   "imagem": null,
+   "editorias": [
+    "penal"
+   ]
+  },
   {
    "id": "fd187efd0e9b",
    "titulo": "Justiça Restaurativa fortalece diálogo e liderança conciliatória no Exército em Rondonópolis",
@@ -4470,230 +4483,6 @@
    "fonte_id": "stj",
    "data": "2026-11-05T12:49-04:00",
    "imagem": "https://www.stj.jus.br/sites/portalp/PublishingImages/Paginas/Comunicacao/Noticias/2026/05112026-STJ-e-CNJ-assinam-acordo-de-cooperacao-para-compartilhamento-de-dados-/PORTAL_RLZ-2171.jpg",
-   "editorias": []
-  },
-  {
-   "id": "3390912e952c",
-   "titulo": "STJ reúne tribunais para debater aplicação da relevância nos recursos especiais",
-   "resumo": "",
-   "link": "https://www.stj.jus.br/sites/portalp/Paginas/Comunicacao/Noticias/2026/05112026-STJ-reune-tribunais-para-debater-aplicacao-da-relevancia-nos-recursos-especiais.aspx",
-   "fonte": "STJ",
-   "fonte_id": "stj",
-   "data": "2026-11-05T12:24-04:00",
-   "imagem": "https://www.stj.jus.br/sites/portalp/PublishingImages/Paginas/Comunicacao/Noticias/2026/05112026-STJ-reune-tribunais-para-debater-aplicacao-da-relevancia-nos-recursos-especiais/PORTAL_RLZ-1850.jpg",
-   "editorias": []
-  },
-  {
-   "id": "0268aee560ba",
-   "titulo": "STJ apresenta novas ferramentas e programas para fortalecer atuação como corte de precedentes",
-   "resumo": "",
-   "link": "https://www.stj.jus.br/sites/portalp/Paginas/Comunicacao/Noticias/2026/05112026-STJ-apresenta-novas-ferramentas-e-programas-para-fortalecer-atuacao-como-corte-de-precedentes.aspx",
-   "fonte": "STJ",
-   "fonte_id": "stj",
-   "data": "2026-11-05T12:06-04:00",
-   "imagem": "https://www.stj.jus.br/sites/portalp/SiteAssets/imagens/internas_noticias/PORTAL_GUT_8937.jpg",
-   "editorias": []
-  },
-  {
-   "id": "6f289b32a749",
-   "titulo": "Rádio Decidendi aborda relação entre os repetitivos e o novo modelo da relevância",
-   "resumo": "",
-   "link": "https://www.stj.jus.br/sites/portalp/Paginas/Comunicacao/Noticias/2026/05112026-Radio-Decidendi-aborda-relacao-entre-os-repetitivos-e-o-novo-modelo-da-relevancia.aspx",
-   "fonte": "STJ",
-   "fonte_id": "stj",
-   "data": "2026-11-05T07:50-04:00",
-   "imagem": null,
-   "editorias": [
-    "jurisprudencia",
-    "pratica"
-   ]
-  },
-  {
-   "id": "dba37eea3350",
-   "titulo": "STJ lança tutorial sobre nova página do calendário de sessões de julgamento",
-   "resumo": "",
-   "link": "https://www.stj.jus.br/sites/portalp/Paginas/Comunicacao/Noticias/2026/05112026-STJ-lanca-tutorial-sobre-nova-pagina-do-calendario-de-sessoes-de-julgamento.aspx",
-   "fonte": "STJ",
-   "fonte_id": "stj",
-   "data": "2026-11-05T07:10-04:00",
-   "imagem": null,
-   "editorias": [
-    "jurisprudencia"
-   ]
-  },
-  {
-   "id": "e0764efb8127",
-   "titulo": "Terceira Seção reconhece relevância sobre exigência de laudo técnico para avaliar personalidade do agente na dosimetria da pena",
-   "resumo": "",
-   "link": "https://www.stj.jus.br/sites/portalp/Paginas/Comunicacao/Noticias/2026/05112026-Terceira-Secao-reconhece-relevancia-sobre-exigencia-de-laudo-tecnico-para-avaliar-personalidade-do-agente-na.aspx",
-   "fonte": "STJ",
-   "fonte_id": "stj",
-   "data": "2026-11-05T06:55-04:00",
-   "imagem": "https://www.stj.jus.br/sites/portalp/SiteAssets/imagens/internas_noticias/Sergio%20Kukina%20interna.jpg",
-   "editorias": [
-    "jurisprudencia",
-    "penal"
-   ]
-  },
-  {
-   "id": "bb779eb1b8a9",
-   "titulo": "STJ realiza Encontro Nacional sobre a Relevância da Questão de Direito Federal, com transmissão ao vivo",
-   "resumo": "",
-   "link": "https://www.stj.jus.br/sites/portalp/Paginas/Comunicacao/Noticias/2026/04112026-STJ-realiza-Encontro-Nacional-sobre-a-Relevancia-da-Questao-de-Direito-Federal--com-transmissao-ao-vivo.aspx",
-   "fonte": "STJ",
-   "fonte_id": "stj",
-   "data": "2026-11-05T06:00-04:00",
-   "imagem": null,
-   "editorias": []
-  },
-  {
-   "id": "85d5dd69cff7",
-   "titulo": "3º Prêmio Acadêmico de Conciliação revela talentos do Direito e soluções inovadoras em Rondonópolis",
-   "resumo": "Estudantes do curso de Direito de quatro universidades de Rondonópolis foram premiados, na terça-feira (3), pela apresentação de projetos inovadores v...",
-   "link": "https://www.tjmt.jus.br/noticias/2026/11/3-premio-academico-conciliacao-revela-talentos-direito-e-solucoes-inovadoras-em-rondonopolis",
-   "fonte": "TJMT",
-   "fonte_id": "tjmt",
-   "data": "2026-11-04T18:23-04:00",
-   "imagem": null,
-   "editorias": []
-  },
-  {
-   "id": "d64913549e47",
-   "titulo": "Fachin dá 15 dias para PGR analisar indiciamento de Vorcaro",
-   "resumo": "O ministro Edson Fachin, do Supremo Tribunal Federal (STF), deu prazo de 15 dias para a Procuradoria-Geral da República (PGR) se manifestar sobre o relatório no qual a Polícia Federal (PF) indiciou o ex-banqueiro Daniel Vorcaro e mais 14 investigados pelas…",
-   "link": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-11/fachin-da-15-dias-para-pgr-analisar-indiciamento-de-vorcaro",
-   "fonte": "Agência Brasil",
-   "fonte_id": "agbrasil",
-   "data": "2026-11-04T17:27-04:00",
-   "imagem": null,
-   "editorias": [
-    "pratica"
-   ]
-  },
-  {
-   "id": "77cc3d6bcb0f",
-   "titulo": "Energisa e Claro são primeiras empresas a integrar programa Selo Amigo dos Juizados Especiais",
-   "resumo": "A Energisa Mato Grosso e a Claro S/A são as primeiras empresas de Mato Grosso a integrarem o programa Selo Amigo dos Juizados Especiais. A iniciativa ...",
-   "link": "https://www.tjmt.jus.br/noticias/2026/11/energisa-e-claro-sao-primeiras-empresas-a-integrar-programa-selo-amigo-juizados-especiais",
-   "fonte": "TJMT",
-   "fonte_id": "tjmt",
-   "data": "2026-11-04T17:21-04:00",
-   "imagem": null,
-   "editorias": []
-  },
-  {
-   "id": "71826a3f1270",
-   "titulo": "Operação Faroeste: STJ condena mais uma desembargadora do TJBA e cassa aposentadoria",
-   "resumo": "Desembargadora aposentada Sandra Inês Azevedo foi condenada pela Corte Especial à pena de 14 anos e 20 dias de prisão. Ela é a segunda integrante do TJBA a receber condenação pelo colegiado.",
-   "link": "https://www.stj.jus.br/sites/portalp/Paginas/Comunicacao/Noticias/2026/04112026-Operacao-Faroeste-STJ-condena-mais-uma-desembargadora-do-TJBA-e-cassa-aposentadoria.aspx",
-   "fonte": "STJ",
-   "fonte_id": "stj",
-   "data": "2026-11-04T17:11-04:00",
-   "imagem": "https://www.stj.jus.br/sites/portalp/SiteAssets/imagens/destaques/CAPA_PORTAL_RLZ_1525.jpg",
-   "editorias": [
-    "jurisprudencia",
-    "penal"
-   ]
-  },
-  {
-   "id": "718c8cc56c53",
-   "titulo": "Confira o valor da UPF para novembro de 2026",
-   "resumo": "O Departamento de Controle e Arrecadação (DCA) do Tribunal de Justiça de Mato Grosso (TJMT) informa que o valor da Unidade Padrão Fiscal (UPF/MT) para...",
-   "link": "https://www.tjmt.jus.br/noticias/2026/11/confira-o-valor-upf-para-novembro-2026",
-   "fonte": "TJMT",
-   "fonte_id": "tjmt",
-   "data": "2026-11-04T16:27-04:00",
-   "imagem": null,
-   "editorias": []
-  },
-  {
-   "id": "ef70295775a8",
-   "titulo": "Círculo de Paz promove reflexão sobre bullying e convivência respeitosa entre estudantes",
-   "resumo": "Diálogo, escuta e empatia foram os caminhos escolhidos para levar alunos a refletir sobre o respeito às diferenças e a construção de relações mais sau...",
-   "link": "https://www.tjmt.jus.br/noticias/2026/11/circulo-paz-promove-reflexao-sobre-bullying-e-convivencia-respeitosa-entre-estudantes",
-   "fonte": "TJMT",
-   "fonte_id": "tjmt",
-   "data": "2026-11-04T16:07-04:00",
-   "imagem": null,
-   "editorias": []
-  },
-  {
-   "id": "f92b66d34c54",
-   "titulo": "Justiça de MT intensifica julgamentos de processos envolvendo violência contra a mulher",
-   "resumo": "O Tribunal de Justiça de Mato Grosso (TJMT) participará da 34ª Semana da Justiça pela Paz em Casa, entre os dias 23 e 27 de novembro. A mobilização na...",
-   "link": "https://www.tjmt.jus.br/noticias/2026/11/justica-mt-intensifica-julgamentos-processos-envolvendo-violencia-contra-a-mulher",
-   "fonte": "TJMT",
-   "fonte_id": "tjmt",
-   "data": "2026-11-04T15:48-04:00",
-   "imagem": null,
-   "editorias": [
-    "jurisprudencia"
-   ]
-  },
-  {
-   "id": "74eac3b6a3cc",
-   "titulo": "Ministro Og Fernandes participa de sua última sessão na Corte Especial",
-   "resumo": "",
-   "link": "https://www.stj.jus.br/sites/portalp/Paginas/Comunicacao/Noticias/2026/04112026-Ministro-Og-Fernandes-participa-de-sua-ultima-sessao-na-Corte-Especial.aspx",
-   "fonte": "STJ",
-   "fonte_id": "stj",
-   "data": "2026-11-04T15:40-04:00",
-   "imagem": "https://www.stj.jus.br/sites/portalp/SiteAssets/imagens/internas_noticias/Og_Fernandes_homenagem_PORTAL_INTERNA_RLZ_1504.jpg",
-   "editorias": [
-    "jurisprudencia",
-    "pratica"
-   ]
-  },
-  {
-   "id": "a4b2e0831051",
-   "titulo": "Anote na Agenda: I Encontro Estadual das Escolas do Sistema de Justiça tem nova data e local",
-   "resumo": "O “I Encontro Estadual das Escolas do Sistema de Justiça de Mato Grosso – Diálogo, conhecimento e integração em favor da sociedade mato-grossense”, te...",
-   "link": "https://www.tjmt.jus.br/noticias/2026/11/anote-na-agenda-i-encontro-estadual-escolas-sistema-justica-tem-nova-data-e-local",
-   "fonte": "TJMT",
-   "fonte_id": "tjmt",
-   "data": "2026-11-04T15:22-04:00",
-   "imagem": null,
-   "editorias": []
-  },
-  {
-   "id": "1d4d9da397a9",
-   "titulo": "Judcultura: entre Fórum e os corais, servidora encontra na música uma paixão que atravessa gerações",
-   "resumo": "Há heranças que não cabem em caixas ou álbuns de família. São as canções que os pais cantam, os acordes que ecoam pela casa e as melodias que, sem per...",
-   "link": "https://www.tjmt.jus.br/noticias/2026/11/judcultura-entre-forum-e-os-corais-servidora-encontra-na-musica-uma-paixao-que-atravessa-geracoes",
-   "fonte": "TJMT",
-   "fonte_id": "tjmt",
-   "data": "2026-11-04T15:00-04:00",
-   "imagem": null,
-   "editorias": [
-    "sucessoes",
-    "familia"
-   ]
-  },
-  {
-   "id": "f54150455854",
-   "titulo": "Banco deve indenizar pessoa sob curatela por empréstimo consignado sem autorização",
-   "resumo": "Descontos realizados no benefício previdenciário de uma pessoa submetida a curatela, sem comprovação de contratação válida de empréstimo consignado, l...",
-   "link": "https://www.tjmt.jus.br/noticias/2026/11/banco-deve-indenizar-pessoa-sob-curatela-por-emprestimo-consignado-sem-autorizacao",
-   "fonte": "TJMT",
-   "fonte_id": "tjmt",
-   "data": "2026-11-04T13:48-04:00",
-   "imagem": null,
-   "editorias": [
-    "jurisprudencia",
-    "familia",
-    "consumidor",
-    "civel"
-   ]
-  },
-  {
-   "id": "cb37c6bc6231",
-   "titulo": "Ministro Og Fernandes lança livro sobre a história do STF em 10 de novembro",
-   "resumo": "",
-   "link": "https://www.stj.jus.br/sites/portalp/Paginas/Comunicacao/Noticias/2026/04112026-Ministro-Og-Fernandes-lanca-livro-sobre-a-historia-do-STF-em-10-de-novembro.aspx",
-   "fonte": "STJ",
-   "fonte_id": "stj",
-   "data": "2026-11-04T13:26-04:00",
-   "imagem": "https://www.stj.jus.br/sites/portalp/PublishingImages/Paginas/Comunicacao/Noticias/2026/04112026-Ministro-Og-Fernandes-lanca-livro-sobre-a-historia-do-STF-em-10-de-novembro/77672_jornal_mural_cdju.jpg",
    "editorias": []
   }
  ]
