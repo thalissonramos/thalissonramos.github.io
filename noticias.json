@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-06T12:46-04:00",
+ "atualizado": "2026-12-07T17:15-04:00",
  "fontes": {
   "stf": {
    "nome": "STF",
@@ -29,6 +29,52 @@
  },
  "itens": [
   {
+   "id": "5b65fb25342b",
+   "titulo": "STJ sedia encontro internacional sobre proteção de crianças e adolescentes no ambiente digital promovido por PF e UNODC",
+   "resumo": "",
+   "link": "https://www.stj.jus.br/sites/portalp/Paginas/Comunicacao/Noticias/2026/07122026-STJ-sedia-encontro-internacional-sobre-protecao-de-criancas-e-adolescentes-no-ambiente-digital-promovido-por-PF.aspx",
+   "fonte": "STJ",
+   "fonte_id": "stj",
+   "data": "2026-12-07T10:04-04:00",
+   "imagem": "https://www.stj.jus.br/sites/portalp/SiteAssets/imagens/internas_noticias/PORTAL_INTERNA_STJ%200712.jpg",
+   "editorias": []
+  },
+  {
+   "id": "0fbaaa88bd18",
+   "titulo": "STF forma maioria a favor da Lei da Dosimetria",
+   "resumo": "O Supremo Tribunal Federal (STF) formou maioria, neste domingo (6), a favor da Lei da Dosimetria . A norma deve beneficiar os condenados pela trama golpista ligada aos atos de 8 de janeiro de 2023 , incluindo o ex-presidente Jair Bolsonaro . A maioria foi…",
+   "link": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/stf-forma-maioria-favor-da-lei-da-dosimetria",
+   "fonte": "Agência Brasil",
+   "fonte_id": "agbrasil",
+   "data": "2026-12-06T13:50-04:00",
+   "imagem": null,
+   "editorias": [
+    "penal"
+   ]
+  },
+  {
+   "id": "c72b3ed4c253",
+   "titulo": "Messod Azulay Neto e Paulo Sérgio Domingues completam quatro anos no STJ",
+   "resumo": "",
+   "link": "https://www.stj.jus.br/sites/portalp/Paginas/Comunicacao/Noticias/2026/06122026-Messod-Azulay-Neto-e-Paulo-Sergio-Domingues-completam-quatro-anos-no-STJ.aspx",
+   "fonte": "STJ",
+   "fonte_id": "stj",
+   "data": "2026-12-06T08:00-04:00",
+   "imagem": "https://www.stj.jus.br/sites/portalp/PublishingImages/Paginas/Comunicacao/Noticias/2026/06122026-Messod-Azulay-Neto-e-Paulo-Sergio-Domingues-completam-quatro-anos-no-STJ/Carrossel%20final%20azulay%20paulo%20sergio.png",
+   "editorias": []
+  },
+  {
+   "id": "22b1ac567dd5",
+   "titulo": "Simpósio sobre relevância terá lançamento de livro e debates sobre desafios e perspectivas do novo regime",
+   "resumo": "",
+   "link": "https://www.stj.jus.br/sites/portalp/Paginas/Comunicacao/Noticias/2026/04122026-Simposio-sobre-relevancia-tera-lancamento-de-livro-e-debates-sobre-desafios-e-perspectivas-do-novo-regime.aspx",
+   "fonte": "STJ",
+   "fonte_id": "stj",
+   "data": "2026-12-04T16:27-04:00",
+   "imagem": "https://www.stj.jus.br/sites/portalp/SiteAssets/imagens/internas_noticias/PORTAL_INTERNA_fachada_04.12.jpg",
+   "editorias": []
+  },
+  {
    "id": "30499301dbfc",
    "titulo": "Moraes vota a favor da Lei da Dosimetria e placar está 4 a 0 no STF",
    "resumo": "O ministro do Supremo Tribunal Federal (STF) Alexandre de Moraes votou, nesta sexta-feira (4), a favor da Lei da Dosimetria. Ele julgou “improcedentes” as quatros ações diretas de inconstitucionalidade (ADIs) que questionam a norma que reduz a pena para…",
@@ -39,6 +85,19 @@
    "imagem": null,
    "editorias": [
     "penal"
+   ]
+  },
+  {
+   "id": "0b933af595c4",
+   "titulo": "Documentário inspirado em julgamento do STJ alerta sobre os perigos do excesso de peso no trânsito",
+   "resumo": "",
+   "link": "https://www.stj.jus.br/sites/portalp/Paginas/Comunicacao/Noticias/2026/04122026-Documentario-inspirado-em-julgamento-do-STJ-alerta-sobre-os-perigos-do-excesso-de-peso-no-transito.aspx",
+   "fonte": "STJ",
+   "fonte_id": "stj",
+   "data": "2026-12-04T15:03-04:00",
+   "imagem": "https://www.stj.jus.br/sites/portalp/PublishingImages/Paginas/Comunicacao/Noticias/2026/04122026-Documentario-inspirado-em-julgamento-do-STJ-alerta-sobre-os-perigos-do-excesso-de-peso-no-transito/excessos-carrossel-e-miniatura.png",
+   "editorias": [
+    "jurisprudencia"
    ]
   },
   {
@@ -77,6 +136,70 @@
    ]
   },
   {
+   "id": "a3dcae7879a2",
+   "titulo": "Novas playlists do STJ no YouTube acompanham precedentes sob o regime da relevância",
+   "resumo": "",
+   "link": "https://www.stj.jus.br/sites/portalp/Paginas/Comunicacao/Noticias/2026/04122026-Novas-playlists-do-STJ-no-YouTube-acompanham-precedentes-sob-o-regime-da-relevancia.aspx",
+   "fonte": "STJ",
+   "fonte_id": "stj",
+   "data": "2026-12-04T08:10-04:00",
+   "imagem": null,
+   "editorias": []
+  },
+  {
+   "id": "12d033a7ed10",
+   "titulo": "STJ está com inscrições abertas para o seminário internacional sobre crédito público e crise empresarial",
+   "resumo": "",
+   "link": "https://www.stj.jus.br/sites/portalp/Paginas/Comunicacao/Noticias/2026/04122026-STJ-esta-com-inscricoes-abertas-para-o-seminario-internacional-sobre-credito-publico-e-crise-empresarial.aspx",
+   "fonte": "STJ",
+   "fonte_id": "stj",
+   "data": "2026-12-04T08:05-04:00",
+   "imagem": "https://www.stj.jus.br/sites/portalp/PublishingImages/Paginas/Comunicacao/Noticias/2026/04122026-STJ-esta-com-inscricoes-abertas-para-o-seminario-internacional-sobre-credito-publico-e-crise-empresarial/Interna_credito%20%281%29.png",
+   "editorias": []
+  },
+  {
+   "id": "da609dd5fc8f",
+   "titulo": "Reportagem especial mostra como o STJ aplica a lei de proteção à propriedade industrial",
+   "resumo": "",
+   "link": "https://www.stj.jus.br/sites/portalp/Paginas/Comunicacao/Noticias/2026/04122026-Reportagem-especial-mostra-como-o-STJ-aplica-a-lei-de-protecao-a-propriedade-industrial.aspx",
+   "fonte": "STJ",
+   "fonte_id": "stj",
+   "data": "2026-12-04T07:40-04:00",
+   "imagem": null,
+   "editorias": [
+    "civel"
+   ]
+  },
+  {
+   "id": "ff754ca80435",
+   "titulo": "Primeira Seção ajusta critérios para valor de indenização em desapropriações; modulação de efeitos é mantida",
+   "resumo": "Sob o rito da relevância e relatoria do ministro Afrânio Vilela, colegiado define teses que podem atingir quase 100 mil ações sobre desapropriações em todo o país.",
+   "link": "https://www.stj.jus.br/sites/portalp/Paginas/Comunicacao/Noticias/2026/04122026-Primeira-Secao-ajusta-criterios-para-valor-de-indenizacao-em-desapropriacoes--modulacao-de-efeitos-e-mantida.aspx",
+   "fonte": "STJ",
+   "fonte_id": "stj",
+   "data": "2026-12-04T07:05-04:00",
+   "imagem": "https://www.stj.jus.br/sites/portalp/SiteAssets/imagens/destaques/CAPA_PORTAL_MAX_1748.jpg",
+   "editorias": [
+    "jurisprudencia",
+    "civel"
+   ]
+  },
+  {
+   "id": "2a9f595196c3",
+   "titulo": "Airbnb volta à pauta do STJ: entenda a discussão sobre aluguel de curta temporada em condomínios",
+   "resumo": "Segunda Seção voltará a discutir a questão sob o rito dos recursos repetitivos. Diferentemente do julgamento anterior, a tese que vier a ser firmada pelo colegiado terá efeito vinculante e deverá ser observada por juízes e tribunais de todo o país.",
+   "link": "https://www.stj.jus.br/sites/portalp/Paginas/Comunicacao/Noticias/2026/04122026-Airbnb-volta-a-pauta-do-STJ-entenda-a-discussao-sobre-aluguel-de-curta-temporada-em-condominios.aspx",
+   "fonte": "STJ",
+   "fonte_id": "stj",
+   "data": "2026-12-04T06:50-04:00",
+   "imagem": "https://www.stj.jus.br/sites/portalp/SiteAssets/imagens/destaques/CAPA_PORTAL_AdobeStock_1891476334.jpg",
+   "editorias": [
+    "jurisprudencia",
+    "pratica",
+    "civel"
+   ]
+  },
+  {
    "id": "c3299e497f2e",
    "titulo": "Homem é condenado a 37 anos de prisão no Rio por crime de feminicídio",
    "resumo": "O Conselho de Sentença do Iº Tribunal do Júri da Capital condenou Ronald Félix da Silva a 37 anos e seis meses de prisão, pelo crime de feminicídio pela morte da namorada Kathelen de Souza Lima. O crime ocorreu em novembro de 2024, na comunidade de Vigário…",
@@ -98,6 +221,17 @@
    "fonte_id": "tjmt",
    "data": "2026-12-03T18:32-04:00",
    "imagem": null,
+   "editorias": []
+  },
+  {
+   "id": "fc8f205b5dd1",
+   "titulo": "Mauro Campbell Marques entrega homenagens do Prêmio Innovare a práticas de Rondônia e Mato Grosso",
+   "resumo": "",
+   "link": "https://www.stj.jus.br/sites/portalp/Paginas/Comunicacao/Noticias/2026/03122026-Mauro-Campbell-Marques-entrega-homenagens-do-Premio-Innovare-a-praticas-de-Rondonia-e-Mato-Grosso.aspx",
+   "fonte": "STJ",
+   "fonte_id": "stj",
+   "data": "2026-12-03T17:14-04:00",
+   "imagem": "https://www.stj.jus.br/sites/portalp/PublishingImages/Paginas/Comunicacao/Noticias/2026/03122026-Mauro-Campbell-Marques-entrega-homenagens-do-Premio-Innovare-a-praticas-de-Rondonia-e-Mato-Grosso/Innovare%20corpo%20da%20mat%c3%a9ria.jpeg",
    "editorias": []
   },
   {
@@ -145,6 +279,17 @@
    "editorias": [
     "consumidor"
    ]
+  },
+  {
+   "id": "f3249db366eb",
+   "titulo": "STJ celebra o Dia Internacional da Pessoa com Deficiência com avanços em acessibilidade e inclusão",
+   "resumo": "",
+   "link": "https://www.stj.jus.br/sites/portalp/Paginas/Comunicacao/Noticias/2026/03122026-STJ-celebra-o-Dia-Internacional-da-Pessoa-com-Deficiencia-com-avancos-em-acessibilidade-e-inclusao.aspx",
+   "fonte": "STJ",
+   "fonte_id": "stj",
+   "data": "2026-12-03T14:34-04:00",
+   "imagem": "https://www.stj.jus.br/sites/portalp/PublishingImages/Paginas/Comunicacao/Noticias/2026/03122026-STJ-celebra-o-Dia-Internacional-da-Pessoa-com-Deficiencia-com-avancos-em-acessibilidade-e-inclusao/PORTAL_RLZ-6250.jpg",
+   "editorias": []
   },
   {
    "id": "1a33ffa7cbc0",
@@ -197,6 +342,97 @@
    ]
   },
   {
+   "id": "35bde9b898d3",
+   "titulo": "Terceira Seção transfere sessão ordinária de 3 de dezembro para o dia 9, às 13h40",
+   "resumo": "",
+   "link": "https://www.stj.jus.br/sites/portalp/Paginas/Comunicacao/Noticias/2026/03122026-Terceira-Secao-transfere-sessao-ordinaria-de-3-de-dezembro-para-o-dia-9--as-13h40.aspx",
+   "fonte": "STJ",
+   "fonte_id": "stj",
+   "data": "2026-12-03T08:20-04:00",
+   "imagem": "https://www.stj.jus.br/sites/portalp/SiteAssets/imagens/internas_noticias/Portal%20interna%20fachada.jpg",
+   "editorias": [
+    "jurisprudencia",
+    "pratica"
+   ]
+  },
+  {
+   "id": "54bdc7baf12c",
+   "titulo": "Ministro João Otávio de Noronha tem trajetória de 24 anos no STJ",
+   "resumo": "",
+   "link": "https://www.stj.jus.br/sites/portalp/Paginas/Comunicacao/Noticias/2026/03122026-Ministro-Joao-Otavio-de-Noronha-tem-trajetoria-de-24-anos-no-STJ.aspx",
+   "fonte": "STJ",
+   "fonte_id": "stj",
+   "data": "2026-12-03T08:15-04:00",
+   "imagem": "https://www.stj.jus.br/sites/portalp/PublishingImages/Paginas/Comunicacao/Noticias/2026/03122026-Ministro-Joao-Otavio-de-Noronha-tem-trajetoria-de-24-anos-no-STJ/WhatsApp%20Image%202026-12-02%20at%2015.51.48%20%281%29.jpeg",
+   "editorias": []
+  },
+  {
+   "id": "01d32314b571",
+   "titulo": "Corte Especial encerra ano forense com sessão administrativa marcada para as 9h do dia 18",
+   "resumo": "",
+   "link": "https://www.stj.jus.br/sites/portalp/Paginas/Comunicacao/Noticias/2026/03122026-Corte-Especial-encerra-ano-forense-com-sessao-administrativa-marcada-para-as-9h-do-dia-18-.aspx",
+   "fonte": "STJ",
+   "fonte_id": "stj",
+   "data": "2026-12-03T07:25-04:00",
+   "imagem": null,
+   "editorias": [
+    "jurisprudencia",
+    "pratica"
+   ]
+  },
+  {
+   "id": "a806bd7456b3",
+   "titulo": "Seção reconhece relevância em discussão sobre dano moral em ação de improbidade e admite participação de amici curiae",
+   "resumo": "",
+   "link": "https://www.stj.jus.br/sites/portalp/Paginas/Comunicacao/Noticias/2026/03122026-Secao-reconhece-relevancia-em-discussao-sobre-dano-moral-em-acao-de-improbidade-e-admite-participacao-de-amici.aspx",
+   "fonte": "STJ",
+   "fonte_id": "stj",
+   "data": "2026-12-03T07:00-04:00",
+   "imagem": "https://www.stj.jus.br/sites/portalp/SiteAssets/imagens/internas_noticias/ministro%20Afr%c3%a2nio%20Vilela%20interna2.jpg",
+   "editorias": [
+    "jurisprudencia",
+    "civel"
+   ]
+  },
+  {
+   "id": "64227d3df715",
+   "titulo": "Tribunal mantém indenização por falha em airbag, mas reduz valores por culpa concorrente do motorista",
+   "resumo": "Para a Quarta Turma, falta de acionamento no airbag no acidente resultou em defeito indenizável do produto, mas culpa concorrente do motorista deve ser considerada no cálculo das indenizações.",
+   "link": "https://www.stj.jus.br/sites/portalp/Paginas/Comunicacao/Noticias/2026/03122026-Tribunal-mantem-indenizacao-por-falha-em-airbag--mas-reduz-valores-por-culpa-concorrente-do-motorista.aspx",
+   "fonte": "STJ",
+   "fonte_id": "stj",
+   "data": "2026-12-03T06:50-04:00",
+   "imagem": "https://www.stj.jus.br/sites/portalp/SiteAssets/imagens/destaques/CAPA_PORTAL_AdobeStock_2159837648.jpg",
+   "editorias": [
+    "jurisprudencia",
+    "civel"
+   ]
+  },
+  {
+   "id": "9f3a130d2741",
+   "titulo": "Leilão do 5G: STJ restabelece autorização da Anatel para transferência de uso de radiofrequência a empresas",
+   "resumo": "",
+   "link": "https://www.stj.jus.br/sites/portalp/Paginas/Comunicacao/Noticias/2026/02122026-Leilao-do-5G-STJ-restabelece-autorizacao-da-Anatel-para-transferencia-de-uso-de-radiofrequencia-a-empresas.aspx",
+   "fonte": "STJ",
+   "fonte_id": "stj",
+   "data": "2026-12-02T21:18-04:00",
+   "imagem": "https://www.stj.jus.br/sites/portalp/SiteAssets/imagens/PORTAL_INTERNA_MAX_9866.jpg",
+   "editorias": []
+  },
+  {
+   "id": "b12e1883b09f",
+   "titulo": "Rádio Decidendi aborda regras para construção em áreas próximas a cursos d’água",
+   "resumo": "",
+   "link": "https://www.stj.jus.br/sites/portalp/Paginas/Comunicacao/Noticias/2026/03122026-Radio-Decidendi-aborda-regras-para-construcao-em-areas-proximas-a-cursos-d’agua.aspx",
+   "fonte": "STJ",
+   "fonte_id": "stj",
+   "data": "2026-12-02T20:00-04:00",
+   "imagem": null,
+   "editorias": [
+    "jurisprudencia"
+   ]
+  },
+  {
    "id": "79bbdfe1d74f",
    "titulo": "TJMT realiza inventário florestal do Projeto CompensaJUD em Chapada dos Guimarães",
    "resumo": "O Núcleo de Sustentabilidade do Tribunal de Justiça de Mato Grosso (TJMT), em parceria com o Programa Verde Novo, realizou, nesta segunda-feira (30), ...",
@@ -210,6 +446,17 @@
    ]
   },
   {
+   "id": "ade244c84f9c",
+   "titulo": "STJ e CNJ ampliam acesso à Justiça Federal em ações previdenciárias",
+   "resumo": "",
+   "link": "https://www.stj.jus.br/sites/portalp/Paginas/Comunicacao/Noticias/2026/02122026-STJ-e-CNJ-ampliam-acesso-a-Justica-Federal-em-acoes-previdenciarias.aspx",
+   "fonte": "STJ",
+   "fonte_id": "stj",
+   "data": "2026-12-02T18:44-04:00",
+   "imagem": "https://www.stj.jus.br/sites/portalp/SiteAssets/imagens/internas_noticias/PORTAL_INTERNA_max_01.12-3.jpg",
+   "editorias": []
+  },
+  {
    "id": "779038a91f78",
    "titulo": "Prêmio CNJ de Qualidade: Justiça de Mato Grosso lidera produtividade no país",
    "resumo": "O Tribunal de Justiça de Mato Grosso (TJMT) ficou em primeiro lugar no eixo de produtividade do Prêmio CNJ de Qualidade 2026 entre os tribunais da Jus...",
@@ -219,6 +466,19 @@
    "data": "2026-12-02T18:27-04:00",
    "imagem": null,
    "editorias": []
+  },
+  {
+   "id": "998b34969603",
+   "titulo": "Primeira Seção adia para fevereiro julgamento sobre exploração de petróleo e gás por fraturamento hidráulico",
+   "resumo": "",
+   "link": "https://www.stj.jus.br/sites/portalp/Paginas/Comunicacao/Noticias/2026/02122026-STJ-adia-para-fevereiro-julgamento-sobre-exploracao-de-petroleo-e-gas-por-fraturamento-hidraulico.aspx",
+   "fonte": "STJ",
+   "fonte_id": "stj",
+   "data": "2026-12-02T17:42-04:00",
+   "imagem": "https://www.stj.jus.br/sites/portalp/SiteAssets/imagens/PORTAL_INTERNA_LUC_2788%20%20121.jpg",
+   "editorias": [
+    "jurisprudencia"
+   ]
   },
   {
    "id": "6875fe7a7c30",
@@ -254,6 +514,19 @@
    "data": "2026-12-02T16:33-04:00",
    "imagem": null,
    "editorias": []
+  },
+  {
+   "id": "1350e9323235",
+   "titulo": "Tribunal não terá expediente nos dias 7 e 8 de dezembro",
+   "resumo": "",
+   "link": "https://www.stj.jus.br/sites/portalp/Paginas/Comunicacao/Noticias/2026/2122026-Tribunal-nao-tera-expediente-nos-dias-7-e-8-de-dezembro.aspx",
+   "fonte": "STJ",
+   "fonte_id": "stj",
+   "data": "2026-12-02T16:25-04:00",
+   "imagem": "https://www.stj.jus.br/sites/portalp/SiteAssets/imagens/internas_noticias/PORTAL_INTERNA_STJ%200712.jpg",
+   "editorias": [
+    "pratica"
+   ]
   },
   {
    "id": "05d320c7c636",
@@ -304,6 +577,17 @@
    ]
   },
   {
+   "id": "cb22be2975b5",
+   "titulo": "Magistrados e especialistas apontam caminhos para superar desigualdades no Judiciário",
+   "resumo": "",
+   "link": "https://www.stj.jus.br/sites/portalp/Paginas/Comunicacao/Noticias/2026/02122026-Magistrados-e-especialistas-apontam-caminhos-para-superar-desigualdades-no-Judiciario.aspx",
+   "fonte": "STJ",
+   "fonte_id": "stj",
+   "data": "2026-12-02T14:45-04:00",
+   "imagem": "https://www.stj.jus.br/sites/portalp/PublishingImages/Paginas/Comunicacao/Noticias/2026/02122026-Magistrados-e-especialistas-apontam-caminhos-para-superar-desigualdades-no-Judiciario/PORTAL_55649938455_0c5e83f11c_b.jpg",
+   "editorias": []
+  },
+  {
    "id": "edafe3e20854",
    "titulo": "Membros do Comitê de Equidade Racial do TJ participam de encerramento do projeto Vozes Ancestrais",
    "resumo": "O projeto Vozes Ancestrais 2026 - Riqueza Cultural dos Povos Quilombolas, realizado pela Escola Estadual de Desenvolvimento Integral de Educação Básic...",
@@ -311,6 +595,39 @@
    "fonte": "TJMT",
    "fonte_id": "tjmt",
    "data": "2026-12-02T14:25-04:00",
+   "imagem": null,
+   "editorias": []
+  },
+  {
+   "id": "ffe00dd4574d",
+   "titulo": "STJ recebe comitiva chinesa para intercâmbio sobre Justiça e inteligência artificial",
+   "resumo": "",
+   "link": "https://www.stj.jus.br/sites/portalp/Paginas/Comunicacao/Noticias/2026/02122026-STJ-recebe-comitiva-chinesa-para-intercambio-sobre-Justica-e-inteligencia-artificial.aspx",
+   "fonte": "STJ",
+   "fonte_id": "stj",
+   "data": "2026-12-02T14:04-04:00",
+   "imagem": "https://www.stj.jus.br/sites/portalp/PublishingImages/Paginas/Comunicacao/Noticias/2026/02122026-STJ-recebe-comitiva-chinesa-para-intercambio-sobre-Justica-e-inteligencia-artificial/PORTAL_EME_2842.jpg",
+   "editorias": []
+  },
+  {
+   "id": "4e68aab39737",
+   "titulo": "Seminário da Enfam vai discutir judicialização, demandas de massa e litigância predatória",
+   "resumo": "",
+   "link": "https://www.stj.jus.br/sites/portalp/Paginas/Comunicacao/Noticias/2026/02122026-Seminario-da-Enfam-vai-discutir-judicializacao--demandas-de-massa-e-litigancia-predatoria.aspx",
+   "fonte": "STJ",
+   "fonte_id": "stj",
+   "data": "2026-12-02T11:24-04:00",
+   "imagem": "https://www.stj.jus.br/sites/portalp/PublishingImages/Paginas/Comunicacao/Noticias/2026/02122026-Seminario-da-Enfam-vai-discutir-judicializacao--demandas-de-massa-e-litigancia-predatoria/261201_Post_Seminario-Jud-Litigancia_v1-1_AC-TEMP.png",
+   "editorias": []
+  },
+  {
+   "id": "c477d56774f1",
+   "titulo": "Uso medicinal da cannabis é tema do podcast STJ No Seu Dia",
+   "resumo": "",
+   "link": "https://www.stj.jus.br/sites/portalp/Paginas/Comunicacao/Noticias/2026/02122026-Uso-medicinal-da-cannabis-e-tema-do-podcast-STJ-No-Seu-Dia.aspx",
+   "fonte": "STJ",
+   "fonte_id": "stj",
+   "data": "2026-12-02T07:45-04:00",
    "imagem": null,
    "editorias": []
   },
@@ -4112,136 +4429,6 @@
    "editorias": [
     "familia"
    ]
-  },
-  {
-   "id": "c2f6ff5aeb97",
-   "titulo": "Inscrições para servidores em curso sobre recurso especial e precedentes começam hoje na Esmagis-MT",
-   "resumo": "Estão abertas, a partir desta sexta-feira (6 de novembro), as inscrições para servidores(as) da atividade-fim que atuam diretamente no apoio à ativida...",
-   "link": "https://www.tjmt.jus.br/noticias/2026/11/inscricoes-para-servidores-em-curso-sobre-recurso-especial-e-precedentes-comecam-hoje-na-esmagis-mt",
-   "fonte": "TJMT",
-   "fonte_id": "tjmt",
-   "data": "2026-11-06T18:22-04:00",
-   "imagem": null,
-   "editorias": [
-    "pratica"
-   ]
-  },
-  {
-   "id": "75f66b19e9bd",
-   "titulo": "Experiência que ensina: preceptoria aproxima gerações da magistratura mato-grossense",
-   "resumo": "A troca de experiências entre diferentes gerações da magistratura tem se mostrado uma das principais ferramentas de formação dos juízes em estágio pro...",
-   "link": "https://www.tjmt.jus.br/noticias/2026/11/experiencia-que-ensina-preceptoria-aproxima-geracoes-magistratura-mato-grossense",
-   "fonte": "TJMT",
-   "fonte_id": "tjmt",
-   "data": "2026-11-06T17:50-04:00",
-   "imagem": null,
-   "editorias": []
-  },
-  {
-   "id": "c5b2338002bd",
-   "titulo": "Explicando Direito debate os desafios enfrentados por jovens após o acolhimento institucional",
-   "resumo": "A vida de adolescentes e jovens que deixam instituições de acolhimento ao atingirem a maioridade e precisam construir seu caminho para a autonomia é o...",
-   "link": "https://www.tjmt.jus.br/noticias/2026/11/explicando-direito-debate-os-desafios-enfrentados-por-jovens-apos-o-acolhimento-institucional",
-   "fonte": "TJMT",
-   "fonte_id": "tjmt",
-   "data": "2026-11-06T17:43-04:00",
-   "imagem": null,
-   "editorias": []
-  },
-  {
-   "id": "5050adf72d2d",
-   "titulo": "Ex-funcionários e colaboradores da Oi começam a receber indenizações",
-   "resumo": "Os ex-funcionários e colaboradores da empresa de telefonia Oi começaram a receber o pagamento de verbas rescisórias de natureza indenizatória nesta sexta-feira (6). De acordo com a Justiça, nesta primeira etapa, os valores serão distribuídos por meio de…",
-   "link": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-11/ex-funcionarios-e-colaboradores-da-oi-comecam-receber-indenizacoes",
-   "fonte": "Agência Brasil",
-   "fonte_id": "agbrasil",
-   "data": "2026-11-06T17:30-04:00",
-   "imagem": null,
-   "editorias": [
-    "consumidor",
-    "civel"
-   ]
-  },
-  {
-   "id": "feca5cb55e42",
-   "titulo": "STJ lança livro sobre transformação digital e proteção das criações intelectuais",
-   "resumo": "",
-   "link": "https://www.stj.jus.br/sites/portalp/Paginas/Comunicacao/Noticias/2026/06112026-STJ-lanca-livro-sobre-transformacao-digital-e-protecao-das-criacoes-intelectuais.aspx",
-   "fonte": "STJ",
-   "fonte_id": "stj",
-   "data": "2026-11-06T15:51-04:00",
-   "imagem": "https://www.stj.jus.br/sites/portalp/PublishingImages/Paginas/Comunicacao/Noticias/2026/06112026-STJ-lanca-livro-sobre-transformacao-digital-e-protecao-das-criacoes-intelectuais/78692_portal_interna_700x467.jpg",
-   "editorias": []
-  },
-  {
-   "id": "495816241d7a",
-   "titulo": "Magistrados do TJMT participam de debates nacionais sobre o direito à saúde",
-   "resumo": "O Tribunal de Justiça de Mato Grosso (TJMT) participou do V Congresso do Fórum Nacional do Judiciário para a Saúde (Fonajus), realizado nos dias 5 e 6...",
-   "link": "https://www.tjmt.jus.br/noticias/2026/11/magistrados-tjmt-participam-debates-nacionais-sobre-o-direito-a-saude",
-   "fonte": "TJMT",
-   "fonte_id": "tjmt",
-   "data": "2026-11-06T15:22-04:00",
-   "imagem": null,
-   "editorias": []
-  },
-  {
-   "id": "31898a875ee3",
-   "titulo": "Corregedoria reúne instituições para alinhar tramitação de Termos Circunstanciados",
-   "resumo": "A Corregedoria-Geral da Justiça de Mato Grosso (CGJ-MT) realizou, sexta-feira (06), uma reunião com representantes das instituições de segurança públi...",
-   "link": "https://www.tjmt.jus.br/noticias/2026/11/corregedoria-reune-instituicoes-para-alinhar-tramitacao-termos-circunstanciados",
-   "fonte": "TJMT",
-   "fonte_id": "tjmt",
-   "data": "2026-11-06T15:11-04:00",
-   "imagem": null,
-   "editorias": []
-  },
-  {
-   "id": "ed346c80c46e",
-   "titulo": "Judiciário de MT funciona em regime de plantão neste fim de semana (7 e 8 de novembro)",
-   "resumo": "Neste fim de semana (7 e 8 de novembro), o Poder Judiciário de Mato Grosso atua em regime de plantão para o recebimento dos feitos cíveis de urgência,...",
-   "link": "https://www.tjmt.jus.br/noticias/2026/11/judiciario-mt-funciona-em-regime-plantao-neste-fim-semana-7-e-8-novembro",
-   "fonte": "TJMT",
-   "fonte_id": "tjmt",
-   "data": "2026-11-06T14:24-04:00",
-   "imagem": null,
-   "editorias": [
-    "pratica"
-   ]
-  },
-  {
-   "id": "5f5e42137439",
-   "titulo": "Araguaia-Xingu: União de instituições garante serviços que impactam a vida de quem mais precisa",
-   "resumo": "O zelador Osvaldo Marques de Oliveira, 62 anos, está há seis anos necessitando de novos óculos de grau. Há dois anos, desde que se acidentou trabalhan...",
-   "link": "https://www.tjmt.jus.br/noticias/2026/11/araguaia-xingu-uniao-instituicoes-garante-servicos-que-impactam-a-vida-quem-mais-precisa",
-   "fonte": "TJMT",
-   "fonte_id": "tjmt",
-   "data": "2026-11-06T14:04-04:00",
-   "imagem": null,
-   "editorias": []
-  },
-  {
-   "id": "f1c0f3e08d53",
-   "titulo": "Desembargador apresenta ferramentas de IA desenvolvidas pelo TJMT em evento na Espanha",
-   "resumo": "Ferramentas tecnológicas desenvolvidas pelo Tribunal de Justiça de Mato Grosso, como PJe, LexIA e Hannah, foram apresentadas pelo desembargador Lídio ...",
-   "link": "https://www.tjmt.jus.br/noticias/2026/11/desembargador-apresenta-ferramentas-ia-desenvolvidas-pelo-tjmt-em-evento-na-espanha",
-   "fonte": "TJMT",
-   "fonte_id": "tjmt",
-   "data": "2026-11-06T13:54-04:00",
-   "imagem": null,
-   "editorias": [
-    "pratica"
-   ]
-  },
-  {
-   "id": "39f7a96dd1fd",
-   "titulo": "Corregedoria inicia últimas correições para alcançar 100% unidades judiciárias de Mato Grosso",
-   "resumo": "A Corregedoria-Geral da Justiça de Mato Grosso (CGJ-TJMT) inicia, na próxima segunda-feira (9), correições ordinárias presenciais nas comarcas de Quer...",
-   "link": "https://www.tjmt.jus.br/noticias/2026/11/corregedoria-inicia-ultimas-correicoes-para-alcancar-100-unidades-judiciarias-mato-grosso",
-   "fonte": "TJMT",
-   "fonte_id": "tjmt",
-   "data": "2026-11-06T13:34-04:00",
-   "imagem": null,
-   "editorias": []
   }
  ]
 }
