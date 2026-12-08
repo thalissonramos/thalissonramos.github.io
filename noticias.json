@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-07T17:15-04:00",
+ "atualizado": "2026-12-08T15:56-04:00",
  "fontes": {
   "stf": {
    "nome": "STF",
@@ -28,6 +28,19 @@
   }
  },
  "itens": [
+  {
+   "id": "4ac3a74fe232",
+   "titulo": "STJ Notícias destaca denúncia recebida contra magistrados por venda de decisões no TJMA",
+   "resumo": "",
+   "link": "https://www.stj.jus.br/sites/portalp/Paginas/Comunicacao/Noticias/2026/08122026-STJ-Noticias-destaca-denuncia-recebida-contra-magistrados-por-venda-de-decisoes-no-TJMA.aspx",
+   "fonte": "STJ",
+   "fonte_id": "stj",
+   "data": "2026-12-08T13:00-04:00",
+   "imagem": null,
+   "editorias": [
+    "penal"
+   ]
+  },
   {
    "id": "5b65fb25342b",
    "titulo": "STJ sedia encontro internacional sobre proteção de crianças e adolescentes no ambiente digital promovido por PF e UNODC",
@@ -4364,70 +4377,6 @@
    "imagem": "https://agenciabrasil.ebc.com.br/ebc.png?id=1708120&amp;o=rss",
    "editorias": [
     "penal"
-   ]
-  },
-  {
-   "id": "7de26e0d2b62",
-   "titulo": "8ª Corrida do Judiciário transforma manhã chuvosa em encontro de esporte e integração",
-   "resumo": "A chuva que caiu sobre Cuiabá na manhã deste domingo (8) não desanimou os participantes da 8ª Corrida do Judiciário. Ao contrário disso, cerca de 1.30...",
-   "link": "https://www.tjmt.jus.br/noticias/2026/11/8-corrida-judiciario-transforma-manha-chuvosa-em-encontro-esporte-e-integracao",
-   "fonte": "TJMT",
-   "fonte_id": "tjmt",
-   "data": "2026-11-08T10:49-04:00",
-   "imagem": null,
-   "editorias": []
-  },
-  {
-   "id": "0e43ede3b871",
-   "titulo": "Juízes estaduais e federal visitam aldeia Marãiwatsédé e conhecem realidade de famílias indígenas",
-   "resumo": "Durante a passagem da Expedição Araguaia-Xingu pelo município de Bom Jesus do Araguaia (900 km a nordeste de Cuiabá), uma comitiva de magistrados, ser...",
-   "link": "https://www.tjmt.jus.br/noticias/2026/11/juizes-estaduais-e-federal-visitam-aldeia-maraiwatsede-e-conhecem-realidade-familias-indigenas",
-   "fonte": "TJMT",
-   "fonte_id": "tjmt",
-   "data": "2026-11-08T09:26-04:00",
-   "imagem": null,
-   "editorias": [
-    "familia"
-   ]
-  },
-  {
-   "id": "fe1ace409e74",
-   "titulo": "Falecido deixou dívidas? Saiba quem deve pagar",
-   "resumo": "Muitos herdeiros ficam preocupados quando o falecido deixa dívidas, por medo de terem de pagá-las com seu patrimônio pessoal. A professora de Direito Civil e procuradora da Universidade Estadual do Rio de Janeiro (UERJ), Rose Meireles, afirma que os herdeiros…",
-   "link": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-10/falecido-deixou-dividas-saiba-quem-deve-pagar",
-   "fonte": "Agência Brasil",
-   "fonte_id": "agbrasil",
-   "data": "2026-11-08T08:07-04:00",
-   "imagem": "https://agenciabrasil.ebc.com.br/ebc.png?id=1705940&amp;o=rss",
-   "editorias": [
-    "sucessoes",
-    "civel"
-   ]
-  },
-  {
-   "id": "bbd0a1217578",
-   "titulo": "Og Fernandes: o juiz-jornalista encerra trajetória de quase cinco décadas dedicadas à Justiça",
-   "resumo": "Perto de completar 75 anos, ministro atuou durante mais de 18 anos no STJ e ficou marcado pela relatoria de julgamentos históricos, pelo perfil conciliador e pela habilidade com a palavra.",
-   "link": "https://www.stj.jus.br/sites/portalp/Paginas/Comunicacao/Noticias/2026/08112026-Og-Fernandes-o-juiz-jornalista-encerra-trajetoria-de-quase-cinco-decadas-dedicadas-a-Justica.aspx",
-   "fonte": "STJ",
-   "fonte_id": "stj",
-   "data": "2026-11-08T06:55-04:00",
-   "imagem": "https://www.stj.jus.br/sites/portalp/SiteAssets/imagens/destaques/CAPA_GUT_3363.jpg",
-   "editorias": [
-    "jurisprudencia"
-   ]
-  },
-  {
-   "id": "a195754ad8e6",
-   "titulo": "Trio de irmãos ganha mãe socioafetiva durante Expedição Araguaia-Xingu",
-   "resumo": "Garantir direitos pode parecer algo abstrato, quando fica apenas na palavra. Mas quando registrado em um documento, o direito se concretiza e muda vid...",
-   "link": "https://www.tjmt.jus.br/noticias/2026/11/trio-irmaos-ganha-mae-socioafetiva-durante-expedicao-araguaia-xingu",
-   "fonte": "TJMT",
-   "fonte_id": "tjmt",
-   "data": "2026-11-07T17:44-04:00",
-   "imagem": null,
-   "editorias": [
-    "familia"
    ]
   }
  ]
