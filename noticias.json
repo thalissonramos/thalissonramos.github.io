@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-08T15:56-04:00",
+ "atualizado": "2026-12-09T18:59-04:00",
  "fontes": {
   "stf": {
    "nome": "STF",
@@ -23,11 +23,102 @@
   },
   "agbrasil": {
    "nome": "Agência Brasil",
-   "itens": 2,
+   "itens": 3,
    "ok": true
   }
  },
  "itens": [
+  {
+   "id": "a60f9ab4740d",
+   "titulo": "STJ sedia encontro internacional pela proteção de crianças e adolescentes no ambiente digital",
+   "resumo": "",
+   "link": "https://www.stj.jus.br/sites/portalp/Paginas/Comunicacao/Noticias/2026/09122026-STJ-sedia-encontro-internacional-pela-protecao-de-criancas-e-adolescentes-no-ambiente-digital.aspx",
+   "fonte": "STJ",
+   "fonte_id": "stj",
+   "data": "2026-12-09T16:50-04:00",
+   "imagem": "https://www.stj.jus.br/sites/portalp/PublishingImages/Paginas/Comunicacao/Noticias/2026/09122026-STJ-sedia-encontro-internacional-pela-protecao-de-criancas-e-adolescentes-no-ambiente-digital/PORTAL_INTERNA_RLZ-7655.jpg",
+   "editorias": []
+  },
+  {
+   "id": "ab3354a7f8df",
+   "titulo": "Entender Direito debate litigância abusiva e repetitivo sobre interesse de agir em ações de consumo",
+   "resumo": "",
+   "link": "https://www.stj.jus.br/sites/portalp/Paginas/Comunicacao/Noticias/2026/9122026-Entender-Direito-debate-litigancia-abusiva-e-repetitivo-sobre-interesse-de-agir-em-acoes-de-consumo.aspx",
+   "fonte": "STJ",
+   "fonte_id": "stj",
+   "data": "2026-12-09T15:19-04:00",
+   "imagem": null,
+   "editorias": [
+    "jurisprudencia",
+    "pratica"
+   ]
+  },
+  {
+   "id": "ae69f3c35dd1",
+   "titulo": "Ministro Sérgio Kukina trata dos avanços e desafios da inclusão das pessoas com deficiência no Poder Judiciário",
+   "resumo": "",
+   "link": "https://www.stj.jus.br/sites/portalp/Paginas/Comunicacao/Noticias/2026/09122026-Ministro-Sergio-Kukina-trata-dos-avancos-e-desafios-da-inclusao-das-pessoas-com-deficiencia-no-Poder-Judiciario.aspx",
+   "fonte": "STJ",
+   "fonte_id": "stj",
+   "data": "2026-12-09T12:21-04:00",
+   "imagem": "https://www.stj.jus.br/sites/portalp/PublishingImages/Paginas/Comunicacao/Noticias/2026/09122026-Ministro-Sergio-Kukina-trata-dos-avancos-e-desafios-da-inclusao-das-pessoas-com-deficiencia-no-Poder-Judiciario/Artigo%205%c2%ba%20Kukina.png",
+   "editorias": []
+  },
+  {
+   "id": "a62a8a74dc8e",
+   "titulo": "GCM e PM são proibidas de usar spray contra população de rua em SP",
+   "resumo": "A Justiça de São Paulo proibiu a Guarda Civil Metropolitana (GCM) e a Polícia Militar (PM) de usar gás lacrimogêneo e spray de pimenta de maneira indiscriminada contra a população em situação de rua. Segundo determinação da Justiça paulista, os agentes devem…",
+   "link": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/gcm-e-pm-sao-proibidas-de-usar-spray-contra-populacao-de-rua-em-sp",
+   "fonte": "Agência Brasil",
+   "fonte_id": "agbrasil",
+   "data": "2026-12-09T10:52-04:00",
+   "imagem": null,
+   "editorias": [
+    "familia"
+   ]
+  },
+  {
+   "id": "c9e453a8c18a",
+   "titulo": "Sessão ordinária da Quinta Turma no dia 15 de dezembro terá início às 10h",
+   "resumo": "",
+   "link": "https://www.stj.jus.br/sites/portalp/Paginas/Comunicacao/Noticias/2026/09122026-Sessao-ordinaria-da-Quinta-Turma-no-dia-15-de-dezembro-tera-inicio-as-10h.aspx",
+   "fonte": "STJ",
+   "fonte_id": "stj",
+   "data": "2026-12-09T07:45-04:00",
+   "imagem": null,
+   "editorias": [
+    "jurisprudencia",
+    "pratica"
+   ]
+  },
+  {
+   "id": "71ede8b25f74",
+   "titulo": "Mantida condenação do humorista Danilo Gentili por ofensas contra deputada federal Sâmia Bomfim",
+   "resumo": "",
+   "link": "https://www.stj.jus.br/sites/portalp/Paginas/Comunicacao/Noticias/2026/09122026-Mantida-condenacao-do-humorista-Danilo-Gentili-por-ofensas-contra-deputada-federal-Samia-Bomfim.aspx",
+   "fonte": "STJ",
+   "fonte_id": "stj",
+   "data": "2026-12-09T07:00-04:00",
+   "imagem": "https://www.stj.jus.br/sites/portalp/SiteAssets/imagens/internas_noticias/Ministro%20Antonio%20Carlos%20interna.jpg",
+   "editorias": [
+    "jurisprudencia"
+   ]
+  },
+  {
+   "id": "5af02fff8c77",
+   "titulo": "Milhas aéreas integram patrimônio do titular e podem ser transmitidas por herança",
+   "resumo": "Terceira Turma considerou abusivas, por violação ao CDC, as cláusulas de programas de fidelidade que determinam o cancelamento dos pontos após a morte do titular da conta.",
+   "link": "https://www.stj.jus.br/sites/portalp/Paginas/Comunicacao/Noticias/2026/09122026-Milhas-aereas-integram-patrimonio-do-titular-e-podem-ser-transmitidas-por-heranca.aspx",
+   "fonte": "STJ",
+   "fonte_id": "stj",
+   "data": "2026-12-09T06:50-04:00",
+   "imagem": "https://www.stj.jus.br/sites/portalp/SiteAssets/imagens/destaques/CAPA_PORTAL_AdobeStock_807858449.jpg",
+   "editorias": [
+    "jurisprudencia",
+    "sucessoes",
+    "consumidor"
+   ]
+  },
   {
    "id": "4ac3a74fe232",
    "titulo": "STJ Notícias destaca denúncia recebida contra magistrados por venda de decisões no TJMA",
@@ -4182,199 +4273,6 @@
    "fonte_id": "agbrasil",
    "data": "2026-11-09T19:21-04:00",
    "imagem": null,
-   "editorias": [
-    "penal"
-   ]
-  },
-  {
-   "id": "0880063af682",
-   "titulo": "Projeto aproxima adolescentes do Judiciário por meio do cinema em Vila Bela da Santíssima Trindade",
-   "resumo": "A arte cinematográfica como ferramenta de reflexão, diálogo e desenvolvimento pessoal. Essa é a proposta do projeto “CineJud: Da Tela ao Debate” lança...",
-   "link": "https://www.tjmt.jus.br/noticias/2026/11/projeto-aproxima-adolescentes-judiciario-por-meio-cinema-em-vila-bela-santissima-trindade",
-   "fonte": "TJMT",
-   "fonte_id": "tjmt",
-   "data": "2026-11-09T16:53-04:00",
-   "imagem": null,
-   "editorias": []
-  },
-  {
-   "id": "21c33be46fb2",
-   "titulo": "STJ e PNUD lançam espaço multimídia Cabine Pontes durante Enajun no RJ",
-   "resumo": "",
-   "link": "https://www.stj.jus.br/sites/portalp/Paginas/Comunicacao/Noticias/2026/09112026-STJ-e-PNUD-lancam-espaco-multimidia-Cabine-Pontes-durante-Enajun-no-RJ.aspx",
-   "fonte": "STJ",
-   "fonte_id": "stj",
-   "data": "2026-11-09T16:26-04:00",
-   "imagem": "https://www.stj.jus.br/sites/portalp/PublishingImages/Paginas/Comunicacao/Noticias/2026/09112026-STJ-e-PNUD-lancam-espaco-multimidia-Cabine-Pontes-durante-Enajun-no-RJ/78813_portal_interna_700x467.jpg",
-   "editorias": []
-  },
-  {
-   "id": "06aa3ef1c4b7",
-   "titulo": "Corredores dão show de disposição na 8ª Corrida do Judiciário",
-   "resumo": "Nem mesmo a chuva foi capaz de frear a disposição de quem acordou cedo para correr e superar os próprios limites. Com pista molhada, poças de água e m...",
-   "link": "https://www.tjmt.jus.br/noticias/2026/11/corredores-dao-show-disposicao-na-8-corrida-judiciario",
-   "fonte": "TJMT",
-   "fonte_id": "tjmt",
-   "data": "2026-11-09T16:16-04:00",
-   "imagem": null,
-   "editorias": []
-  },
-  {
-   "id": "93231d920aff",
-   "titulo": "Saúde, inclusão e sustentabilidade também marcaram a 8ª Corrida do TJMT",
-   "resumo": "A 8ª Corrida do Tribunal de Justiça de Mato Grosso (TJMT), realizada em parceria com a Associação Mato-grossense de Magistrados (Amam), também foi mar...",
-   "link": "https://www.tjmt.jus.br/noticias/2026/11/saude-inclusao-e-sustentabilidade-tambem-marcaram-a-8-corrida-tjmt",
-   "fonte": "TJMT",
-   "fonte_id": "tjmt",
-   "data": "2026-11-09T16:13-04:00",
-   "imagem": null,
-   "editorias": []
-  },
-  {
-   "id": "e4df4fdad8e5",
-   "titulo": "Ementário Eletrônico do TJMT é fonte para reportagens da imprensa nacional especializada",
-   "resumo": "Decisões do Tribunal de Justiça de Mato Grosso sobre temas que afetam diretamente os cidadãos, como direito do consumidor, saúde, golpes digitais, ou ...",
-   "link": "https://www.tjmt.jus.br/noticias/2026/11/ementario-eletronico-tjmt-e-fonte-para-reportagens-imprensa-nacional-especializada",
-   "fonte": "TJMT",
-   "fonte_id": "tjmt",
-   "data": "2026-11-09T15:54-04:00",
-   "imagem": null,
-   "editorias": [
-    "consumidor"
-   ]
-  },
-  {
-   "id": "15504ebe8732",
-   "titulo": "TJMT considera válida prova obtida em celular deixado no local de furto e reduz penas de condenados",
-   "resumo": "A Terceira Câmara Criminal do Tribunal de Justiça de Mato Grosso (TJMT) considerou válida a utilização de informações obtidas em um aparelho celular d...",
-   "link": "https://www.tjmt.jus.br/noticias/2026/11/tjmt-considera-valida-prova-obtida-em-celular-deixado-no-local-furto-e-reduz-penas-condenados",
-   "fonte": "TJMT",
-   "fonte_id": "tjmt",
-   "data": "2026-11-09T15:14-04:00",
-   "imagem": null,
-   "editorias": [
-    "jurisprudencia",
-    "penal"
-   ]
-  },
-  {
-   "id": "e41f153994b3",
-   "titulo": "PGR pede ao Supremo arquivamento do inquérito das fake news",
-   "resumo": "A Procuradoria-Geral da República (PGR) pediu nesta segunda-feira (9) ao Supremo Tribunal Federal (STF) o arquivamento definitivo do chamado inquérito das fake news. Para a PGR, o inquérito deve ser encerrado porque já cumpriu o objetivo da investigação…",
-   "link": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-11/pgr-pede-ao-supremo-arquivamento-do-inquerito-das-fake-news",
-   "fonte": "Agência Brasil",
-   "fonte_id": "agbrasil",
-   "data": "2026-11-09T14:46-04:00",
-   "imagem": null,
-   "editorias": [
-    "penal"
-   ]
-  },
-  {
-   "id": "eaf139244723",
-   "titulo": "Justiça Comunitária garante segunda via de certidão de nascimento e de casamento de forma gratuita",
-   "resumo": "Durante a Expedição Araguaia-Xingu, realizada entre os dias 4 e 15 de novembro, a Justiça Comunitária tem oferecido serviços totalmente gratuitos à po...",
-   "link": "https://www.tjmt.jus.br/noticias/2026/11/justica-comunitaria-garante-segunda-via-certidao-nascimento-e-casamento-forma-gratuita",
-   "fonte": "TJMT",
-   "fonte_id": "tjmt",
-   "data": "2026-11-09T14:17-04:00",
-   "imagem": null,
-   "editorias": [
-    "familia"
-   ]
-  },
-  {
-   "id": "197f352155d7",
-   "titulo": "Verde Novo realiza plantio com crianças em escola que recebeu Expedição Araguaia-Xingu",
-   "resumo": "Crianças entre 4 e 11 anos de idade, alunos da Escola Municipal Professora Lázara Maria, em Bom Jesus do Araguaia (900 km a nordeste de Cuiabá) partic...",
-   "link": "https://www.tjmt.jus.br/noticias/2026/11/verde-novo-realiza-plantio-criancas-em-escola-que-recebeu-expedicao-araguaia-xingu",
-   "fonte": "TJMT",
-   "fonte_id": "tjmt",
-   "data": "2026-11-09T13:02-04:00",
-   "imagem": null,
-   "editorias": []
-  },
-  {
-   "id": "b30ef542ab54",
-   "titulo": "Fux suspende afastamento de juíza da Lava Jato punida pelo CNJ",
-   "resumo": "O ministro Luiz Fux, do Supremo Tribunal Federal (STF), suspendeu o afastamento do cargo da juíza federal Gabriela Hardt. Ela foi condenada pelo Conselho Nacional de Justiça (CNJ) a 2 anos de afastamento das funções em razão de irregularidades na condução da…",
-   "link": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-11/fux-suspende-afastamento-de-juiza-da-lava-jato-punida-pelo-cnj",
-   "fonte": "Agência Brasil",
-   "fonte_id": "agbrasil",
-   "data": "2026-11-09T10:44-04:00",
-   "imagem": null,
-   "editorias": [
-    "penal"
-   ]
-  },
-  {
-   "id": "76ec12adfee5",
-   "titulo": "Dia Mundial da Adoção: história de família mato-grossense mostra como a adoção transforma vidas",
-   "resumo": "O desejo de serem pais e formar uma família sempre esteve nos planos da Elisandra Sichieri Fortunato e do marido Alex da Costa Fortunato, moradores de...",
-   "link": "https://www.tjmt.jus.br/noticias/2026/11/dia-mundial-adocao-historia-familia-mato-grossense-mostra-como-a-adocao-transforma-vidas",
-   "fonte": "TJMT",
-   "fonte_id": "tjmt",
-   "data": "2026-11-09T10:24-04:00",
-   "imagem": null,
-   "editorias": [
-    "familia"
-   ]
-  },
-  {
-   "id": "1fd3384c68a2",
-   "titulo": "Expedição se despede de Bom Jesus do Araguaia com plantio de mudas em homenagem à servidora falecida",
-   "resumo": "A comitiva de representantes de diversas instituições públicas e privadas, que integram a Expedição Araguaia-Xingu, se despediu, na manhã desse doming...",
-   "link": "https://www.tjmt.jus.br/noticias/2026/11/expedicao-se-despede-bom-jesus-araguaia-plantio-mudas-em-homenagem-a-servidora-falecida",
-   "fonte": "TJMT",
-   "fonte_id": "tjmt",
-   "data": "2026-11-09T09:10-04:00",
-   "imagem": null,
-   "editorias": []
-  },
-  {
-   "id": "23c478bc319f",
-   "titulo": "Programe-se: Faltam quatro semanas para o IX Sarau Prosa, Poesia e Justiça",
-   "resumo": "A contagem regressiva começou. Daqui a quatro semanas, a Escola Superior da Magistratura de Mato Grosso (Esmagis-MT) realizará a IX edição do Sarau Pr...",
-   "link": "https://www.tjmt.jus.br/noticias/2026/11/programe-se-faltam-quatro-semanas-para-o-ix-sarau-prosa-poesia-e-justica",
-   "fonte": "TJMT",
-   "fonte_id": "tjmt",
-   "data": "2026-11-09T08:06-04:00",
-   "imagem": null,
-   "editorias": []
-  },
-  {
-   "id": "0afcc65dabec",
-   "titulo": "Conheça o novo portal de precedentes qualificados do STJ",
-   "resumo": "",
-   "link": "https://www.stj.jus.br/sites/portalp/Paginas/Comunicacao/Noticias/2026/09112026-Conheca-o-novo-portal-de-precedentes-qualificados-do-STJ.aspx",
-   "fonte": "STJ",
-   "fonte_id": "stj",
-   "data": "2026-11-09T07:15-04:00",
-   "imagem": "https://www.stj.jus.br/sites/portalp/SiteAssets/imagens/internas_noticias/Precedentes%20pg%200611.jpg",
-   "editorias": []
-  },
-  {
-   "id": "447b1b171516",
-   "titulo": "Primeira Seção reconhece relevância e suspende processos sobre revogação antecipada do benefício fiscal do Perse",
-   "resumo": "",
-   "link": "https://www.stj.jus.br/sites/portalp/Paginas/Comunicacao/Noticias/2026/09112026-Primeira-Secao-reconhece-relevancia-e-suspende-processos-sobre-revogacao-antecipada-do-beneficio-fiscal-do-Perse-.aspx",
-   "fonte": "STJ",
-   "fonte_id": "stj",
-   "data": "2026-11-09T07:00-04:00",
-   "imagem": "https://www.stj.jus.br/sites/portalp/SiteAssets/imagens/internas_noticias/Sergio%20Kukina%20interna.jpg",
-   "editorias": [
-    "jurisprudencia"
-   ]
-  },
-  {
-   "id": "ee7655cce139",
-   "titulo": "Justiça do RJ mantém prisão de lutador que agrediu vizinhas",
-   "resumo": "A Justiça do Rio transformou em preventiva a prisão temporária do lutador de jiu-jitsu Lucas Portela Fontana Gomes, 32 anos, acusado de tentar matar duas vizinhas após invadir apartamentos e agredir moradores de um edifício na Tijuca, onde também residia…",
-   "link": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-11/justica-do-rj-mantem-prisao-de-lutador-que-agrediu-vizinhas",
-   "fonte": "Agência Brasil",
-   "fonte_id": "agbrasil",
-   "data": "2026-11-08T19:10-04:00",
-   "imagem": "https://agenciabrasil.ebc.com.br/ebc.png?id=1708120&amp;o=rss",
    "editorias": [
     "penal"
    ]
