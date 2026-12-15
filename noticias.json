@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-13T19:23-04:00",
+ "atualizado": "2026-12-15T00:24-04:00",
  "fontes": {
   "stf": {
    "nome": "STF",
@@ -23,11 +23,96 @@
   },
   "agbrasil": {
    "nome": "Agência Brasil",
-   "itens": 4,
+   "itens": 3,
    "ok": true
   }
  },
  "itens": [
+  {
+   "id": "f4f48bc3cf0d",
+   "titulo": "Desafios e perspectivas da relevância encerram simpósio no STJ sobre o novo sistema",
+   "resumo": "",
+   "link": "https://www.stj.jus.br/sites/portalp/Paginas/Comunicacao/Noticias/2026/14122026-Desafios-e-perspectivas-da-relevancia-encerram-simposio-no-STJ-sobre-o-novo-sistema.aspx",
+   "fonte": "STJ",
+   "fonte_id": "stj",
+   "data": "2026-12-14T21:16-04:00",
+   "imagem": "https://www.stj.jus.br/sites/portalp/SiteAssets/imagens/internas_noticias/PORTAL_INTERNA_EME_2345.jpg",
+   "editorias": []
+  },
+  {
+   "id": "a0b2449ce804",
+   "titulo": "STJ realiza seminário e incorpora biblioteca dos professores Rosa Maria e Nelson Nery na terça-feira (15)",
+   "resumo": "",
+   "link": "https://www.stj.jus.br/sites/portalp/Paginas/Comunicacao/Noticias/2026/14122026-STJ-realiza-seminario-e-incorpora-biblioteca-dos-professores-Rosa-Maria-e-Nelson-Nery-na-terca-feira--15-.aspx",
+   "fonte": "STJ",
+   "fonte_id": "stj",
+   "data": "2026-12-14T17:54-04:00",
+   "imagem": "https://www.stj.jus.br/sites/portalp/PublishingImages/Paginas/Comunicacao/Noticias/2026/14122026-STJ-realiza-seminario-e-incorpora-biblioteca-dos-professores-Rosa-Maria-e-Nelson-Nery-na-terca-feira--15-/79390_portal_interna_700x467%20Nery.jpg",
+   "editorias": []
+  },
+  {
+   "id": "e8d2d4724316",
+   "titulo": "Importância do diálogo com o Sistema de Justiça marca abertura de simpósio sobre o regime da relevância no STJ",
+   "resumo": "",
+   "link": "https://www.stj.jus.br/sites/portalp/Paginas/Comunicacao/Noticias/2026/14122026-Importancia-do-dialogo-com-o-Sistema-de-Justica-marca-abertura-de-simposio-sobre-o-regime-da-relevancia-no-STJ.aspx",
+   "fonte": "STJ",
+   "fonte_id": "stj",
+   "data": "2026-12-14T17:19-04:00",
+   "imagem": "https://www.stj.jus.br/sites/portalp/SiteAssets/imagens/internas_noticias/PORTAL_INTERNA_EME_1832.jpg",
+   "editorias": []
+  },
+  {
+   "id": "40ec9ba2e198",
+   "titulo": "STJ lamenta falecimento do cacique Raoni nesta segunda (14)",
+   "resumo": "",
+   "link": "https://www.stj.jus.br/sites/portalp/Paginas/Comunicacao/Noticias/2026/14122026-STJ-lamenta-falecimento-do-cacique-Raoni-nesta-segunda--14-.aspx",
+   "fonte": "STJ",
+   "fonte_id": "stj",
+   "data": "2026-12-14T17:09-04:00",
+   "imagem": "https://www.stj.jus.br/sites/portalp/PublishingImages/Paginas/Comunicacao/Noticias/2026/14122026-STJ-lamenta-falecimento-do-cacique-Raoni-nesta-segunda--14-/DSC_2623.jpg",
+   "editorias": []
+  },
+  {
+   "id": "546ca1dcbbfb",
+   "titulo": "STF forma maioria contra delegados em gabinetes de ministros",
+   "resumo": "O Supremo Tribunal Federal (STF) formou maioria, nesta segunda-feira (14), para validar uma proposta do ministro Gilmar Mendes que proíbe policiais, delegados da Polícia Federal e militares de atuarem como assessores em gabinetes de ministros da Corte. A…",
+   "link": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/stf-forma-maioria-contra-delegados-em-gabinetes-de-ministros",
+   "fonte": "Agência Brasil",
+   "fonte_id": "agbrasil",
+   "data": "2026-12-14T15:26-04:00",
+   "imagem": null,
+   "editorias": [
+    "penal"
+   ]
+  },
+  {
+   "id": "ad64712959f8",
+   "titulo": "Quinta Turma mantém condenação do empresário Thiago Brennand por lesão corporal contra mulher",
+   "resumo": "",
+   "link": "https://www.stj.jus.br/sites/portalp/Paginas/Comunicacao/Noticias/2026/14122026-Quinta-Turma-mantem-condenacao-do-empresario-Thiago-Brennand-por-lesao-corporal-contra-mulher.aspx",
+   "fonte": "STJ",
+   "fonte_id": "stj",
+   "data": "2026-12-14T12:29-04:00",
+   "imagem": "https://www.stj.jus.br/sites/portalp/PublishingImages/Paginas/Comunicacao/Noticias/2026/14122026-Quinta-Turma-mantem-condenacao-do-empresario-Thiago-Brennand-por-lesao-corporal-contra-mulher/PORTAL_INTERNA_MAX_1316.jpg",
+   "editorias": [
+    "jurisprudencia"
+   ]
+  },
+  {
+   "id": "8cb04e11adaa",
+   "titulo": "Intimação do devedor de alimentos apenas por WhatsApp não autoriza prisão civil",
+   "resumo": "",
+   "link": "https://www.stj.jus.br/sites/portalp/Paginas/Comunicacao/Noticias/2026/14122026-Intimacao-do-devedor-de-alimentos-apenas-por-WhatsApp-nao-autoriza-prisao-civil.aspx",
+   "fonte": "STJ",
+   "fonte_id": "stj",
+   "data": "2026-12-14T07:05-04:00",
+   "imagem": "https://www.stj.jus.br/sites/portalp/SiteAssets/imagens/internas_noticias/AdobeStock_481810401_Editorial_Use_Only.jpg",
+   "editorias": [
+    "familia",
+    "penal",
+    "pratica"
+   ]
+  },
   {
    "id": "34191bd793f6",
    "titulo": "Retrospectiva 2026: no ano da relevância, STJ fortalece precedentes e julga casos de impacto nacional",
@@ -129,12 +214,12 @@
   {
    "id": "8abdf126c32a",
    "titulo": "STJ suspende prazos processuais a partir de 20 de dezembro",
-   "resumo": "",
+   "resumo": "Confira o funcionamento do STJ durante o recesso forense",
    "link": "https://www.stj.jus.br/sites/portalp/Paginas/Comunicacao/Noticias/2026/11122026-STJ-suspende-prazos-processuais-a-partir-de-20-de-dezembro.aspx",
    "fonte": "STJ",
    "fonte_id": "stj",
    "data": "2026-12-11T07:50-04:00",
-   "imagem": "https://www.stj.jus.br/sites/portalp/SiteAssets/imagens/internas_noticias/PORTAL_INTERNA_fachada_16.11.jpg",
+   "imagem": "https://www.stj.jus.br/sites/portalp/SiteAssets/imagens/veja_tambem/vt-faixada-ipeAmarelo.jpg",
    "editorias": [
     "pratica"
    ]
