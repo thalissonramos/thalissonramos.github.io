@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-15T00:24-04:00",
+ "atualizado": "2026-12-15T23:23-04:00",
  "fontes": {
   "stf": {
    "nome": "STF",
@@ -23,11 +23,134 @@
   },
   "agbrasil": {
    "nome": "Agência Brasil",
-   "itens": 3,
+   "itens": 2,
    "ok": true
   }
  },
  "itens": [
+  {
+   "id": "3f7f27646d8d",
+   "titulo": "Prisão domiciliar para mães é medida de proteção à criança, não benefício à presa, afirma Quinta Turma",
+   "resumo": "",
+   "link": "https://www.stj.jus.br/sites/portalp/Paginas/Comunicacao/Noticias/2026/15122026-Prisao-domiciliar-para-maes-e-medida-de-protecao-a-crianca--nao-beneficio-a-presa--afirma-Quinta-Turma.aspx",
+   "fonte": "STJ",
+   "fonte_id": "stj",
+   "data": "2026-12-15T20:12-04:00",
+   "imagem": "https://www.stj.jus.br/sites/portalp/SiteAssets/imagens/internas_noticias/PORTAL_INTERNA_GUT_5707.jpg",
+   "editorias": [
+    "jurisprudencia",
+    "penal"
+   ]
+  },
+  {
+   "id": "b1323b8c6d68",
+   "titulo": "STJ sedia lançamento do livro Código Tributário Nacional Comentado em sua Moldura Constitucional em março",
+   "resumo": "",
+   "link": "https://www.stj.jus.br/sites/portalp/Paginas/Comunicacao/Noticias/2026/15122026-STJ-sedia-lancamento-do-livro-Codigo-Tributario-Nacional-Comentado-em-sua-Moldura-Constitucional-em-marco.aspx",
+   "fonte": "STJ",
+   "fonte_id": "stj",
+   "data": "2026-12-15T19:08-04:00",
+   "imagem": null,
+   "editorias": []
+  },
+  {
+   "id": "0071668c8b19",
+   "titulo": "Presidente do STJ recebe Medalha Mérito Legislativo e Colar do Mérito",
+   "resumo": "",
+   "link": "https://www.stj.jus.br/sites/portalp/Paginas/Comunicacao/Noticias/2026/15122026-Presidente-do-STJ-recebe-Medalha-Merito-Legislativo-e-Colar-do-Merito-.aspx",
+   "fonte": "STJ",
+   "fonte_id": "stj",
+   "data": "2026-12-15T18:30-04:00",
+   "imagem": "https://www.stj.jus.br/sites/portalp/PublishingImages/Paginas/Comunicacao/Noticias/2026/15122026-Presidente-do-STJ-recebe-Medalha-Merito-Legislativo-e-Colar-do-Merito-/PORTAL_INTERNA_AND_8696.jpg",
+   "editorias": []
+  },
+  {
+   "id": "b238ee12f435",
+   "titulo": "Justiça mantém prisão de assaltantes de mosteiro no Rio",
+   "resumo": "A Justiça do Rio determinou nesta terça-feira (15) a prisão preventiva dos três homens que participaram do assalto à sede do Mosteiro São Bento em Adoração da Gávea, zona Sul do Rio de Janeiro, no último domingo (13) . Durante a audiência de custódia, o…",
+   "link": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/justica-mantem-prisao-de-assaltantes-de-mosteiro-no-rio",
+   "fonte": "Agência Brasil",
+   "fonte_id": "agbrasil",
+   "data": "2026-12-15T17:31-04:00",
+   "imagem": null,
+   "editorias": [
+    "penal",
+    "pratica"
+   ]
+  },
+  {
+   "id": "8b02325edb97",
+   "titulo": "STJ lança obra sobre os desafios e as perspectivas da relevância da questão de direito federal",
+   "resumo": "",
+   "link": "https://www.stj.jus.br/sites/portalp/Paginas/Comunicacao/Noticias/2026/15122026-STJ-lanca-obra-sobre-os-desafios-e-as-perspectivas-da-relevancia-da-questao-de-direito-federal.aspx",
+   "fonte": "STJ",
+   "fonte_id": "stj",
+   "data": "2026-12-15T16:09-04:00",
+   "imagem": "https://www.stj.jus.br/sites/portalp/PublishingImages/Paginas/Comunicacao/Noticias/2026/15122026-STJ-lanca-obra-sobre-os-desafios-e-as-perspectivas-da-relevancia-da-questao-de-direito-federal/LivroRQF.jpg",
+   "editorias": []
+  },
+  {
+   "id": "558584950168",
+   "titulo": "STJ reforça proteção contra ameaças cibernéticas com nova política de segurança da informação",
+   "resumo": "",
+   "link": "https://www.stj.jus.br/sites/portalp/Paginas/Comunicacao/Noticias/2026/15122026-STJ-reforca-protecao-contra-ameacas-ciberneticas-com-nova-politica-de-seguranca-da-informacao.aspx",
+   "fonte": "STJ",
+   "fonte_id": "stj",
+   "data": "2026-12-15T08:24-04:00",
+   "imagem": "https://www.stj.jus.br/sites/portalp/PublishingImages/Paginas/Comunicacao/Noticias/2026/15122026-STJ-reforca-protecao-contra-ameacas-ciberneticas-com-nova-politica-de-seguranca-da-informacao/fachada3.jpg",
+   "editorias": []
+  },
+  {
+   "id": "a22d7726a3e9",
+   "titulo": "STJ Notícias aborda indenização por falha no airbag, apesar de culpa do motorista",
+   "resumo": "",
+   "link": "https://www.stj.jus.br/sites/portalp/Paginas/Comunicacao/Noticias/2026/15122026-STJ-Noticias-aborda-indenizacao-por-falha-no-airbag--apesar-de-culpa-do-motorista.aspx",
+   "fonte": "STJ",
+   "fonte_id": "stj",
+   "data": "2026-12-15T07:45-04:00",
+   "imagem": null,
+   "editorias": [
+    "civel"
+   ]
+  },
+  {
+   "id": "65f72d8ba37c",
+   "titulo": "Prazo de prescrição para cobrar honorários advocatícios começa no vencimento do contrato, e não no de cada parcela",
+   "resumo": "",
+   "link": "https://www.stj.jus.br/sites/portalp/Paginas/Comunicacao/Noticias/2026/15122026-Prazo-de-prescricao-para-cobrar-honorarios-advocaticios-comeca-no-vencimento-do-contrato--e-nao-no-de-cada-parcela.aspx",
+   "fonte": "STJ",
+   "fonte_id": "stj",
+   "data": "2026-12-15T07:00-04:00",
+   "imagem": "https://www.stj.jus.br/sites/portalp/SiteAssets/imagens/internas_noticias/INTERNA_PORTAL_AdobeStock_1072368558.jpg",
+   "editorias": [
+    "pratica",
+    "civel"
+   ]
+  },
+  {
+   "id": "caf156e875ee",
+   "titulo": "Incorporação da biblioteca particular de Rosa e Nelson Nery acontece hoje (15)",
+   "resumo": "",
+   "link": "https://www.stj.jus.br/sites/portalp/Paginas/Comunicacao/Noticias/2026/15122026-Incorporacao-da-biblioteca-particular-de-Rosa-e-Nelson-Nery-acontece-hoje--15-.aspx",
+   "fonte": "STJ",
+   "fonte_id": "stj",
+   "data": "2026-12-15T07:00-04:00",
+   "imagem": "https://www.stj.jus.br/sites/portalp/PublishingImages/Paginas/Comunicacao/Noticias/2026/15122026-Incorporacao-da-biblioteca-particular-de-Rosa-e-Nelson-Nery-acontece-hoje--15-/79390_portal_interna_700x467%20Nery.jpg",
+   "editorias": []
+  },
+  {
+   "id": "c26cb17e1e8c",
+   "titulo": "Relevância: STJ definirá se cliente pode cancelar débito automático de empréstimo em conta-corrente de forma unilateral",
+   "resumo": "Julgamento pela técnica de formação de precedente qualificado busca pacificar o entendimento entre as turmas de direito privado do tribunal sobre o tema.",
+   "link": "https://www.stj.jus.br/sites/portalp/Paginas/Comunicacao/Noticias/2026/15122026-Relevancia-STJ-definira-se-cliente-pode-cancelar-debito-automatico-de-emprestimo-em-conta-corrente-de-forma.aspx",
+   "fonte": "STJ",
+   "fonte_id": "stj",
+   "data": "2026-12-15T06:50-04:00",
+   "imagem": "https://www.stj.jus.br/sites/portalp/SiteAssets/imagens/destaques/CAPA_PORTAL_AdobeStock_1755346144.jpg",
+   "editorias": [
+    "jurisprudencia"
+   ]
+  },
   {
    "id": "f4f48bc3cf0d",
    "titulo": "Desafios e perspectivas da relevância encerram simpósio no STJ sobre o novo sistema",
