@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-15T23:23-04:00",
+ "atualizado": "2026-12-16T14:35-04:00",
  "fontes": {
   "stf": {
    "nome": "STF",
@@ -8,7 +8,7 @@
   },
   "stj": {
    "nome": "STJ",
-   "itens": 25,
+   "itens": 24,
    "ok": true
   },
   "tjmt": {
@@ -23,11 +23,75 @@
   },
   "agbrasil": {
    "nome": "Agência Brasil",
-   "itens": 2,
+   "itens": 3,
    "ok": true
   }
  },
  "itens": [
+  {
+   "id": "8d3376394654",
+   "titulo": "STJ vai colaborar com futuro Ministério da Segurança Pública e enviará sugestões",
+   "resumo": "",
+   "link": "https://www.stj.jus.br/sites/portalp/Paginas/Comunicacao/Noticias/2026/16122026-STJ-vai-colaborar-com-futuro-Ministerio-da-Seguranca-Publica-e-enviara-sugestoes.aspx",
+   "fonte": "STJ",
+   "fonte_id": "stj",
+   "data": "2026-12-16T15:13-04:00",
+   "imagem": "https://www.stj.jus.br/sites/portalp/PublishingImages/Paginas/Comunicacao/Noticias/2026/16122026-STJ-vai-colaborar-com-futuro-Ministerio-da-Seguranca-Publica-e-enviara-sugestoes/PORTAL_INTERNA_1_WhatsApp-Image-2026-12-16-at-14.25.jpg.jpeg",
+   "editorias": []
+  },
+  {
+   "id": "269a4f0b580d",
+   "titulo": "Ao validar Lei da Dosimetria, STF abre caminho para reduções de pena",
+   "resumo": "O plenário do Supremo Tribunal Federal (STF) concluiu o julgamento sobre a Lei da Dosimetria, legislação que altera as regras para o cálculo de penas de crimes contra o Estado Democrático de Direito. A legislação deve beneficiar os condenados pela trama…",
+   "link": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/ao-validar-lei-da-dosimetria-stf-abre-caminho-para-reducoes-de-pena",
+   "fonte": "Agência Brasil",
+   "fonte_id": "agbrasil",
+   "data": "2026-12-16T13:56-04:00",
+   "imagem": null,
+   "editorias": [
+    "penal"
+   ]
+  },
+  {
+   "id": "976acdbaba67",
+   "titulo": "Toffoli nega liminar para adiar implementação de reforma tributária",
+   "resumo": "O ministro Dias Toffoli, do Supremo Tribunal Federal (STF), negou nesta quarta-feira (16) uma liminar (decisão provisória) para adiar a entrada em vigor de uma das principais etapas da reforma tributária, mantendo o início da cobrança da nova Contribuição…",
+   "link": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/toffoli-nega-liminar-para-adiar-implementacao-de-reforma-tributaria",
+   "fonte": "Agência Brasil",
+   "fonte_id": "agbrasil",
+   "data": "2026-12-16T10:18-04:00",
+   "imagem": null,
+   "editorias": [
+    "civel"
+   ]
+  },
+  {
+   "id": "e6effbf097ae",
+   "titulo": "Primeira Seção vai definir se médicos federais têm direito a gratificação calculada sobre duas jornadas de 20 horas",
+   "resumo": "",
+   "link": "https://www.stj.jus.br/sites/portalp/Paginas/Comunicacao/Noticias/2026/16122026-Primeira-Secao-vai-definir-se-medicos-federais-tem-direito-a-gratificacao-calculada-sobre-duas-jornadas-de-20.aspx",
+   "fonte": "STJ",
+   "fonte_id": "stj",
+   "data": "2026-12-16T07:10-04:00",
+   "imagem": "https://www.stj.jus.br/sites/portalp/SiteAssets/imagens/internas_noticias/INTERNA_PORTAL_AdobeStock_420711927.jpg",
+   "editorias": [
+    "jurisprudencia"
+   ]
+  },
+  {
+   "id": "712ba8bcb545",
+   "titulo": "Professores do magistério superior podem ser removidos entre instituições federais, confirma Primeira Seção em repetitivo",
+   "resumo": "Colegiado considerou que, com a edição de legislação específica para as Instituições federais de Ensino Superior, os integrantes da carreira do magistério superior formam um quadro único em todo o país.",
+   "link": "https://www.stj.jus.br/sites/portalp/Paginas/Comunicacao/Noticias/2026/16122026-Professores-do-magisterio-superior-podem-ser-removidos-entre-instituicoes-federais--confirma-Primeira-Secao.aspx",
+   "fonte": "STJ",
+   "fonte_id": "stj",
+   "data": "2026-12-16T06:55-04:00",
+   "imagem": "https://www.stj.jus.br/sites/portalp/SiteAssets/imagens/destaques/CAPA_PORTAL_AdobeStock_404843350.jpg",
+   "editorias": [
+    "jurisprudencia",
+    "pratica"
+   ]
+  },
   {
    "id": "3f7f27646d8d",
    "titulo": "Prisão domiciliar para mães é medida de proteção à criança, não benefício à presa, afirma Quinta Turma",
@@ -3529,69 +3593,6 @@
    "data": "2026-11-16T15:08-04:00",
    "imagem": null,
    "editorias": []
-  },
-  {
-   "id": "eb7256986de1",
-   "titulo": "Novo Portal de Jurisprudência do TJMT facilita a consulta a decisões judiciais; confira como acessar",
-   "resumo": "O Tribunal de Justiça do Estado de Mato Grosso (TJMT) lançou o novo Portal de Jurisprudência, uma ferramenta desenvolvida para tornar a consulta às de...",
-   "link": "https://www.tjmt.jus.br/noticias/2026/11/novo-portal-jurisprudencia-tjmt-facilita-a-consulta-a-decisoes-judiciais-confira-como-acessar",
-   "fonte": "TJMT",
-   "fonte_id": "tjmt",
-   "data": "2026-11-16T14:26-04:00",
-   "imagem": null,
-   "editorias": [
-    "jurisprudencia"
-   ]
-  },
-  {
-   "id": "7a5981e1a993",
-   "titulo": "Calendário 2027 do STJ e CJF destaca decisões marcantes que mudaram a vida de brasileiros",
-   "resumo": "Calendário traz decisões históricas e datas das sessões colegiadas",
-   "link": "https://www.stj.jus.br/sites/portalp/Paginas/Comunicacao/Noticias/2026/13112026-Calendario-2027-do-STJ-e-CJF-destaca-decisoes-marcantes-que-mudaram-a-vida-de-brasileiros.aspx",
-   "fonte": "STJ",
-   "fonte_id": "stj",
-   "data": "2026-11-16T08:20-04:00",
-   "imagem": "https://www.stj.jus.br/sites/portalp/SiteAssets/imagens/veja_tambem/vt_calendario-stj-2027.png",
-   "editorias": []
-  },
-  {
-   "id": "a0c0f428dda9",
-   "titulo": "Informativo destaca legitimidade do MP em ação civil pública e exigência de farmacêutico em drogarias",
-   "resumo": "",
-   "link": "https://www.stj.jus.br/sites/portalp/Paginas/Comunicacao/Noticias/2026/16112026-Informativo-destaca-legitimidade-do-MP-em-acao-civil-publica-e-exigencia-de-farmaceutico-em-drogarias.aspx",
-   "fonte": "STJ",
-   "fonte_id": "stj",
-   "data": "2026-11-16T08:00-04:00",
-   "imagem": null,
-   "editorias": []
-  },
-  {
-   "id": "0d56598607d3",
-   "titulo": "Em repetitivo, STJ afasta restituição de PIS e Cofins a varejistas de cigarros e cigarrilhas",
-   "resumo": "",
-   "link": "https://www.stj.jus.br/sites/portalp/Paginas/Comunicacao/Noticias/2026/16112026-Em-repetitivo--STJ-afasta-restituicao-de-PIS-e-Cofins-a-varejistas-de-cigarros-e-cigarrilhas.aspx",
-   "fonte": "STJ",
-   "fonte_id": "stj",
-   "data": "2026-11-16T07:10-04:00",
-   "imagem": "https://www.stj.jus.br/sites/portalp/SiteAssets/imagens/internas_noticias/Ministra%20Maria%20Thereza%20interna.jpg",
-   "editorias": [
-    "jurisprudencia",
-    "pratica"
-   ]
-  },
-  {
-   "id": "46862e39919c",
-   "titulo": "Primeira Turma reconhece dano moral coletivo presumido por degradação de patrimônio tombado até tutela de urgência",
-   "resumo": "No julgamento, colegiado aplicou o conceito dos danos interinos ao apontar que a reparação do patrimônio protegido durou anos e só ocorreu após decisão cautelar da Justiça.",
-   "link": "https://www.stj.jus.br/sites/portalp/Paginas/Comunicacao/Noticias/2026/16112026-Primeira-Turma-reconhece-dano-moral-coletivo-presumido-por-degradacao-de-patrimonio-tombado-ate-tutela-de-urgencia.aspx",
-   "fonte": "STJ",
-   "fonte_id": "stj",
-   "data": "2026-11-16T06:55-04:00",
-   "imagem": "https://www.stj.jus.br/sites/portalp/SiteAssets/imagens/destaques/CAPA_PORTAL_AdobeStock_1899882468.jpg",
-   "editorias": [
-    "jurisprudencia",
-    "civel"
-   ]
   }
  ]
 }
