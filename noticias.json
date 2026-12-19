@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-18T10:35-04:00",
+ "atualizado": "2026-12-19T09:45-04:00",
  "fontes": {
   "stf": {
    "nome": "STF",
@@ -23,20 +23,148 @@
   },
   "agbrasil": {
    "nome": "Agência Brasil",
-   "itens": 5,
+   "itens": 4,
    "ok": true
   }
  },
  "itens": [
   {
-   "id": "f1f96be596f0",
-   "titulo": "STJ vai trabalhar com Ministério da Fazenda em pautas importantes para o país",
+   "id": "b7b7eb87f4e3",
+   "titulo": "Enfam encerra a última formação inicial de 2026",
    "resumo": "",
-   "link": "https://www.stj.jus.br/sites/portalp/Paginas/Comunicacao/Noticias/2026/18122026-STJ-vai-trabalhar-com-Ministerio-da-Fazenda-em-pautas-importantes-para-o-pais.aspx",
+   "link": "https://www.stj.jus.br/sites/portalp/Paginas/Comunicacao/Noticias/2026/18122026-Enfam-encerra-a-ultima-formacao.aspx",
    "fonte": "STJ",
    "fonte_id": "stj",
-   "data": "2026-12-18T09:40-04:00",
-   "imagem": "https://www.stj.jus.br/sites/portalp/PublishingImages/Paginas/Comunicacao/Noticias/2026/18122026-STJ-vai-trabalhar-com-Ministerio-da-Fazenda-em-pautas-importantes-para-o-pais/MAX_3922.jpg",
+   "data": "2026-12-18T22:23-04:00",
+   "imagem": "https://www.stj.jus.br/sites/portalp/SiteAssets/imagens/Imagem%20%281%29.png",
+   "editorias": []
+  },
+  {
+   "id": "930c7e307dcd",
+   "titulo": "Relator mantém prisão preventiva de empresário foragido investigado na Operação Gutenberg",
+   "resumo": "",
+   "link": "https://www.stj.jus.br/sites/portalp/Paginas/Comunicacao/Noticias/2026/18122026-Relator-mantem-prisao-preventiva-de-empresario-foragido-investigado-na-Operacao-Gutenberg.aspx",
+   "fonte": "STJ",
+   "fonte_id": "stj",
+   "data": "2026-12-18T18:57-04:00",
+   "imagem": "https://www.stj.jus.br/sites/portalp/SiteAssets/imagens/internas_noticias/PORTAL_INTERNA_Fachada_26.10.jpg",
+   "editorias": [
+    "jurisprudencia",
+    "penal"
+   ]
+  },
+  {
+   "id": "ddc399c2bdb2",
+   "titulo": "Homicídio e feminicídio registram queda em 2026, aponta ministério",
+   "resumo": "Entre janeiro e novembro de 2016 o Brasil registrou 25.936 homicídios dolosos, quando há intenção de matar. De acordo com o levantamento do Ministérios da Justiça e da Segurança Pública, o índice é 10,3% menor que o mesmo período do ano passado , quando foram…",
+   "link": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/homicidio-e-feminicidio-registram-queda-em-2026-aponta-ministerio",
+   "fonte": "Agência Brasil",
+   "fonte_id": "agbrasil",
+   "data": "2026-12-18T18:12-04:00",
+   "imagem": null,
+   "editorias": [
+    "penal"
+   ]
+  },
+  {
+   "id": "8fcc731dc615",
+   "titulo": "Estatísticas dos órgãos de direito penal registram mais de 219 mil decisões em 2026",
+   "resumo": "",
+   "link": "https://www.stj.jus.br/sites/portalp/Paginas/Comunicacao/Noticias/2026/18122026-Estatisticas-dos-orgaos-de-direito-penal-registram-mais-de-219-mil-decisoes-em-2026.aspx",
+   "fonte": "STJ",
+   "fonte_id": "stj",
+   "data": "2026-12-18T17:34-04:00",
+   "imagem": "https://www.stj.jus.br/sites/portalp/SiteAssets/imagens/internas_noticias/Terceira%20Se%c3%a7%c3%a3o%20interna.jpg",
+   "editorias": [
+    "penal"
+   ]
+  },
+  {
+   "id": "41603e829b01",
+   "titulo": "Direito privado: órgãos julgadores ultrapassam 213 mil decisões e reduzem acervo em 27 mil processos",
+   "resumo": "",
+   "link": "https://www.stj.jus.br/sites/portalp/Paginas/Comunicacao/Noticias/2026/18122026-Direito-privado-orgaos-julgadores-ultrapassam-213-mil-decisoes-e-reduzem-acervo-em-27-mil-processos.aspx",
+   "fonte": "STJ",
+   "fonte_id": "stj",
+   "data": "2026-12-18T17:26-04:00",
+   "imagem": "https://www.stj.jus.br/sites/portalp/SiteAssets/imagens/internas_noticias/PORTAL_INTERNA_LPO_8615-2.jpg",
+   "editorias": [
+    "jurisprudencia"
+   ]
+  },
+  {
+   "id": "06baa0c881cd",
+   "titulo": "Colegiados de direito público registram mais de 157 mil decisões ao longo do ano",
+   "resumo": "",
+   "link": "https://www.stj.jus.br/sites/portalp/Paginas/Comunicacao/Noticias/2026/18122026-Colegiados-de-direito-publico-registram-mais-de-157-mil-decisoes-ao-longo-do-ano.aspx",
+   "fonte": "STJ",
+   "fonte_id": "stj",
+   "data": "2026-12-18T17:18-04:00",
+   "imagem": "https://www.stj.jus.br/sites/portalp/SiteAssets/imagens/internas_noticias/PORTAL_INTERNA_LUC_2788.jpg",
+   "editorias": []
+  },
+  {
+   "id": "c5c82b2e6a46",
+   "titulo": "Fux homologa acordo para salvar o BRB e manter banco público",
+   "resumo": "O ministro Luiz Fux, do Supremo Tribunal Federal (STF), homologou nesta sexta-feira (18) o acordo firmado entre o Governo do Distrito Federal (GDF) e a União para reestruturar financeiramente o Banco de Brasília (BRB). A instituição enfrenta uma crise…",
+   "link": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/fux-homologa-acordo-para-salvar-o-brb-e-manter-banco-publico",
+   "fonte": "Agência Brasil",
+   "fonte_id": "agbrasil",
+   "data": "2026-12-18T17:03-04:00",
+   "imagem": null,
+   "editorias": [
+    "consumidor"
+   ]
+  },
+  {
+   "id": "a2304fca3b21",
+   "titulo": "STJ registra 7,41 decisões por minuto em 2026 e inicia novo ciclo com relevância",
+   "resumo": "Números foram anunciados na sessão da Corte Especial que encerrou ano forense, nesta sexta (18). Tribunal realizou quase 800 mil julgamentos no ano e finalizou a tramitação de mais de 500 mil processos.",
+   "link": "https://www.stj.jus.br/sites/portalp/Paginas/Comunicacao/Noticias/2026/18122026-STJ-registra-7-41-decisoes-por-minuto-em-2026-e-inicia-novo-ciclo-com-relevancia.aspx",
+   "fonte": "STJ",
+   "fonte_id": "stj",
+   "data": "2026-12-18T16:26-04:00",
+   "imagem": "https://www.stj.jus.br/sites/portalp/SiteAssets/imagens/destaques/CAPA_PORTAL_AND_0167.jpg",
+   "editorias": [
+    "jurisprudencia",
+    "pratica"
+   ]
+  },
+  {
+   "id": "779657a671e4",
+   "titulo": "Moraes arquiva inquérito sobre interferência de Bolsonaro na PF",
+   "resumo": "O ministro Alexandre de Moraes, do Supremo Tribunal Federal (STF), determinou nesta sexta-feira (18) o arquivamento do inquérito em que o ex-presidente Jair Bolsonaro era investigado por suposta interferência na Polícia Federal (PF). Moraes seguiu parecer da…",
+   "link": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/moraes-arquiva-inquerito-sobre-interferencia-de-bolsonaro-na-pf",
+   "fonte": "Agência Brasil",
+   "fonte_id": "agbrasil",
+   "data": "2026-12-18T15:03-04:00",
+   "imagem": null,
+   "editorias": [
+    "penal"
+   ]
+  },
+  {
+   "id": "8a8ad871ae1e",
+   "titulo": "Moraes reduz mais 30 penas de condenados por atos golpistas de 8/1",
+   "resumo": "O ministro Alexandre de Moraes, do Supremo Tribunal Federal (STF), despachou nesta sexta-feira (18) a revisão das penas de mais 30 condenados pelos atos golpistas de 8 de janeiro de 2023, quando apoiadores do ex-presidente Jair Bolsonaro invadiram e…",
+   "link": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/moraes-reduz-mais-30-penas-de-condenados-por-atos-golpistas-de-81",
+   "fonte": "Agência Brasil",
+   "fonte_id": "agbrasil",
+   "data": "2026-12-18T12:05-04:00",
+   "imagem": null,
+   "editorias": [
+    "penal"
+   ]
+  },
+  {
+   "id": "0a12d5e866d3",
+   "titulo": "STJ vai trabalhar com Ministério da Fazenda em pautas importantes para o país",
+   "resumo": "",
+   "link": "https://www.stj.jus.br/sites/portalp/Paginas/Comunicacao/Noticias/2026/18122026--STJ-vai-trabalhar-com-Ministerio-da-Fazenda-em-pautas-importantes-para-o-pais.aspx",
+   "fonte": "STJ",
+   "fonte_id": "stj",
+   "data": "2026-12-18T09:55-04:00",
+   "imagem": "https://www.stj.jus.br/sites/portalp/PublishingImages/Paginas/Comunicacao/Noticias/2026/18122026--STJ-vai-trabalhar-com-Ministerio-da-Fazenda-em-pautas-importantes-para-o-pais/MAX_3922.jpg",
    "editorias": [
     "pratica"
    ]
@@ -157,6 +285,17 @@
    "editorias": [
     "penal"
    ]
+  },
+  {
+   "id": "13fce57d826c",
+   "titulo": "Titulo da máteria",
+   "resumo": "",
+   "link": "https://www.stj.jus.br/sites/portalp/Paginas/Comunicacao/Noticias/2026/Titulo-Materia.aspx",
+   "fonte": "STJ",
+   "fonte_id": "stj",
+   "data": "2026-12-17T10:59-04:00",
+   "imagem": null,
+   "editorias": []
   },
   {
    "id": "fc63b92be74e",
@@ -3195,197 +3334,6 @@
    "editorias": [
     "pratica"
    ]
-  },
-  {
-   "id": "6d4030d8f220",
-   "titulo": "Do banco dos réus à sentença: júri simulado reproduz julgamento por homicídio",
-   "resumo": "Um acusado de homicídio no banco dos réus. À frente da sessão, o juiz. De um lado, a acusação. Do outro, a defesa. No plenário, sete jurados responsáv...",
-   "link": "https://www.tjmt.jus.br/noticias/2026/11/banco-reus-a-sentenca-juri-simulado-reproduz-julgamento-por-homicidio",
-   "fonte": "TJMT",
-   "fonte_id": "tjmt",
-   "data": "2026-11-19T09:43-04:00",
-   "imagem": null,
-   "editorias": [
-    "jurisprudencia",
-    "penal",
-    "consumidor",
-    "pratica"
-   ]
-  },
-  {
-   "id": "d2e06c0e7529",
-   "titulo": "Autoridades reconhecem importância da Expedição Araguaia-Xingu em Confresa",
-   "resumo": "A Expedição Araguaia-Xingu - iniciativa do Poder Judiciário, por meio da Justiça Comunitária, juntamente com diversos órgãos federais, estaduais, muni...",
-   "link": "https://www.tjmt.jus.br/noticias/2026/11/autoridades-reconhecem-importancia-expedicao-araguaia-xingu-em-confresa",
-   "fonte": "TJMT",
-   "fonte_id": "tjmt",
-   "data": "2026-11-19T07:56-04:00",
-   "imagem": null,
-   "editorias": []
-  },
-  {
-   "id": "0d3a42776bfc",
-   "titulo": "Rádio Decidendi: precedente sobre tributação de benefícios fiscais de ICMS é tema do podcast",
-   "resumo": "",
-   "link": "https://www.stj.jus.br/sites/portalp/Paginas/Comunicacao/Noticias/2026/19112026-Radio-Decidendi-precedente-sobre-tributacao-de-beneficios-fiscais-de-ICMS-e-tema-do-podcast.aspx",
-   "fonte": "STJ",
-   "fonte_id": "stj",
-   "data": "2026-11-19T07:40-04:00",
-   "imagem": null,
-   "editorias": [
-    "jurisprudencia"
-   ]
-  },
-  {
-   "id": "891611eb574c",
-   "titulo": "Terceira Turma mantém separação obrigatória em união estável de maior de 70 anos extinta antes de tese do STF",
-   "resumo": "Para o colegiado, a falta de inventário e partilha de bens de um casamento anterior, quando o viúvo ou a viúva tem filhos do cônjuge falecido, justifica a aplicação à nova união do regime da separação obrigatória de bens enquanto essa situação persistir",
-   "link": "https://www.stj.jus.br/sites/portalp/Paginas/Comunicacao/Noticias/2026/19112026-Terceira-Turma-mantem-separacao-obrigatoria-em-uniao-estavel-de-maior-de-70-anos-extinta-antes-de-.aspx",
-   "fonte": "STJ",
-   "fonte_id": "stj",
-   "data": "2026-11-19T07:05-04:00",
-   "imagem": "https://www.stj.jus.br/sites/portalp/SiteAssets/imagens/destaques/CAPA_PORTAL_AdobeStock_1734419428.jpg",
-   "editorias": [
-    "jurisprudencia",
-    "sucessoes",
-    "familia"
-   ]
-  },
-  {
-   "id": "0ae19860856c",
-   "titulo": "Ministro Marco Aurélio Bellizze passa a compor a Corte Especial",
-   "resumo": "",
-   "link": "https://www.stj.jus.br/sites/portalp/Paginas/Comunicacao/Noticias/2026/18112026-Ministro-Marco-Aurelio-Bellizze-passa-a-compor-a-Corte-Especial.aspx",
-   "fonte": "STJ",
-   "fonte_id": "stj",
-   "data": "2026-11-18T19:30-04:00",
-   "imagem": "https://www.stj.jus.br/sites/portalp/SiteAssets/imagens/internas_noticias/PORTAL_INTERNA_GUT_2039.jpg",
-   "editorias": [
-    "jurisprudencia"
-   ]
-  },
-  {
-   "id": "86ee084c7ad1",
-   "titulo": "STJ recebe reconhecimento do CNJ pelo incentivo ao uso da linguagem simples",
-   "resumo": "",
-   "link": "https://www.stj.jus.br/sites/portalp/Paginas/Comunicacao/Noticias/2026/18112026-STJ-recebe-reconhecimento-do-CNJ-pelo-incentivo-ao-uso-da-linguagem-simples.aspx",
-   "fonte": "STJ",
-   "fonte_id": "stj",
-   "data": "2026-11-18T18:32-04:00",
-   "imagem": "https://www.stj.jus.br/sites/portalp/PublishingImages/Paginas/Comunicacao/Noticias/2026/18112026-STJ-recebe-reconhecimento-do-CNJ-pelo-incentivo-ao-uso-da-linguagem-simples/PORTAL_INTERNA_LUC_9279.jpg",
-   "editorias": []
-  },
-  {
-   "id": "3c6214338d33",
-   "titulo": "Comarca de Pedra Preta publica edital de reabertura de seletivo para credenciamento de psicólogo",
-   "resumo": "A Comarca de Pedra Preta publicou o edital N. 6/2026-DF de reabertura de processo seletivo para credenciamento de profissional da área de psicologia. ...",
-   "link": "https://www.tjmt.jus.br/noticias/2026/11/comarca-pedra-preta-publica-edital-reabertura-seletivo-para-credenciamento-psicologo",
-   "fonte": "TJMT",
-   "fonte_id": "tjmt",
-   "data": "2026-11-18T17:53-04:00",
-   "imagem": null,
-   "editorias": []
-  },
-  {
-   "id": "41bc4b27098b",
-   "titulo": "Semana Nacional da Regularização Tributária registra R$ 64,4 milhões em negociações em Mato Grosso",
-   "resumo": "A III Semana Nacional da Regularização Tributária movimentou R$ 64,4 milhões em negociações de débitos fiscais em Mato Grosso. Desse montante, R$ 25,3...",
-   "link": "https://www.tjmt.jus.br/noticias/2026/11/semana-nacional-regularizacao-tributaria-registra-r-644-milhoes-em-negociacoes-em-mato-grosso",
-   "fonte": "TJMT",
-   "fonte_id": "tjmt",
-   "data": "2026-11-18T17:39-04:00",
-   "imagem": null,
-   "editorias": []
-  },
-  {
-   "id": "fc5e1e3b32a4",
-   "titulo": "Armário Solidário arrecada R$ 8 mil para apoiar mulheres vítimas de violência em Várzea Grande",
-   "resumo": "Roupas, calçados, bolsas e acessórios que ganharam uma nova oportunidade de uso também se transformaram em esperança para mulheres, crianças e adolesc...",
-   "link": "https://www.tjmt.jus.br/noticias/2026/11/armario-solidario-arrecada-r-8-mil-para-apoiar-mulheres-vitimas-violencia-em-varzea-grande",
-   "fonte": "TJMT",
-   "fonte_id": "tjmt",
-   "data": "2026-11-18T17:06-04:00",
-   "imagem": null,
-   "editorias": []
-  },
-  {
-   "id": "d707d418f576",
-   "titulo": "Relator suspende decisões judiciais sobre programa para motoristas da Uber até definição de competência",
-   "resumo": "",
-   "link": "https://www.stj.jus.br/sites/portalp/Paginas/Comunicacao/Noticias/2026/18112026-Relator-suspende-decisoes-judiciais-sobre-programa-para-motoristas-da-Uber-ate-definicao-de-competencia.aspx",
-   "fonte": "STJ",
-   "fonte_id": "stj",
-   "data": "2026-11-18T16:36-04:00",
-   "imagem": "https://www.stj.jus.br/sites/portalp/SiteAssets/imagens/internas_noticias/Raul_Araujo_PORTAL_INTERNA_RLZ_9474.jpg",
-   "editorias": [
-    "jurisprudencia"
-   ]
-  },
-  {
-   "id": "55cb6cb8334e",
-   "titulo": "Com especialista do STJ, curso discute admissibilidade recursal e sistema brasileiro de precedentes",
-   "resumo": "Realizado nos dias 16 e 17 de novembro, na sede da Escola Superior da Magistratura de Mato Grosso (Esmagis-MT), o curso “Admissibilidade do Recurso Es...",
-   "link": "https://www.tjmt.jus.br/noticias/2026/11/especialista-stj-curso-discute-admissibilidade-recursal-e-sistema-brasileiro-precedentes",
-   "fonte": "TJMT",
-   "fonte_id": "tjmt",
-   "data": "2026-11-18T16:14-04:00",
-   "imagem": null,
-   "editorias": []
-  },
-  {
-   "id": "64bb07e7bc1b",
-   "titulo": "Verde Novo promove plantios em escolas e comunidades de Confresa, durante Expedição Araguaia-Xingu",
-   "resumo": "A passagem da Expedição Araguaia-Xingu pelo município de Confresa (1.124 km a nordeste de Cuiabá), na semana passada, deixou um legado de consciência ...",
-   "link": "https://www.tjmt.jus.br/noticias/2026/11/verde-novo-promove-plantios-em-escolas-e-comunidades-confresa-durante-expedicao-araguaia-xingu",
-   "fonte": "TJMT",
-   "fonte_id": "tjmt",
-   "data": "2026-11-18T15:55-04:00",
-   "imagem": null,
-   "editorias": []
-  },
-  {
-   "id": "af89b35f22f9",
-   "titulo": "IX Sarau Prosa, Poesia e Justiça da Esmagis-MT reúne lançamento de obras jurídicas de destaque",
-   "resumo": "A produção literária e científica no campo jurídico ganhará protagonismo no próximo dia 3 de dezembro, a partir das 16h, durante a IX edição do Sarau ...",
-   "link": "https://www.tjmt.jus.br/noticias/2026/11/ix-sarau-prosa-poesia-e-justica-esmagis-mt-reune-lancamento-obras-juridicas-destaque",
-   "fonte": "TJMT",
-   "fonte_id": "tjmt",
-   "data": "2026-11-18T15:07-04:00",
-   "imagem": null,
-   "editorias": []
-  },
-  {
-   "id": "7d6dcd55b8f4",
-   "titulo": "Corregedoria alcança 100% das comarcas correcionadas em Mato Grosso no biênio 2025-2026",
-   "resumo": "A Corregedoria-Geral da Justiça de Mato Grosso (CGJ-TJMT) alcançou a marca de 100% das 79 comarcas do Estado correcionadas na gestão do biênio 2025-20...",
-   "link": "https://www.tjmt.jus.br/noticias/2026/11/corregedoria-alcanca-100-comarcas-correcionadas-em-mato-grosso-no-bienio-2025-2026",
-   "fonte": "TJMT",
-   "fonte_id": "tjmt",
-   "data": "2026-11-18T14:39-04:00",
-   "imagem": null,
-   "editorias": []
-  },
-  {
-   "id": "b1ea5cf3f487",
-   "titulo": "Reciclagem no Fórum de VG ajuda a preservar 451 árvores e economizar 960 mil litros de água",
-   "resumo": "Mais de 27 toneladas de materiais que poderiam ter como destino o lixo ganharam uma nova oportunidade de aproveitamento e contribuíram diretamente par...",
-   "link": "https://www.tjmt.jus.br/noticias/2026/11/reciclagem-no-forum-vg-ajuda-a-preservar-451-arvores-e-economizar-960-mil-litros-agua",
-   "fonte": "TJMT",
-   "fonte_id": "tjmt",
-   "data": "2026-11-18T13:03-04:00",
-   "imagem": null,
-   "editorias": []
-  },
-  {
-   "id": "be8a8b5e60ef",
-   "titulo": "Pequenas escolhas, grandes resultados: Cesima Explica fala sobre sustentabilidade",
-   "resumo": "O Centro de Estudos Integrados em Meio Ambiente (Cesima) divulga nesta semana mais uma edição da campanha educativa “Cesima Explica”, trazendo ao públ...",
-   "link": "https://www.tjmt.jus.br/noticias/2026/11/pequenas-escolhas-grandes-resultados-cesima-explica-fala-sobre-sustentabilidade",
-   "fonte": "TJMT",
-   "fonte_id": "tjmt",
-   "data": "2026-11-18T11:59-04:00",
-   "imagem": null,
-   "editorias": []
   }
  ]
 }
