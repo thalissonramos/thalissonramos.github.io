@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-20T09:59-04:00",
+ "atualizado": "2026-12-21T13:27-04:00",
  "fontes": {
   "stf": {
    "nome": "STF",
@@ -23,11 +23,50 @@
   },
   "agbrasil": {
    "nome": "Agência Brasil",
-   "itens": 6,
+   "itens": 7,
    "ok": true
   }
  },
  "itens": [
+  {
+   "id": "af94e6c2f73b",
+   "titulo": "Moraes reduz penas de mais 27 condenados por atos golpistas",
+   "resumo": "O ministro Alexandre de Moraes, do Supremo Tribunal Federal (STF), revisou, nesta segunda-feira (21), as penas de mais 27 condenados pelos atos golpistas de 8 de janeiro de 2023, quando apoiadores do ex-presidente Jair Bolsonaro invadiram e depredaram as…",
+   "link": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/moraes-reduz-penas-de-mais-27-condenados-por-atos-golpistas",
+   "fonte": "Agência Brasil",
+   "fonte_id": "agbrasil",
+   "data": "2026-12-21T12:04-04:00",
+   "imagem": null,
+   "editorias": [
+    "penal"
+   ]
+  },
+  {
+   "id": "fb990d275c53",
+   "titulo": "Começa hoje julgamento sobre decisões monocráticas no STF",
+   "resumo": "O presidente do Supremo Tribunal Federal (STF), ministro Edson Fachin, convocou para esta segunda-feira (21) o início da sessão virtual extraordinária do plenário que vai analisar questão de ordem apresentada pelo ministro Gilmar Mendes sobre os limites das…",
+   "link": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/comeca-hoje-julgamento-sobre-decisoes-monocraticas-no-stf",
+   "fonte": "Agência Brasil",
+   "fonte_id": "agbrasil",
+   "data": "2026-12-21T10:07-04:00",
+   "imagem": null,
+   "editorias": [
+    "pratica"
+   ]
+  },
+  {
+   "id": "507682f120bc",
+   "titulo": "Presidente e vice-presidente do STJ vão dividir plantão durante recesso e férias forenses",
+   "resumo": "",
+   "link": "https://www.stj.jus.br/sites/portalp/Paginas/Comunicacao/Noticias/2026/21122026-Presidente-e-vice-presidente-do-STJ-vao-dividir-plantao-durante-recesso-e-ferias-forenses.aspx",
+   "fonte": "STJ",
+   "fonte_id": "stj",
+   "data": "2026-12-21T06:50-04:00",
+   "imagem": "https://www.stj.jus.br/sites/portalp/SiteAssets/imagens/internas_noticias/Ministro%20Luis%20Felipe%20Salom%c3%a3o.jpg",
+   "editorias": [
+    "pratica"
+   ]
+  },
   {
    "id": "60c5903a77ca",
    "titulo": "STF condena ex-assessor de Moraes a 11 anos de prisão",
@@ -3169,19 +3208,6 @@
    "editorias": [
     "penal",
     "pratica"
-   ]
-  },
-  {
-   "id": "ecd7c04d29ad",
-   "titulo": "Presidente do Supremo mantém prisão de Vorcaro",
-   "resumo": "O presidente do Supremo Tribunal Federal (STF), Edson Fachin, decidiu nesta sexta-feira (20) manter a prisão do ex-banqueiro Daniel Vorcaro. Fachin rejeitou pedido de soltura protocolado pela defesa do ex-banqueiro, que está preso desde março deste ano no…",
-   "link": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-11/presidente-do-supremo-mantem-prisao-de-vorcaro",
-   "fonte": "Agência Brasil",
-   "fonte_id": "agbrasil",
-   "data": "2026-11-20T13:18-04:00",
-   "imagem": null,
-   "editorias": [
-    "penal"
    ]
   }
  ]
