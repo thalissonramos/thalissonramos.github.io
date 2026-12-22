@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-21T13:27-04:00",
+ "atualizado": "2026-12-22T11:28-04:00",
  "fontes": {
   "stf": {
    "nome": "STF",
@@ -23,11 +23,131 @@
   },
   "agbrasil": {
    "nome": "Agência Brasil",
-   "itens": 7,
+   "itens": 9,
    "ok": true
   }
  },
  "itens": [
+  {
+   "id": "85fb29688cee",
+   "titulo": "André Mendonça suspende julgamento de decisões monocráticas",
+   "resumo": "O ministro do Supremo Tribunal Federal (STF), André Mendonça, solicitou prazo maior, por meio de pedido de vista, para votar sobre os limites das decisões monocráticas, que permitem aos juízes tomar decisões individuais contrárias às decisões anteriores, sem…",
+   "link": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/andre-mendonca-suspende-julgamento-de-decisoes-monocraticas",
+   "fonte": "Agência Brasil",
+   "fonte_id": "agbrasil",
+   "data": "2026-12-22T09:17-04:00",
+   "imagem": null,
+   "editorias": [
+    "pratica"
+   ]
+  },
+  {
+   "id": "18c3b2d96c7f",
+   "titulo": "STJ Notícias aborda nulidade de intimação por WhatsApp para autorizar prisão de devedor de pensão",
+   "resumo": "",
+   "link": "https://www.stj.jus.br/sites/portalp/Paginas/Comunicacao/Noticias/2026/22122026-STJ-Noticias-aborda-nulidade-de-intimacao-por-WhatsApp-para-autorizar-prisao-de-devedor-de-pensao-.aspx",
+   "fonte": "STJ",
+   "fonte_id": "stj",
+   "data": "2026-12-22T07:05-04:00",
+   "imagem": null,
+   "editorias": [
+    "penal",
+    "pratica"
+   ]
+  },
+  {
+   "id": "0a6ad6cf35f9",
+   "titulo": "Intimação para cumprimento de sentença de assistido pela Defensoria Pública deve ser feita por aviso de recebimento",
+   "resumo": "Terceira Turma entendeu que a intimação pessoal, nessa fase do processo, é fundamental para que o executado tenha ciência da obrigação e possa cumprir voluntariamente a decisão judicial.",
+   "link": "https://www.stj.jus.br/sites/portalp/Paginas/Comunicacao/Noticias/2026/22122026-Intimacao-para-cumprimento-de-sentenca-de-assistido-pela-Defensoria-Publica-deve-ser-feita-por-aviso.aspx",
+   "fonte": "STJ",
+   "fonte_id": "stj",
+   "data": "2026-12-22T06:50-04:00",
+   "imagem": "https://www.stj.jus.br/sites/portalp/SiteAssets/imagens/destaques/CAPA_PORTAL_INTIMACAO_CARTA_AdobeStock_2063685926.jpg",
+   "editorias": [
+    "jurisprudencia",
+    "pratica",
+    "civel"
+   ]
+  },
+  {
+   "id": "baf256759909",
+   "titulo": "Dino pede destaque, e STF levará reforma tributária ao plenário físico",
+   "resumo": "Cerca de duas horas após o início do julgamento virtual, o adiamento da cobrança dos tributos criados pela reforma tributária sofreu uma reviravolta no Supremo Tribunal Federal (STF). O ministro Flávio Dino pediu destaque no julgamento virtual que analisa a…",
+   "link": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/dino-pede-destaque-e-stf-levara-reforma-tributaria-ao-plenario-fisico",
+   "fonte": "Agência Brasil",
+   "fonte_id": "agbrasil",
+   "data": "2026-12-21T20:41-04:00",
+   "imagem": null,
+   "editorias": [
+    "civel"
+   ]
+  },
+  {
+   "id": "582b0b4aa096",
+   "titulo": "Fux acompanha Toffoli, e STF tem 2 votos para adiar reforma tributária",
+   "resumo": "O ministro Luiz Fux acompanhou Dias Toffoli e votou a favor do adiamento do início da cobrança dos novos tributos da reforma tributária. Com isso, o Supremo Tribunal Federal (STF) passou a contabilizar dois votos favoráveis à homologação do acordo que…",
+   "link": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/fux-acompanha-toffoli-e-stf-tem-2-votos-para-adiar-reforma-tributaria",
+   "fonte": "Agência Brasil",
+   "fonte_id": "agbrasil",
+   "data": "2026-12-21T19:02-04:00",
+   "imagem": null,
+   "editorias": [
+    "civel"
+   ]
+  },
+  {
+   "id": "2e514016f263",
+   "titulo": "Policiais são denunciados por tortura na Operação Contenção, no RJ",
+   "resumo": "O Ministério Público do Estado do Rio de Janeiro (MP-RJ) denunciou cinco policiais militares do Batalhão de Choque por tortura contra um homem durante a Operação Contenção , em 28 de outubro de 2025. Realizada nos complexos da Penha e do Alemão, na zona norte…",
+   "link": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/policiais-sao-denunciados-por-tortura-na-operacao-contencao-no-rj",
+   "fonte": "Agência Brasil",
+   "fonte_id": "agbrasil",
+   "data": "2026-12-21T18:56-04:00",
+   "imagem": null,
+   "editorias": [
+    "penal"
+   ]
+  },
+  {
+   "id": "d6ada4b4f59a",
+   "titulo": "Plenário do STF vai avaliar adiamento da reforma tributária para março",
+   "resumo": "O plenário virtual do Supremo Tribunal Federal (STF) avalia, a partir das 18h desta segunda (21), a decisão do ministro Dias Toffoli de aprovar acordo para adiar o início da reforma tributária para 1º de março de 2027. A sessão foi convocada pelo presidente…",
+   "link": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/plenario-do-stf-vai-avaliar-adiamento-da-reforma-tributaria-para-marco",
+   "fonte": "Agência Brasil",
+   "fonte_id": "agbrasil",
+   "data": "2026-12-21T15:32-04:00",
+   "imagem": null,
+   "editorias": [
+    "pratica"
+   ]
+  },
+  {
+   "id": "a948b78b6dd9",
+   "titulo": "Portaria define feriados e pontos facultativos do STJ em 2027",
+   "resumo": "",
+   "link": "https://www.stj.jus.br/sites/portalp/Paginas/Comunicacao/Noticias/2026/21122026-Portaria-define-feriados-e-pontos-facultativos-do-STJ-em-2027.aspx",
+   "fonte": "STJ",
+   "fonte_id": "stj",
+   "data": "2026-12-21T15:20-04:00",
+   "imagem": "https://www.stj.jus.br/sites/portalp/PublishingImages/Paginas/Comunicacao/Noticias/2026/21122026-Portaria-define-feriados-e-pontos-facultativos-do-STJ-em-2027/fachada%20bandeira.jpg",
+   "editorias": [
+    "pratica"
+   ]
+  },
+  {
+   "id": "4d84569c53f8",
+   "titulo": "STF aprova acordo de R$ 1 bilhão entre União e Rondônia",
+   "resumo": "O ministro Gilmar Mendes, do Supremo Tribunal Federal (STF), aprovou oficialmente um acordo entre a Advocacia Geral da União (AGU) e o governo de Rondônia, no valor de R$ 1 bilhão, que prevê uma redução de dívida daquele estado. Segundo explica a AGU, a ação…",
+   "link": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/stf-aprova-acordo-de-r-1-bilhao-entre-uniao-e-rondonia",
+   "fonte": "Agência Brasil",
+   "fonte_id": "agbrasil",
+   "data": "2026-12-21T14:54-04:00",
+   "imagem": null,
+   "editorias": [
+    "pratica"
+   ]
+  },
   {
    "id": "af94e6c2f73b",
    "titulo": "Moraes reduz penas de mais 27 condenados por atos golpistas",
@@ -3183,31 +3303,6 @@
    "imagem": "https://www.stj.jus.br/sites/portalp/SiteAssets/imagens/internas_noticias/Ministro%20Paulo%20S%c3%a9rgio%20Domingues.jpg",
    "editorias": [
     "sucessoes"
-   ]
-  },
-  {
-   "id": "edebe73d3733",
-   "titulo": "Daniela Teixeira, Teodoro Silva Santos e Afrânio Vilela completam três anos no STJ",
-   "resumo": "",
-   "link": "https://www.stj.jus.br/sites/portalp/Paginas/Comunicacao/Noticias/2026/19112026-Daniela-Teixeira--Teodoro-Silva-Santos-e-Afranio-Vilela-completam-tres-anos-no-STJ.aspx",
-   "fonte": "STJ",
-   "fonte_id": "stj",
-   "data": "2026-11-22T08:05-04:00",
-   "imagem": "https://www.stj.jus.br/sites/portalp/PublishingImages/Paginas/Comunicacao/Noticias/2026/19112026-Daniela-Teixeira--Teodoro-Silva-Santos-e-Afranio-Vilela-completam-tres-anos-no-STJ/interna_850x565_3ministros.jpg",
-   "editorias": []
-  },
-  {
-   "id": "4d6df3127ad3",
-   "titulo": "Custos vulnerabilis: a visão do STJ sobre a atuação da Defensoria Pública na defesa dos vulneráveis",
-   "resumo": "No STJ, a possibilidade de atuação da DP como guardiã dos mais necessitados já foi analisada em casos como a execução de pena e a proteção de crianças e adolescentes vítimas de violência.",
-   "link": "https://www.stj.jus.br/sites/portalp/Paginas/Comunicacao/Noticias/2026/22112026-Custos-vulnerabilis-a-visao-do-STJ-sobre-a-atuacao-da-Defensoria-Publica-na-defesa-dos-vulneraveis---.aspx",
-   "fonte": "STJ",
-   "fonte_id": "stj",
-   "data": "2026-11-22T06:55-04:00",
-   "imagem": "https://www.stj.jus.br/sites/portalp/SiteAssets/imagens/destaques/CAPA_PORTAL_AdobeStock_2246128741.jpg",
-   "editorias": [
-    "penal",
-    "pratica"
    ]
   }
  ]
