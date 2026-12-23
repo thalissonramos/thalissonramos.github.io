@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-22T11:28-04:00",
+ "atualizado": "2026-12-23T11:25-04:00",
  "fontes": {
   "stf": {
    "nome": "STF",
@@ -8,8 +8,8 @@
   },
   "stj": {
    "nome": "STJ",
-   "itens": 24,
-   "ok": true
+   "itens": 0,
+   "ok": false
   },
   "tjmt": {
    "nome": "TJMT",
@@ -23,7 +23,7 @@
   },
   "agbrasil": {
    "nome": "Agência Brasil",
-   "itens": 9,
+   "itens": 7,
    "ok": true
   }
  },
@@ -3252,58 +3252,6 @@
    "data": "2026-11-23T13:06-04:00",
    "imagem": null,
    "editorias": []
-  },
-  {
-   "id": "8284b6f7dac3",
-   "titulo": "CNJ abre Consulta Pública para revisão da regulamentação dos Centros de Inteligência do Judiciario",
-   "resumo": "Com o objetivo de fortalecer o tratamento adequado de demandas estratégicas, repetitivas e de massa, o Conselho Nacional de Justiça (CNJ) abriu Consul...",
-   "link": "https://www.tjmt.jus.br/noticias/2026/11/cnj-abre-consulta-publica-para-revisao-regulamentacao-centros-inteligencia-judiciario",
-   "fonte": "TJMT",
-   "fonte_id": "tjmt",
-   "data": "2026-11-23T11:12-04:00",
-   "imagem": null,
-   "editorias": []
-  },
-  {
-   "id": "762fb38574a1",
-   "titulo": "Sessão da Terceira Turma no dia 1º de dezembro terá início às 13h",
-   "resumo": "",
-   "link": "https://www.stj.jus.br/sites/portalp/Paginas/Comunicacao/Noticias/2026/23112026-Sessao-da-Terceira-Turma-no-dia-1o-de-dezembro-tera-inicio-as-13h.aspx",
-   "fonte": "STJ",
-   "fonte_id": "stj",
-   "data": "2026-11-23T08:00-04:00",
-   "imagem": null,
-   "editorias": [
-    "jurisprudencia",
-    "pratica"
-   ]
-  },
-  {
-   "id": "32a39683be52",
-   "titulo": "Quarta Turma antecipa sessão do dia 1º de dezembro para 10h",
-   "resumo": "",
-   "link": "https://www.stj.jus.br/sites/portalp/Paginas/Comunicacao/Noticias/2026/23112026-Quarta-Turma-antecipa-sessao-do-dia-1o-de-dezembro-para-10h.aspx",
-   "fonte": "STJ",
-   "fonte_id": "stj",
-   "data": "2026-11-23T07:15-04:00",
-   "imagem": null,
-   "editorias": [
-    "jurisprudencia",
-    "pratica"
-   ]
-  },
-  {
-   "id": "4321ad39e574",
-   "titulo": "Proteção de bem cultural inventariado pelo poder público independe de lei ou tombamento",
-   "resumo": "",
-   "link": "https://www.stj.jus.br/sites/portalp/Paginas/Comunicacao/Noticias/2026/23112026-Protecao-de-bem-cultural-inventariado-pelo-poder-publico-independe-de-lei-ou-tombamento.aspx",
-   "fonte": "STJ",
-   "fonte_id": "stj",
-   "data": "2026-11-23T06:50-04:00",
-   "imagem": "https://www.stj.jus.br/sites/portalp/SiteAssets/imagens/internas_noticias/Ministro%20Paulo%20S%c3%a9rgio%20Domingues.jpg",
-   "editorias": [
-    "sucessoes"
-   ]
   }
  ]
 }
