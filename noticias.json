@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-27T11:00-04:00",
+ "atualizado": "2026-12-28T14:25-04:00",
  "fontes": {
   "stf": {
    "nome": "STF",
@@ -23,11 +23,61 @@
   },
   "agbrasil": {
    "nome": "Agência Brasil",
-   "itens": 5,
+   "itens": 6,
    "ok": true
   }
  },
  "itens": [
+  {
+   "id": "aeacb59eb7bd",
+   "titulo": "Moraes nega redução de pena ao ex-deputado Daniel Silveira",
+   "resumo": "O ministro Alexandre de Moraes, do Supremo Tribunal Federal (STF), decidiu nesta segunda-feira (28) negar a redução de pena pedida pelo ex-deputado Daniel Silveira, condenado por ameaças a ministros da Corte. A defesa de Silveira havia pedido a aplicação da…",
+   "link": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/moraes-nega-reducao-de-pena-ao-ex-deputado-daniel-silveira",
+   "fonte": "Agência Brasil",
+   "fonte_id": "agbrasil",
+   "data": "2026-12-28T12:45-04:00",
+   "imagem": null,
+   "editorias": [
+    "penal"
+   ]
+  },
+  {
+   "id": "de5b8478c4e2",
+   "titulo": "Moraes reduz pena de mais 47 condenados pelos ataques de 8 de janeiro",
+   "resumo": "O ministro Alexandre de Moraes, do Supremo Tribunal Federal (STF), reduziu nesta segunda-feira (28) a pena de mais 47 condenados por participação nos atos golpistas de 8 de janeiro de 2023, quando as sedes dos Três Poderes foram invadidas e depredadas por…",
+   "link": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/moraes-reduz-pena-de-mais-47-condenados-pelos-ataques-de-8-de-janeiro",
+   "fonte": "Agência Brasil",
+   "fonte_id": "agbrasil",
+   "data": "2026-12-28T12:01-04:00",
+   "imagem": null,
+   "editorias": [
+    "penal"
+   ]
+  },
+  {
+   "id": "851c0a1a6515",
+   "titulo": "Tribunal terá sistema atualizado para calcular custas processuais conforme novos critérios legais",
+   "resumo": "",
+   "link": "https://www.stj.jus.br/sites/portalp/Paginas/Comunicacao/Noticias/2026/28122026-Tribunal-tera-sistema-atualizado-para-calcular-custas-processuais-conforme-novos-criterios-legais.aspx",
+   "fonte": "STJ",
+   "fonte_id": "stj",
+   "data": "2026-12-28T06:55-04:00",
+   "imagem": "https://www.stj.jus.br/sites/portalp/SiteAssets/imagens/internas_noticias/Fachada_DSC_4773_Lucas_Pricken.jpg",
+   "editorias": [
+    "pratica"
+   ]
+  },
+  {
+   "id": "524d9d45e9a4",
+   "titulo": "Divulgada lista de 78 desembargadores estaduais que concorrem às vagas de ministro, com 17 mulheres inscritas",
+   "resumo": "O número de candidatos é cerca de 37% superior ao registrado no último processo, realizado em 2023, quando 57 desembargadores disputaram duas cadeiras no tribunal.",
+   "link": "https://www.stj.jus.br/sites/portalp/Paginas/Comunicacao/Noticias/2026/28122026-Divulgada-lista-de-78-desembargadores-estaduais-que-concorrem-as-vagas-de-ministro--com-17-mulheres-inscritas.aspx",
+   "fonte": "STJ",
+   "fonte_id": "stj",
+   "data": "2026-12-28T06:50-04:00",
+   "imagem": "https://www.stj.jus.br/sites/portalp/SiteAssets/imagens/destaques/Fachada_capa_lista_PORTAL_CAPA_DSC_0296.jpg",
+   "editorias": []
+  },
   {
    "id": "7c9f065d1152",
    "titulo": "PF prende advogado investigado por incitar atentado contra Lula",
@@ -58,7 +108,7 @@
   {
    "id": "270db733db2d",
    "titulo": "STJ cumpre meta do CNJ para julgamento de casos de violência contra a mulher",
-   "resumo": "Em cenário de crescimento de processos sobre a violência de gênero, tribunal julga mais de dois mil processos sobre o tema apenas em 2026. Decisões reforçam sistema de proteção de vítimas e garantia de direitos.",
+   "resumo": "Em cenário de crescimento de processos sobre violência de gênero, tribunal julga mais de dois mil processos sobre o tema apenas em 2026. Decisões reforçam sistema de proteção de vítimas e garantia de direitos.",
    "link": "https://www.stj.jus.br/sites/portalp/Paginas/Comunicacao/Noticias/2026/25122026-STJ-cumpre-meta-do-CNJ-para-julgamento-de-casos-de-violencia-contra-a-mulher.aspx",
    "fonte": "STJ",
    "fonte_id": "stj",
@@ -2268,160 +2318,6 @@
    "imagem": null,
    "editorias": [
     "penal",
-    "pratica"
-   ]
-  },
-  {
-   "id": "2c0f4f5dd134",
-   "titulo": "STF marca para 11 de dezembro análise de súmula sobre pautas-bomba",
-   "resumo": "O presidente do Supremo Tribunal Federal (STF), ministro Edson Fachin, pautou para o dia 11 de dezembro o início do julgamento sobre a proposta do ministro Gilmar Mendes para barrar a aprovação de pautas-bomba pelo Congresso. Em junho, Mendes propôs que o STF…",
-   "link": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-11/stf-marca-para-11-de-dezembro-analise-de-sumula-sobre-pautas-bomba",
-   "fonte": "Agência Brasil",
-   "fonte_id": "agbrasil",
-   "data": "2026-11-28T11:33-04:00",
-   "imagem": null,
-   "editorias": [
-    "pratica"
-   ]
-  },
-  {
-   "id": "1e49761836a1",
-   "titulo": "Poder Judiciário funciona em regime de plantão neste final de semana (28 e 29 de novembro)",
-   "resumo": "Neste final de semana (28 e 29 de novembro), o Poder Judiciário atua em regime de plantão para o recebimento dos feitos cíveis de urgência, como manda...",
-   "link": "https://www.tjmt.jus.br/noticias/2026/11/poder-judiciario-funciona-em-regime-plantao-neste-final-semana-28-e-29-novembro",
-   "fonte": "TJMT",
-   "fonte_id": "tjmt",
-   "data": "2026-11-27T18:04-04:00",
-   "imagem": null,
-   "editorias": [
-    "pratica"
-   ]
-  },
-  {
-   "id": "2ceeb07bcc5e",
-   "titulo": "Levantamento busca mapear pessoas com deficiência e demandas de acessibilidade no Judiciário",
-   "resumo": "O Poder Judiciário de Mato Grosso (PJMT) realiza, a partir desta terça-feira (17 de novembro), um levantamento para atualizar informações instituciona...",
-   "link": "https://www.tjmt.jus.br/noticias/2026/11/levantamento-busca-mapear-pessoas-deficiencia-e-demandas-acessibilidade-no-judiciario",
-   "fonte": "TJMT",
-   "fonte_id": "tjmt",
-   "data": "2026-11-27T17:31-04:00",
-   "imagem": null,
-   "editorias": []
-  },
-  {
-   "id": "b002eb99744a",
-   "titulo": "TJMT recebe Selo Linguagem Simples em cerimônia no CNJ",
-   "resumo": "O Selo Linguagem Simples 2026 foi entregue ao Tribunal de Justiça de Mato Grosso em cerimônia realizada no auditório do Conselho Nacional de Justiça, ...",
-   "link": "https://www.tjmt.jus.br/noticias/2026/11/tjmt-recebe-selo-linguagem-simples-em-cerimonia-no-cnj",
-   "fonte": "TJMT",
-   "fonte_id": "tjmt",
-   "data": "2026-11-27T17:21-04:00",
-   "imagem": null,
-   "editorias": []
-  },
-  {
-   "id": "be41da812c7c",
-   "titulo": "Reforma e ampliação do Fórum de Campo Verde melhoram estrutura para atender à população",
-   "resumo": "Um espaço mais amplo, moderno e preparado para atender a população com maior celeridade e eficiência. Foi com essa proposta que o Tribunal de Justiça ...",
-   "link": "https://www.tjmt.jus.br/noticias/2026/11/reforma-e-ampliacao-forum-campo-verde-melhoram-estrutura-para-atender-a-populacao",
-   "fonte": "TJMT",
-   "fonte_id": "tjmt",
-   "data": "2026-11-27T17:18-04:00",
-   "imagem": null,
-   "editorias": []
-  },
-  {
-   "id": "35ed8ac1b7af",
-   "titulo": "Desembargador Rodrigo Curvo é reeleito 1º vice-presidente do Colégio Nacional de Ouvidores Judiciais",
-   "resumo": "O Tribunal de Justiça de Mato Grosso (TJMT) continuará representado na direção do Colégio Nacional de Ouvidores Judiciais (Cojud). O desembargador Rod...",
-   "link": "https://www.tjmt.jus.br/noticias/2026/11/desembargador-rodrigo-curvo-e-reeleito-1-vice-presidente-colegio-nacional-ouvidores-judiciais",
-   "fonte": "TJMT",
-   "fonte_id": "tjmt",
-   "data": "2026-11-27T17:00-04:00",
-   "imagem": null,
-   "editorias": []
-  },
-  {
-   "id": "6c7e1d91b7d6",
-   "titulo": "Especialistas apresentam caminhos para fortalecer a cultura de paz nas escolas",
-   "resumo": "Experiências bem-sucedidas na prevenção de conflitos escolares, estratégias de enfrentamento à violência digital e os resultados da aplicação das ferr...",
-   "link": "https://www.tjmt.jus.br/noticias/2026/11/especialistas-apresentam-caminhos-para-fortalecer-a-cultura-paz-nas-escolas",
-   "fonte": "TJMT",
-   "fonte_id": "tjmt",
-   "data": "2026-11-27T16:23-04:00",
-   "imagem": null,
-   "editorias": []
-  },
-  {
-   "id": "6b5674ce1a5f",
-   "titulo": "Projeto Hannah é apresentado como boa prática do TJMT no 7º Encontro Nacional de Vice-Presidentes",
-   "resumo": "O Projeto de Inteligência Artificial Hannah, desenvolvido pela Vice-Presidência do Tribunal de Justiça de Mato Grosso, foi apresentado durante o 7º En...",
-   "link": "https://www.tjmt.jus.br/noticias/2026/11/projeto-hannah-e-apresentado-como-boa-pratica-tjmt-no-7-encontro-nacional-vice-presidentes",
-   "fonte": "TJMT",
-   "fonte_id": "tjmt",
-   "data": "2026-11-27T16:17-04:00",
-   "imagem": null,
-   "editorias": []
-  },
-  {
-   "id": "872e86f9d6b6",
-   "titulo": "Diálogo e prevenção de conflitos escolares pautam seminário no TJMT",
-   "resumo": "Antes que um conflito escolar se transforme em violência ou chegue à Justiça, o diálogo pode ser um importante instrumento de transformação. Com essa ...",
-   "link": "https://www.tjmt.jus.br/noticias/2026/11/dialogo-e-prevencao-conflitos-escolares-pautam-seminario-no-tjmt",
-   "fonte": "TJMT",
-   "fonte_id": "tjmt",
-   "data": "2026-11-27T15:18-04:00",
-   "imagem": null,
-   "editorias": [
-    "pratica"
-   ]
-  },
-  {
-   "id": "eb7ec35b32fe",
-   "titulo": "Fachin mantém prisão de Paulo Henrique Costa, ex-presidente do BRB",
-   "resumo": "O presidente do Supremo Tribunal Federal (STF), ministro Edson Fachin, decidiu nesta sexta-feira (27) manter a prisão preventiva do ex-presidente do Banco Regional de Brasília (BRB) Paulo Henrique Costa. Fachin negou um pedido de prisão domiciliar feito pela…",
-   "link": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-11/fachin-mantem-prisao-de-paulo-henrique-costa-ex-presidente-do-brb",
-   "fonte": "Agência Brasil",
-   "fonte_id": "agbrasil",
-   "data": "2026-11-27T12:52-04:00",
-   "imagem": null,
-   "editorias": [
-    "penal",
-    "consumidor"
-   ]
-  },
-  {
-   "id": "56b3c96b1cf9",
-   "titulo": "Autores de violência contra a mulher concluem participação nos grupos reflexivos de Sorriso",
-   "resumo": "\"O grupo reflexivo me trouxe isso. E hoje eu saio daqui outra pessoa, saio um pai diferente, um pai transformado. Também saio tendo em mente que eu pr...",
-   "link": "https://www.tjmt.jus.br/noticias/2026/11/autores-violencia-contra-a-mulher-concluem-participacao-nos-grupos-reflexivos-sorriso",
-   "fonte": "TJMT",
-   "fonte_id": "tjmt",
-   "data": "2026-11-27T12:42-04:00",
-   "imagem": null,
-   "editorias": []
-  },
-  {
-   "id": "12f579616ebe",
-   "titulo": "TJMT debate papel dos grupos reflexivos na prevenção da violência contra a mulher",
-   "resumo": "A transformação de uma realidade marcada pela violência contra a mulher também passa pela mudança de comportamento dos homens. Essa foi uma das princi...",
-   "link": "https://www.tjmt.jus.br/noticias/2026/11/tjmt-debate-papel-grupos-reflexivos-na-prevencao-violencia-contra-a-mulher",
-   "fonte": "TJMT",
-   "fonte_id": "tjmt",
-   "data": "2026-11-27T12:36-04:00",
-   "imagem": null,
-   "editorias": []
-  },
-  {
-   "id": "99024f544d46",
-   "titulo": "Fachin prorroga por 60 dias investigação da PF sobre filme Dark Horse",
-   "resumo": "O presidente do Supremo Tribunal Federal (STF), ministro Edson Fachin, concedeu mais 60 dias de prazo à Polícia Federal (PF) para que conclua a investigação sobre a produção do filme Dark Horse , cinebiografia do ex-presidente Jair Bolsonaro. A prorrogação…",
-   "link": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-11/fachin-prorroga-por-60-dias-investigacao-da-pf-sobre-filme-dark-horse",
-   "fonte": "Agência Brasil",
-   "fonte_id": "agbrasil",
-   "data": "2026-11-27T11:49-04:00",
-   "imagem": null,
-   "editorias": [
     "pratica"
    ]
   }
