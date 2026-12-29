@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-28T14:25-04:00",
+ "atualizado": "2026-12-29T12:11-04:00",
  "fontes": {
   "stf": {
    "nome": "STF",
@@ -23,11 +23,90 @@
   },
   "agbrasil": {
    "nome": "Agência Brasil",
-   "itens": 6,
+   "itens": 7,
    "ok": true
   }
  },
  "itens": [
+  {
+   "id": "95a27b7f5f32",
+   "titulo": "TCDF: Gilmar Mendes pede explicação sobre pagamento de penduricalhos",
+   "resumo": "O ministro Gilmar Mendes, do Supremo Tribunal Federal (STF), deu prazo de 15 dias para que o Tribunal de Contas do Distrito Federal (TCDF) e o Ministério Público de Contas do DF (MPCDF) expliquem o pagamento de gratificações que podem ir contra a decisão que…",
+   "link": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/tcdf-gilmar-mendes-pede-explicacao-sobre-pagamento-de-penduricalhos",
+   "fonte": "Agência Brasil",
+   "fonte_id": "agbrasil",
+   "data": "2026-12-29T11:23-04:00",
+   "imagem": null,
+   "editorias": [
+    "pratica"
+   ]
+  },
+  {
+   "id": "35ba69195572",
+   "titulo": "Novo canal no WhatsApp amplia divulgação de precedentes qualificados do STJ",
+   "resumo": "",
+   "link": "https://www.stj.jus.br/sites/portalp/Paginas/Comunicacao/Noticias/2026/29122026-Novo-canal-no-WhatsApp-amplia-divulgacao-de-precedentes-qualificados-do-STJ.aspx",
+   "fonte": "STJ",
+   "fonte_id": "stj",
+   "data": "2026-12-29T07:10-04:00",
+   "imagem": "https://www.stj.jus.br/sites/portalp/SiteAssets/imagens/internas_noticias/80413_portal_interna_700x467.jpg",
+   "editorias": []
+  },
+  {
+   "id": "7b60efa8fddc",
+   "titulo": "Operação Hangar Fantasma: mantida prisão de acusado de integrar grupo que distribuía drogas na Paraíba",
+   "resumo": "",
+   "link": "https://www.stj.jus.br/sites/portalp/Paginas/Comunicacao/Noticias/2026/29122026-Operacao-Hangar-Fantasma-mantida-prisao-de-acusado-de-integrar-esquema-de-trafico-na-Paraiba.aspx",
+   "fonte": "STJ",
+   "fonte_id": "stj",
+   "data": "2026-12-29T07:00-04:00",
+   "imagem": "https://www.stj.jus.br/sites/portalp/SiteAssets/imagens/internas_noticias/Interna%2028122026%202.jpg",
+   "editorias": [
+    "jurisprudencia",
+    "penal"
+   ]
+  },
+  {
+   "id": "d5129d5ec85f",
+   "titulo": "Primeira Seção julgará incidência de contribuições previdenciárias e de IR sobre hora repouso alimentação",
+   "resumo": "Ao analisar dois temas sob a sistemática da relevância, colegiado vai discutir se HRA tem natureza remuneratória ou indenizatória após início da reforma trabalhista.",
+   "link": "https://www.stj.jus.br/sites/portalp/Paginas/Comunicacao/Noticias/2026/29122026-Primeira-Secao-julgara-incidencia-de-contribuicoes-previdenciarias-e-de-IR-sobre-hora-repouso-alimentacao-.aspx",
+   "fonte": "STJ",
+   "fonte_id": "stj",
+   "data": "2026-12-29T06:55-04:00",
+   "imagem": "https://www.stj.jus.br/sites/portalp/SiteAssets/imagens/internas_noticias/CAPA_PORTAL_AdobeStock_1604617024.jpg",
+   "editorias": [
+    "jurisprudencia",
+    "civel"
+   ]
+  },
+  {
+   "id": "a720d0211599",
+   "titulo": "Justiça decreta prisão de homem que cobrou R$ 80 mil por amendoim",
+   "resumo": "A Justiça do Rio de Janeiro transformou a prisão em flagrante em preventiva de Caio Costa Pessanha, conhecido pelo apelido de Picolé, durante audiência de custódia por cobrar de um turista filipino quase R$ 80 mil por um pacote de amendoim que custava R$ 20…",
+   "link": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/justica-decreta-prisao-de-homem-que-cobrou-r-80-mil-por-amendoim",
+   "fonte": "Agência Brasil",
+   "fonte_id": "agbrasil",
+   "data": "2026-12-29T06:30-04:00",
+   "imagem": null,
+   "editorias": [
+    "penal",
+    "pratica"
+   ]
+  },
+  {
+   "id": "9023e96d5dd6",
+   "titulo": "Moraes nega visita de Silas Malafaia a Bolsonaro em prisão domiciliar",
+   "resumo": "O ministro Alexandre de Moraes, do Supremo Tribunal Federal (STF), negou nesta segunda-feira (28) pedido do pastor Silas Malafaia (foto) para visitar o ex-presidente Jair Bolsonaro na prisão domiciliar. O ministro decidiu vetar a visita por entender que o…",
+   "link": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/moraes-nega-visita-de-silas-malafaia-bolsonaro-em-prisao-domiciliar",
+   "fonte": "Agência Brasil",
+   "fonte_id": "agbrasil",
+   "data": "2026-12-28T19:32-04:00",
+   "imagem": null,
+   "editorias": [
+    "penal"
+   ]
+  },
   {
    "id": "aeacb59eb7bd",
    "titulo": "Moraes nega redução de pena ao ex-deputado Daniel Silveira",
@@ -2305,20 +2384,6 @@
    "imagem": null,
    "editorias": [
     "penal"
-   ]
-  },
-  {
-   "id": "b5954ba35567",
-   "titulo": "Justiça mantém prisão preventiva do atacante David Corrêa, do Vasco",
-   "resumo": "O jogador do Vasco da Gama, David Corrêa da Fonseca, conhecido como DVD, teve a prisão preventiva mantida em audiência de custódia realizada neste sábado (28), no Rio de Janeiro. A prisão foi decretada pela juíza Cristina Ellen Pimenta Bernardo, da 5ª Vara…",
-   "link": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-11/justica-mantem-prisao-preventiva-do-atacante-david-correa-do-vasco",
-   "fonte": "Agência Brasil",
-   "fonte_id": "agbrasil",
-   "data": "2026-11-29T11:39-04:00",
-   "imagem": null,
-   "editorias": [
-    "penal",
-    "pratica"
    ]
   }
  ]
