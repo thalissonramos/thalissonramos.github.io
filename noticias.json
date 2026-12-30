@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-29T12:11-04:00",
+ "atualizado": "2026-12-30T11:47-04:00",
  "fontes": {
   "stf": {
    "nome": "STF",
@@ -23,11 +23,104 @@
   },
   "agbrasil": {
    "nome": "Agência Brasil",
-   "itens": 7,
+   "itens": 8,
    "ok": true
   }
  },
  "itens": [
+  {
+   "id": "27183b2e7bf4",
+   "titulo": "Novas custas no STJ começam a valer em 1º de janeiro; saiba como calcular os valores e realizar o pagamento",
+   "resumo": "",
+   "link": "https://www.stj.jus.br/sites/portalp/Paginas/Comunicacao/Noticias/2026/30122026-Novas-custas-no-STJ-comecam-a-valer-no-dia-1o-de-janeiro--saiba-como-calcular-os-valores-e-realizar-o-pagamento.aspx",
+   "fonte": "STJ",
+   "fonte_id": "stj",
+   "data": "2026-12-30T09:05-04:00",
+   "imagem": "https://www.stj.jus.br/sites/portalp/SiteAssets/imagens/internas_noticias/PORTAL_INTERNA_MAX_8745.jpg.jpeg",
+   "editorias": [
+    "pratica"
+   ]
+  },
+  {
+   "id": "af3bbbbe06a3",
+   "titulo": "Justiça decreta prisão de homem suspeito de atear fogo a loja no Rio",
+   "resumo": "O suspeito de atear fogo a uma loja de decoração no Rio Darlan Rodrigues, de 43 anos, ficará preso preventivamente. Dois bombeiros morreram no combate ao incêndio e um terceiro ficou ferido. A decisão foi tomada após audiência de custódia, nessa terça-feira…",
+   "link": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/justica-decreta-prisao-de-homem-suspeito-de-atear-fogo-loja-no-rio",
+   "fonte": "Agência Brasil",
+   "fonte_id": "agbrasil",
+   "data": "2026-12-30T07:54-04:00",
+   "imagem": null,
+   "editorias": [
+    "penal",
+    "pratica"
+   ]
+  },
+  {
+   "id": "567281337591",
+   "titulo": "Suspeito de integrar grupo que traficava maconha em sofás seguirá preso",
+   "resumo": "",
+   "link": "https://www.stj.jus.br/sites/portalp/Paginas/Comunicacao/Noticias/2026/30122026-Suspeito-de-integrar-grupo-que-traficava-maconha-em-sofas-seguira-preso.aspx",
+   "fonte": "STJ",
+   "fonte_id": "stj",
+   "data": "2026-12-30T07:00-04:00",
+   "imagem": "https://www.stj.jus.br/sites/portalp/SiteAssets/imagens/internas_noticias/INTERNA_PORTAL_AdobeStock_799735048.jpg",
+   "editorias": [
+    "penal"
+   ]
+  },
+  {
+   "id": "e51a44422620",
+   "titulo": "Justiça deve verificar capacidade civil do contratante antes da arbitragem quando houver indícios de incapacidade",
+   "resumo": "Na decisão, Quarta Turma destacou que a capacidade civil é pressuposto necessário à contratação da arbitragem e pode ser verificada de forma excepcional pelo Judiciário.",
+   "link": "https://www.stj.jus.br/sites/portalp/Paginas/Comunicacao/Noticias/2026/30122026-Justica-deve-verificar-capacidade-civil-do-contratante-antes-da-arbitragem-quando-houver-indicios-de-incapacidade.aspx",
+   "fonte": "STJ",
+   "fonte_id": "stj",
+   "data": "2026-12-30T06:55-04:00",
+   "imagem": "https://www.stj.jus.br/sites/portalp/SiteAssets/imagens/destaques/CAPA_PORTAL_AdobeStock_2086566046.jpg",
+   "editorias": [
+    "jurisprudencia"
+   ]
+  },
+  {
+   "id": "952cd9bf8121",
+   "titulo": "Vorcaro passa mal no presídio e é levado a hospital em Brasília",
+   "resumo": "O ex-banqueiro Daniel Vorcaro passou mal no presídio da Papudinha nesta terça-feira (29) e foi levado para realizar exames no Hospital DF Star, em Brasília. De acordo com os advogados do ex-banqueiro, Vorcaro apresentou dores abdominais e foi levado por…",
+   "link": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/vorcaro-passa-mal-no-presidio-e-e-levado-hospital-em-brasilia",
+   "fonte": "Agência Brasil",
+   "fonte_id": "agbrasil",
+   "data": "2026-12-29T16:28-04:00",
+   "imagem": null,
+   "editorias": [
+    "pratica"
+   ]
+  },
+  {
+   "id": "0859bc8b20dd",
+   "titulo": "EBC esclarece Justiça sobre a transmissão da posse presidencial",
+   "resumo": "A Empresa Brasil de Comunicação (EBC) apresentou nesta terça-feira (29), dentro do prazo legal, os esclarecimentos solicitados pela Justiça Federal em São Paulo sobre sua atuação na posse presidencial de 5 de janeiro de 2027. A solicitação ocorreu em ação…",
+   "link": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/ebc-esclarece-justica-sobre-transmissao-da-posse-presidencial",
+   "fonte": "Agência Brasil",
+   "fonte_id": "agbrasil",
+   "data": "2026-12-29T14:45-04:00",
+   "imagem": null,
+   "editorias": [
+    "pratica",
+    "civel"
+   ]
+  },
+  {
+   "id": "6aff494df428",
+   "titulo": "STJ abre novo prazo para habilitação de expositores na Feira do Pequeno Produtor",
+   "resumo": "",
+   "link": "https://www.stj.jus.br/sites/portalp/Paginas/Comunicacao/Noticias/2026/29122026-STJ-abre-novo-prazo-para-habilitacao-de-expositores-na-Feira-do-Pequeno-Produtor.aspx",
+   "fonte": "STJ",
+   "fonte_id": "stj",
+   "data": "2026-12-29T14:26-04:00",
+   "imagem": null,
+   "editorias": [
+    "pratica"
+   ]
+  },
   {
    "id": "95a27b7f5f32",
    "titulo": "TCDF: Gilmar Mendes pede explicação sobre pagamento de penduricalhos",
@@ -2372,19 +2465,6 @@
    "data": "2026-11-30T11:56-04:00",
    "imagem": null,
    "editorias": []
-  },
-  {
-   "id": "85f0be2523bb",
-   "titulo": "Ministério da Segurança é chance de fazer direito, diz especialista",
-   "resumo": "A criação do Ministério da Segurança Pública é uma oportunidade de enfrentar o crime organizado no país e os estados devem aderir às novas políticas públicas. A avaliação é da diretora e fundadora do Instituto Fogo Cruzado, Cecília Olliveira. A organização…",
-   "link": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-11/ministerio-da-seguranca-e-chance-de-fazer-direito-diz-especialista",
-   "fonte": "Agência Brasil",
-   "fonte_id": "agbrasil",
-   "data": "2026-11-29T15:00-04:00",
-   "imagem": null,
-   "editorias": [
-    "penal"
-   ]
   }
  ]
 }
