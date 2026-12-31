@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-30T11:47-04:00",
+ "atualizado": "2026-12-31T11:58-04:00",
  "fontes": {
   "stf": {
    "nome": "STF",
@@ -29,14 +29,104 @@
  },
  "itens": [
   {
+   "id": "cdc62709d0cf",
+   "titulo": "Mantido monitoramento eletrônico de acusada de integrar grupo que praticava “golpe dos nudes”",
+   "resumo": "",
+   "link": "https://www.stj.jus.br/sites/portalp/Paginas/Comunicacao/Noticias/2026/31122026-Mantido-monitoramento-eletronico-de-acusada-de-integrar-grupo-que-praticava-“golpe-dos-nudes”.aspx",
+   "fonte": "STJ",
+   "fonte_id": "stj",
+   "data": "2026-12-31T06:55-04:00",
+   "imagem": "https://www.stj.jus.br/sites/portalp/SiteAssets/imagens/internas_noticias/INTERNA_PORTAL_AdobeStock_2263571961.jpg",
+   "editorias": [
+    "jurisprudencia"
+   ]
+  },
+  {
+   "id": "e98343a99d19",
+   "titulo": "Relevância: STJ reafirma incidência de contribuição previdenciária sobre horas extras mesmo após Lei 13.485/2017",
+   "resumo": "",
+   "link": "https://www.stj.jus.br/sites/portalp/Paginas/Comunicacao/Noticias/2026/31122026-Relevancia-STJ-reafirma-incidencia-de-contribuicao-previdenciaria-sobre-horas-extras-mesmo-apos-Lei-13-4852017.aspx",
+   "fonte": "STJ",
+   "fonte_id": "stj",
+   "data": "2026-12-31T06:50-04:00",
+   "imagem": "https://www.stj.jus.br/sites/portalp/SiteAssets/imagens/internas_noticias/PORTAL_INTERNA_MAX_4830%2030122026.jpg",
+   "editorias": []
+  },
+  {
+   "id": "4c73cc990010",
+   "titulo": "Moraes reduz pena de oficiais da PMDF condenados pelo 8 de janeiro",
+   "resumo": "O ministro Alexandre de Moraes, do Supremo Tribunal Federal (STF), decidiu nesta quarta-feira (30) reduzir em dois anos as penas de cinco ex-integrantes da cúpula da Polícia Militar do Distrito Federal (PMDF) condenados no processo da trama golpista. Moraes…",
+   "link": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/moraes-reduz-pena-de-oficiais-da-pmdf-condenados-pelo-8-de-janeiro",
+   "fonte": "Agência Brasil",
+   "fonte_id": "agbrasil",
+   "data": "2026-12-30T16:31-04:00",
+   "imagem": null,
+   "editorias": [
+    "penal"
+   ]
+  },
+  {
+   "id": "4cfa00601c28",
+   "titulo": "Moraes mantém penas de aliados de Bolsonaro por trama golpista",
+   "resumo": "O ministro Alexandre de Moraes, do Supremo Tribunal Federal (STF), decidiu nesta quarta-feira (30) manter a condenação de aliados do ex-presidente Jair Bolsonaro que foram condenados no processo da trama golpista. Assim como ocorreu no caso do ex-presidente …",
+   "link": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/moraes-mantem-penas-de-aliados-de-bolsonaro-por-trama-golpista",
+   "fonte": "Agência Brasil",
+   "fonte_id": "agbrasil",
+   "data": "2026-12-30T15:52-04:00",
+   "imagem": null,
+   "editorias": [
+    "penal"
+   ]
+  },
+  {
+   "id": "08631e81afda",
+   "titulo": "Moraes nega aplicação da Lei da Dosimetria e mantém pena de Bolsonaro",
+   "resumo": "O ministro Alexandre de Moraes, do Supremo Tribunal Federal (STF), decidiu nesta quarta-feira (30) negar a redução da condenação do ex-presidente Jair Bolsonaro no processo da trama golpista. Na decisão, o ministro rejeitou pedido dos advogados do…",
+   "link": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/moraes-nega-aplicacao-da-lei-da-dosimetria-e-mantem-pena-de-bolsonaro",
+   "fonte": "Agência Brasil",
+   "fonte_id": "agbrasil",
+   "data": "2026-12-30T14:48-04:00",
+   "imagem": null,
+   "editorias": [
+    "penal",
+    "pratica"
+   ]
+  },
+  {
+   "id": "92d0effb3416",
+   "titulo": "Governo cassa aposentadoria de Silvinei Vasques, condenado pelo STF",
+   "resumo": "O governo federal cassou a aposentadoria de Silvinei Vasques, ex-diretor-geral da Polícia Rodoviária Federal (PRF), condenado pelo Supremo Tribunal Federal (STF) por participação na trama golpista. A medida foi publicada nesta quarta-feira (30) no Diário…",
+   "link": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/governo-cassa-aposentadoria-de-silvinei-vasques",
+   "fonte": "Agência Brasil",
+   "fonte_id": "agbrasil",
+   "data": "2026-12-30T14:31-04:00",
+   "imagem": null,
+   "editorias": [
+    "penal"
+   ]
+  },
+  {
+   "id": "67abd432bd6c",
+   "titulo": "STJ é competente para julgar ex-governador acusado de calúnia contra ministro do STF",
+   "resumo": "",
+   "link": "https://www.stj.jus.br/sites/portalp/Paginas/Comunicacao/Noticias/2026/30122026-STJ-e-competente-para-julgar-ex-governador-acusado-de-calunia-contra-ministro-do-STF.aspx",
+   "fonte": "STJ",
+   "fonte_id": "stj",
+   "data": "2026-12-30T13:55-04:00",
+   "imagem": "https://www.stj.jus.br/sites/portalp/SiteAssets/imagens/internas_noticias/PORTAL_INTERNA_MAX_3471%2030122026.jpg",
+   "editorias": [
+    "jurisprudencia"
+   ]
+  },
+  {
    "id": "27183b2e7bf4",
    "titulo": "Novas custas no STJ começam a valer em 1º de janeiro; saiba como calcular os valores e realizar o pagamento",
-   "resumo": "",
+   "resumo": "Novo regime busca equilibrar custas de acordo com o valor das causas. Sistema atualizado vai facilitar cálculo e pagamento.",
    "link": "https://www.stj.jus.br/sites/portalp/Paginas/Comunicacao/Noticias/2026/30122026-Novas-custas-no-STJ-comecam-a-valer-no-dia-1o-de-janeiro--saiba-como-calcular-os-valores-e-realizar-o-pagamento.aspx",
    "fonte": "STJ",
    "fonte_id": "stj",
    "data": "2026-12-30T09:05-04:00",
-   "imagem": "https://www.stj.jus.br/sites/portalp/SiteAssets/imagens/internas_noticias/PORTAL_INTERNA_MAX_8745.jpg.jpeg",
+   "imagem": "https://www.stj.jus.br/sites/portalp/SiteAssets/imagens/destaques/PORTAL_CAPA_MAX_8745%2030122026.jpg",
    "editorias": [
     "pratica"
    ]
@@ -242,7 +332,7 @@
   {
    "id": "524d9d45e9a4",
    "titulo": "Divulgada lista de 78 desembargadores estaduais que concorrem às vagas de ministro, com 17 mulheres inscritas",
-   "resumo": "O número de candidatos é cerca de 37% superior ao registrado no último processo, realizado em 2023, quando 57 desembargadores disputaram duas cadeiras no tribunal.",
+   "resumo": "17 desembargadoras concorrem entre os 78 inscritos; veja a lista",
    "link": "https://www.stj.jus.br/sites/portalp/Paginas/Comunicacao/Noticias/2026/28122026-Divulgada-lista-de-78-desembargadores-estaduais-que-concorrem-as-vagas-de-ministro--com-17-mulheres-inscritas.aspx",
    "fonte": "STJ",
    "fonte_id": "stj",
@@ -2260,211 +2350,6 @@
     "familia",
     "civel"
    ]
-  },
-  {
-   "id": "c030b9642b64",
-   "titulo": "Tribunal de Justiça do Rio tem novo presidente para os próximos 2 anos",
-   "resumo": "O desembargador Elton Martinez Carvalho Leme foi eleito presidente do Tribunal de Justiça do Rio de Janeiro (TJRJ) no biênio 2027/2028, em sessão realizada nessa segunda-feira (30). Ele substituirá o atual presidente, desembargador Ricardo Couto de Castro…",
-   "link": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/tribunal-de-justica-do-rio-tem-novo-presidente-para-os-proximos-2-anos",
-   "fonte": "Agência Brasil",
-   "fonte_id": "agbrasil",
-   "data": "2026-12-01T07:28-04:00",
-   "imagem": null,
-   "editorias": [
-    "pratica"
-   ]
-  },
-  {
-   "id": "d2d9b0581566",
-   "titulo": "Especialistas discutem os rumos do sistema de precedentes após dez anos do Código de Processo Civil",
-   "resumo": "Como garantir que casos semelhantes recebam decisões semelhantes sem deixar de considerar as particularidades de cada situação? E até que ponto a tecn...",
-   "link": "https://www.tjmt.jus.br/noticias/2026/11/especialistas-discutem-os-rumos-sistema-precedentes-apos-dez-anos-codigo-processo-civil",
-   "fonte": "TJMT",
-   "fonte_id": "tjmt",
-   "data": "2026-11-30T19:10-04:00",
-   "imagem": null,
-   "editorias": [
-    "pratica"
-   ]
-  },
-  {
-   "id": "dc0ca826b3b2",
-   "titulo": "Marcos Machado e Lídio Modesto passam a atuar como preceptores em estágio probatório",
-   "resumo": "Os desembargadores Marcos Machado e Lídio Modesto da Silva Filho passam a atuar como preceptores de juízes(as) substitutos(as) do Poder Judiciário de ...",
-   "link": "https://www.tjmt.jus.br/noticias/2026/11/marcos-machado-e-lidio-modesto-passam-a-atuar-como-preceptores-em-estagio-probatorio",
-   "fonte": "TJMT",
-   "fonte_id": "tjmt",
-   "data": "2026-11-30T17:24-04:00",
-   "imagem": null,
-   "editorias": []
-  },
-  {
-   "id": "770acdbc0a02",
-   "titulo": "Círculos de paz ajudam a identificar situações de sofrimento emocional entre estudantes",
-   "resumo": "Sete círculos de construção de paz foram necessários para que uma estudante se sentisse segura para compartilhar situações de sofrimento emocional que...",
-   "link": "https://www.tjmt.jus.br/noticias/2026/11/circulos-paz-ajudam-a-identificar-situacoes-sofrimento-emocional-entre-estudantes",
-   "fonte": "TJMT",
-   "fonte_id": "tjmt",
-   "data": "2026-11-30T17:23-04:00",
-   "imagem": null,
-   "editorias": []
-  },
-  {
-   "id": "e6fffdab4722",
-   "titulo": "Projeto “A Escola Ensina, a Mulher Agradece” tem votação aberta até terça-feira (1º)",
-   "resumo": "Talento, criatividade e uma mensagem de respeito às mulheres. Esses são os ingredientes dos trabalhos classificados no II Concurso Escolar de Expressã...",
-   "link": "https://www.tjmt.jus.br/noticias/2026/11/projeto-a-escola-ensina-a-mulher-agradece-tem-votacao-aberta-ate-terca-feira-1",
-   "fonte": "TJMT",
-   "fonte_id": "tjmt",
-   "data": "2026-11-30T16:56-04:00",
-   "imagem": null,
-   "editorias": []
-  },
-  {
-   "id": "5c57006c19ee",
-   "titulo": "Poder Judiciário realiza Mutirão de Cidadania no Quilombo Mata Cavalo nesta terça-feira (1º)",
-   "resumo": "O Poder Judiciário de Mato Grosso realiza um Mutirão de Cidadania na comunidade quilombola de Mata Cavalo, em Nossa Senhora do Livramento (40 km de Cu...",
-   "link": "https://www.tjmt.jus.br/noticias/2026/11/poder-judiciario-realiza-mutirao-cidadania-no-quilombo-mata-cavalo-nesta-terca-feira-1",
-   "fonte": "TJMT",
-   "fonte_id": "tjmt",
-   "data": "2026-11-30T15:41-04:00",
-   "imagem": null,
-   "editorias": []
-  },
-  {
-   "id": "d7b40a41d516",
-   "titulo": "Ministério Público abre investigação sobre decoração de Natal em SP",
-   "resumo": "O Ministério Público de São Paulo abriu nesta segunda-feira (30) um inquérito civil para investigar contratos da Prefeitura de São Paulo destinados à decoração de Natal deste ano na cidade. O órgão busca determinar irregularidades no planejamento, na escolha…",
-   "link": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-11/ministerio-publico-abre-investigacao-sobre-decoracao-de-natal-em-sp",
-   "fonte": "Agência Brasil",
-   "fonte_id": "agbrasil",
-   "data": "2026-11-30T15:28-04:00",
-   "imagem": null,
-   "editorias": [
-    "penal",
-    "civel"
-   ]
-  },
-  {
-   "id": "58db222eeb0f",
-   "titulo": "Interessados ainda podem se inscrever para palestras sobre proteção às mulheres nos cartórios",
-   "resumo": "Magistrados, servidores, diretores dos foros, notários e registradores de Mato Grosso ainda podem se inscrever para as palestras sobre prevenção à vio...",
-   "link": "https://www.tjmt.jus.br/noticias/2026/11/interessados-ainda-podem-se-inscrever-para-palestras-sobre-protecao-as-mulheres-nos-cartorios",
-   "fonte": "TJMT",
-   "fonte_id": "tjmt",
-   "data": "2026-11-30T15:20-04:00",
-   "imagem": null,
-   "editorias": [
-    "civel"
-   ]
-  },
-  {
-   "id": "726348fc748c",
-   "titulo": "Especialista debate nova sistemática de recursos no STJ e os reflexos nos tribunais de Justiça",
-   "resumo": "Como evitar que uma mesma questão jurídica seja discutida milhares de vezes no Poder Judiciário, mesmo quando já existe um entendimento consolidado? E...",
-   "link": "https://www.tjmt.jus.br/noticias/2026/11/especialista-debate-nova-sistematica-recursos-no-stj-e-os-reflexos-nos-tribunais-justica",
-   "fonte": "TJMT",
-   "fonte_id": "tjmt",
-   "data": "2026-11-30T15:10-04:00",
-   "imagem": null,
-   "editorias": [
-    "jurisprudencia"
-   ]
-  },
-  {
-   "id": "93b97afe5f37",
-   "titulo": "Descarte de processos judiciais ganha destinação sustentável com reciclagem de papel",
-   "resumo": "Papéis que já cumpriram sua finalidade no Judiciário ganham um novo destino ao serem encaminhados para a reciclagem, beneficiando diretamente cerca de...",
-   "link": "https://www.tjmt.jus.br/noticias/2026/11/descarte-processos-judiciais-ganha-destinacao-sustentavel-reciclagem-papel",
-   "fonte": "TJMT",
-   "fonte_id": "tjmt",
-   "data": "2026-11-30T14:38-04:00",
-   "imagem": null,
-   "editorias": []
-  },
-  {
-   "id": "98f4f1920d92",
-   "titulo": "TJMT Inclusivo: Vivência do Judiciário no Parque Tia Nair",
-   "resumo": "O Poder Judiciário de Mato Grosso realiza, no dia 5 de dezembro, das 6h às 12h, em Cuiabá, a 1ª edição do TJMT Inclusivo: Vivência do Judiciário no Pa...",
-   "link": "https://www.tjmt.jus.br/noticias/2026/11/tjmt-inclusivo-vivencia-judiciario-no-parque-tia-nair",
-   "fonte": "TJMT",
-   "fonte_id": "tjmt",
-   "data": "2026-11-30T13:55-04:00",
-   "imagem": null,
-   "editorias": []
-  },
-  {
-   "id": "a85d032de836",
-   "titulo": "Grupos reflexivos buscam reconstruir ideal de masculinidade, aponta professor da UFMT",
-   "resumo": "Quando um homem é encaminhado pela Justiça para participar de um Grupo Reflexivo e Responsabilizante para Homens Autores de Violência Doméstica e Fami...",
-   "link": "https://www.tjmt.jus.br/noticias/2026/11/grupos-reflexivos-buscam-reconstruir-ideal-masculinidade-aponta-professor-ufmt",
-   "fonte": "TJMT",
-   "fonte_id": "tjmt",
-   "data": "2026-11-30T13:29-04:00",
-   "imagem": null,
-   "editorias": [
-    "penal"
-   ]
-  },
-  {
-   "id": "99a16cb1661b",
-   "titulo": "Webinário para apresentação da ferramenta Atalaia é antecipado para o dia 10",
-   "resumo": "O webinário de apresentação da ferramenta Atalaia foi antecipado e será realizado no dia 10 de dezembro, às 10h30, pela plataforma Microsoft Teams. In...",
-   "link": "https://www.tjmt.jus.br/noticias/2026/11/webinario-para-apresentacao-ferramenta-atalaia-e-antecipado-para-o-dia-10",
-   "fonte": "TJMT",
-   "fonte_id": "tjmt",
-   "data": "2026-11-30T13:29-04:00",
-   "imagem": null,
-   "editorias": []
-  },
-  {
-   "id": "1dca761eade9",
-   "titulo": "Medidas protetivas devem ser mantidas enquanto houver risco à integridade da mulher, define TJMT",
-   "resumo": "A proteção à integridade física e psicológica da mulher em situação de violência doméstica deve prevalecer enquanto persistirem os motivos que levaram...",
-   "link": "https://www.tjmt.jus.br/noticias/2026/11/medidas-protetivas-devem-ser-mantidas-enquanto-houver-risco-a-integridade-mulher-define-tjmt",
-   "fonte": "TJMT",
-   "fonte_id": "tjmt",
-   "data": "2026-11-30T13:05-04:00",
-   "imagem": null,
-   "editorias": [
-    "jurisprudencia",
-    "penal"
-   ]
-  },
-  {
-   "id": "fb6ba9fb5097",
-   "titulo": "Dino dá cinco dias para governo reforçar combate a queimadas no Pará",
-   "resumo": "O ministro Flávio Dino, do Supremo Tribunal Federal (STF), deu prazo de cinco dias para que o governo federal reforce sua atuação direta contra as queimadas nos estados do Pará e Maranhão, incluindo a mobilização de efetivos da Força Nacional e das Forças…",
-   "link": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-11/dino-da-cinco-dias-para-governo-reforcar-combate-queimadas-no-para",
-   "fonte": "Agência Brasil",
-   "fonte_id": "agbrasil",
-   "data": "2026-11-30T12:27-04:00",
-   "imagem": null,
-   "editorias": [
-    "pratica"
-   ]
-  },
-  {
-   "id": "c06180583ed5",
-   "titulo": "TJMT celebra 10 anos de criação de Núcleo com seminário sobre gerenciamento de precedentes",
-   "resumo": "O Código Civil de 2015 introduziu no ordenamento jurídico brasileiro o sistema de precedentes, o que representou um enorme desafio aos tribunais quant...",
-   "link": "https://www.tjmt.jus.br/noticias/2026/11/tjmt-celebra-10-anos-criacao-nucleo-seminario-sobre-gerenciamento-precedentes",
-   "fonte": "TJMT",
-   "fonte_id": "tjmt",
-   "data": "2026-11-30T12:18-04:00",
-   "imagem": null,
-   "editorias": []
-  },
-  {
-   "id": "c65dbe8dc989",
-   "titulo": "Tribunal de Justiça certifica facilitadores para fortalecer a cultura de paz em Mato Grosso",
-   "resumo": "O Tribunal de Justiça de Mato Grosso (TJMT) entregou 73 certificados de formação em Justiça Restaurativa nesta sexta-feira (27). O ato aconteceu duran...",
-   "link": "https://www.tjmt.jus.br/noticias/2026/11/tribunal-justica-certifica-facilitadores-para-fortalecer-a-cultura-paz-em-mato-grosso",
-   "fonte": "TJMT",
-   "fonte_id": "tjmt",
-   "data": "2026-11-30T11:56-04:00",
-   "imagem": null,
-   "editorias": []
   }
  ]
 }
